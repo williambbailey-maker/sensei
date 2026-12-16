@@ -18,8 +18,12 @@ next three by name); on brand and product-type pages {top_shops}, {top_shop},
 {cats_ranked} ("pre-rolls (181), edibles (159), flower (117) and vapes (99)"),
 {top_cat}, {top_cat_n}, {second_cat}, {second_cat_n}, {small_cats},
 {hood_place} and {city_place} ("the largest", "the second-largest", "the
-smallest"). A token for a named brand, shop or category that has
-dropped out of the page's data stops the build.
+smallest"). A token for a named brand or shop that has dropped out of the
+page's data stops the build. A category count is different: {cat.<category>}
+is 0 when the page has nothing in stock in a category the site knows, so a
+shop selling out of one section does not stop the build (a misspelled
+category still does). Copy that names a count should read well at zero, or
+use {cats_ranked}, which lists only what is in stock.
 
 Filters
     (none)  1,999 · prices as $4 or $4.50
@@ -104,6 +108,16 @@ def _series(items):
     return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
 
 
+def _cat_counts(v, r):
+    """{cat.<category>} for every category the site knows: this record's
+    in-stock count, or 0 when it has none (the snapshot leaves empty
+    categories out of a record's `categories`)."""
+    for c in SITE["categories"]:
+        v[f"cat.{c['category']}"] = 0
+    for c, n in (r.get("categories") or {}).items():
+        v[f"cat.{c}"] = n
+
+
 def _rec(kind, key):
     if kind == "dispensary":
         return next((d for d in SITE["dispensaries"] if d["slug"] == key), None)
@@ -131,8 +145,7 @@ def page_vars(kind, key):
         v[f"city.cat_min.{c['category']}"] = c["min_price"]
     if kind == "dispensary":
         v.update(in_stock=r["in_stock"], brands=r["brands"], min_price=r["min_price"])
-        for c, n in (r.get("categories") or {}).items():
-            v[f"cat.{c}"] = n
+        _cat_counts(v, r)
         for b in r.get("top_brands") or []:
             v[f"brand.{b['brand']}"] = b["n"]
         # The shop's biggest brands, written from data: which brands lead a
@@ -167,8 +180,7 @@ def page_vars(kind, key):
         v["city_place"] = _place(v["city_rank"], len(SITE["dispensaries"]))
     elif kind == "neighborhood":
         v.update(shops=r["stores"], in_stock=r["in_stock"], categories=len(r.get("categories") or {}))
-        for c, n in (r.get("categories") or {}).items():
-            v[f"cat.{c}"] = n
+        _cat_counts(v, r)
         for s in r.get("stores_list") or []:
             v[f"shop.{s['slug']}"] = s["in_stock"]
         prices = [p["price_min"] for p in (r.get("featured") or []) if p.get("price_min")]
@@ -176,8 +188,7 @@ def page_vars(kind, key):
             v["min_price"] = min(prices)
     elif kind == "brand":
         v.update(shops=r["stores"], in_stock=r["in_stock"], min_price=r["min_price"], avg_price=r["avg_price"])
-        for c, n in (r.get("categories") or {}).items():
-            v[f"cat.{c}"] = n
+        _cat_counts(v, r)
         for s in r.get("stores_list") or []:
             v[f"shop.{s['slug']}"] = s["n"]
             if s.get("min_price") is not None:

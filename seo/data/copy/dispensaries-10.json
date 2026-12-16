@@ -235,12 +235,12 @@
   },
   "dispo-brooklyn": {
     "intro": [
-      "DISPO Brooklyn is at 588 4th Avenue in Park Slope, Brooklyn, on the wide avenue that runs along the neighborhood's western side. It is one of {hood_shops|word} licensed dispensaries we track in Park Slope, with about {in_stock|about} products at last count, the smallest of the three menus behind Verdi on 7th Avenue and Be. on Flatbush Avenue. Its {brands} brands make a long list for a menu this size, so there is a lot of variety, and Emerald Dispensary on Court Street in Carroll Gardens is not far away.",
-      "Pre-rolls ({cat.pre-rolls}) and edibles ({cat.edibles}) are the two biggest sections, followed by {cat.flower} flower options and {cat.vaporizers} vapes. There are no concentrates on the menu right now, so look elsewhere for dabs. The biggest brands are {top_brands}, and the next names on the list are {more_brands}. The entry price is {min_price} for single Ayrloom 2:1 10 mg THC and 5 mg CBD drinks."
+      "DISPO Brooklyn is at 588 4th Avenue in Park Slope, Brooklyn, on the wide avenue that runs along the neighborhood's western side. It is one of {hood_shops|word} licensed dispensaries we track in Park Slope, alongside Be. on Flatbush Avenue and Verdi on 7th Avenue, and its menu is {hood_place} of them, with about {in_stock|about} products at last count. Its {brands} brands make a long list for a menu this size, so there is a lot of variety, and Emerald Dispensary on Court Street in Carroll Gardens is not far away.",
+      "By section, the menu has {cats_ranked}; anything outside those is thin or missing, so check before making the trip for it. The biggest brands are {top_brands}, and the next names on the list are {more_brands}. The entry price is {min_price} for single Ayrloom 2:1 10 mg THC and 5 mg CBD drinks."
     ],
     "know": [
       "About {in_stock|about} products from {brands} brands, a long brand list for a menu this size.",
-      "Pre-rolls ({cat.pre-rolls}) and edibles ({cat.edibles}) lead; there are no concentrates right now.",
+      "By section: {cats_ranked}.",
       "The biggest brands by product count are {top_brands}.",
       "Cheapest items are Ayrloom 2:1 drinks at {min_price} before tax."
     ],
@@ -251,7 +251,7 @@
       },
       {
         "q": "What does DISPO Brooklyn carry most?",
-        "a": "Pre-rolls and edibles, at {cat.pre-rolls} and {cat.edibles} listings, then flower ({cat.flower}) and vapes ({cat.vaporizers}). {top_brand} has the most products of any brand on the menu, at {top_brand_n}."
+        "a": "{top_cat|cap} and {second_cat}, at {top_cat_n} and {second_cat_n} listings. {top_brand} has the most products of any brand on the menu, at {top_brand_n}."
       },
       {
         "q": "What is the cheapest item at DISPO Brooklyn?",
