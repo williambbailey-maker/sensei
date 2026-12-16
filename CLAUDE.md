@@ -30,7 +30,8 @@ can always be restored cleanly.
   and a 10px marker circle, 44px circle `.thumb`s, underlined inputs/selects/tabs,
   the `—01—` `.rule`, and exactly one `.dotcta` (poster text + →) per screen with
   everything else a `.ghost` text button. Same system on the SEO pages via
-  `seo/build.py` (`CSS`, `AGE_GATE`, `page()`, `build_home()`).
+  `seo/build.py` (`CSS`, `AGE_GATE`, `page()`, `build_home()`; `main` no
+  longer has `AGE_GATE`, see the note under subway-sign).
 
 - **subway-sign** — branch `subway-sign`. The "Subway signage" system: white
   Helvetica Neue (Inter fallback) on near-black (`#0B0B0B` field / `#FFFFFF`
@@ -53,6 +54,14 @@ can always be restored cleanly.
   Since Nov 10, 2026 `main` sets the ink in cream `#F8F4E9` instead of white
   (mist/line/line-strong follow it; bullet letters stay `#FFFFFF`, text on
   cream fills is `#0B0B0B`). The `subway-sign` branch keeps the white version.
+  Since Dec 2026 the static SEO pages on `main` have no 21+ gate (decided
+  27 Oct 2026): `AGE_GATE`, its `#ag` CSS and the `ag-ok` class are gone from
+  `seo/build.py`, and the build fails if a page ships gate markup or more
+  than one `<h1>`. The app's 21+ bottom sheet and the `/start` ad page keep
+  theirs. The checkpoint branches still carry the old gate, but it lives in
+  `seo/`, so restoring a checkpoint's `app/` does not bring it back. Every
+  page that shows prices prints `Prices checked {date}` (the snapshot's
+  `last_scrape`, New York time) under its lead card.
 
 ### How to revert to a checkpoint
 

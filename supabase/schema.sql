@@ -118,16 +118,31 @@ create policy "public insert subscribers"
 -- only the service_role key (pipeline) touches it, and that bypasses RLS.
 
 -- Pipeline health in one call for the weekly report (reports/pull.py).
+-- "matched" is in-stock rows minus the ones the normalizer has not matched,
+-- which a small partial index counts directly. Counting the matched rows
+-- themselves read every in-stock row from the table, took 11-16 s, and the
+-- report got HTTP 500 (the API's 8 s statement timeout). Migration
+-- `pipeline_stats_under_api_timeout`.
+create index if not exists products_instock_unmatched_idx
+  on public.products (store_id) where in_stock and clean_brand is null;
+
 create or replace function public.pipeline_stats(stale_days int default 3)
-returns json language sql stable security definer set search_path = public as $$
+returns json language sql stable security definer
+set search_path = public
+set statement_timeout = '30s'
+as $$
+  with n as (select count(*) c from products where in_stock),
+       u as (select count(*) c from products where in_stock and clean_brand is null)
   select json_build_object(
-    'in_stock',      (select count(*) from products where in_stock),
-    'matched',       (select count(*) from products where in_stock and clean_brand is not null),
+    'in_stock',      (select c from n),
+    'matched',       (select c from n) - (select c from u),
     'active_stores', (select count(*) from stores where active),
     'stale_stores',  (select coalesce(json_agg(s.slug order by s.slug), '[]'::json) from stores s
                       where s.active and not exists (select 1 from products p where p.store_id = s.id
                         and p.last_seen >= now() - make_interval(days => stale_days)))
   );
 $$;
-revoke all on function public.pipeline_stats(int) from public;
+-- Report-only: anon and authenticated are named because Supabase grants
+-- them execute on new functions by default.
+revoke all on function public.pipeline_stats(int) from public, anon, authenticated;
 grant execute on function public.pipeline_stats(int) to service_role;

@@ -85,6 +85,12 @@ jobs:
           echo "route trail:      $(grep -c 'class="trail"' seo.html)  old crumb: $(grep -c 'class="crumb"' seo.html)"
           echo "og:image + instagram: $(grep -c 'og:image' seo.html) $(grep -c 'instagram.com/sensei.nyc' seo.html)"
           echo "sign-up (want 0): $(grep -c 'id="drop-open"' seo.html)  old box: $(grep -c 'notice drop' seo.html)"
+          curl $C -o oc.html "$B/dispensaries/oc-dispensary/"
+          echo "oc-dispensary age gate (want 0 0): $(grep -c 'id="ag"' oc.html) $(grep -c 'ag-ok' oc.html)  <h1> count (want 1): $(grep -o '<h1[ >]' oc.html | wc -l)"
+          echo "oc-dispensary price date:   $(grep -oE 'Prices checked <time datetime="[0-9-]+">[^<]+' oc.html | sed 's/<time datetime=//')  dateModified: $(grep -oE '"dateModified": "[0-9-]+"' oc.html | head -1)"
+          echo "refresh nightly (want 0 0): $(grep -c 'refresh nightly' oc.html) $(cat index-*.js 2>/dev/null | grep -c 'refresh nightly')  menu says: $(grep -oE 'last checked [^.]+' oc.html | head -1)"
+          KEYFILE=$(ls app/public | grep -E '^[0-9a-f]{32}\.txt$' | head -1)
+          echo "IndexNow key file:          $(curl $C -o /dev/null -w '%{http_code}' "$B/$KEYFILE")  matches: $([ "$(curl $C "$B/$KEYFILE")" = "${KEYFILE%.txt}" ] && echo yes || echo no)"
           for p in /terms/ /privacy/ /about/; do
             curl $C -o legal.html -w "%{http_code}  $p  " "$B$p"; echo "$(grep -oE '<h1>[^<]*</h1>' legal.html)  back bar: $(grep -c 'class="sh-bar"' legal.html)  exit pill: $(grep -c 'class="sf-pill"' legal.html)"
           done

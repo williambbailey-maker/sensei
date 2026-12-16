@@ -1,0 +1,53 @@
+name: IndexNow
+
+# Tells Bing and the other IndexNow engines which pages changed, as soon as
+# the new build is live. Runs when a push to main changes the built SEO pages.
+# It waits for Vercel to serve the new sitemap, then sends the URLs whose
+# <lastmod> moved in that build (seo/data/changed.json).
+#
+# Run it by hand with "all" ticked to send every URL in the sitemap.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "seo/dist/**"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Send every sitemap URL, not only the ones that changed"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Wait for the deploy (live sitemap and key file match this commit)
+        run: |
+          KEYFILE=$(ls app/public | grep -E '^[0-9a-f]{32}\.txt$' | head -1)
+          test -n "$KEYFILE" || { echo "no IndexNow key file in app/public"; exit 1; }
+          for i in $(seq 1 41); do
+            if curl -fsS -H 'Cache-Control: no-cache' "https://sensei.nyc/sitemap.xml?t=$(date +%s)" -o live.xml \
+               && cmp -s live.xml seo/dist/sitemap.xml \
+               && [ "$(curl -fsS "https://sensei.nyc/$KEYFILE?t=$(date +%s)")" = "${KEYFILE%.txt}" ]; then
+              echo "Live after about $(( (i - 1) * 15 ))s"; exit 0
+            fi
+            sleep 15
+          done
+          echo "sensei.nyc is not serving this commit's sitemap and key file after 10 minutes"
+          exit 1
+
+      - name: Send to IndexNow
+        run: python3 seo/indexnow.py ${{ inputs.all && '--all' || '' }}
