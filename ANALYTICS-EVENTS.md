@@ -171,5 +171,7 @@ Passive signals: recorded, but not counted as "did something" in reports.
 In the app the 21+ question is now a sheet pinned to the bottom of the screen,
 with the page visible (but inert) behind it. `age_gate_shown`, `age_gate_yes`
 and `age_gate_no` from the app carry `variant: "sheet"`; earlier rows (the
-full-screen gate) have no `variant`. The static SEO pages keep their own
-full-screen gate and don't send these events.
+full-screen gate) have no `variant`. The static SEO pages have no 21+ check
+at all (their full-screen gate was removed in Dec 2026, decided 27 Oct 2026)
+and never sent these events. The app's sheet and the `/start` sheet are the
+only places the question is asked.

@@ -4,7 +4,8 @@ name: Analytics check
 # marked internal with ?me=1 so they never count in any report:
 #   1. a phone visitor from a Meta-tagged link who taps a deal (app)
 #   2. a phone visitor on /deals who picks a product type and opens a deal
-#   3. a phone visitor on a static page from a ?src= link
+#   3. a phone visitor on a static page from a ?src= link (static pages
+#      have no 21+ check, so nothing is answered there)
 #   4. a bare headless browser, which must NOT be recorded
 #   5. a phone visitor who answers "I'm under 21" at the age check
 #   6. a phone visitor from an ad link to /start who answers Yes there and
@@ -65,7 +66,11 @@ jobs:
               const row = p.locator('.results-list .row').first()
               if (await row.count()) { await row.click(); await p.waitForTimeout(800); console.log('          tapped a deal; product detail open: ' + (await p.getByRole('dialog').isVisible().catch(() => false))) } else console.log('          no deals to tap')
             })
-            await visit(b, `https://sensei.nyc/brands/wyld/?me=1&src=check-${RUN}`, true)
+            await visit(b, `https://sensei.nyc/brands/wyld/?me=1&src=check-${RUN}`, true, async (p) => {
+              const gate = await p.locator('#ag').count(), h1 = await p.locator('h1').count()
+              console.log('          static page: age gate present: ' + (gate > 0) + ' · <h1> count: ' + h1 + ' · ' + ((await p.locator('.checked').first().textContent().catch(() => '')) || 'no price date'))
+              if (gate > 0 || h1 !== 1) { console.log('          FAIL: static page should have no age gate and one <h1>'); process.exitCode = 1 }
+            }, 'none')
             await visit(b, `https://sensei.nyc/?me=1&utm_source=meta&utm_medium=paid&utm_campaign=analytics-check&utm_content=check-${RUN}-headless`, false)
             await visit(b, `https://sensei.nyc/?me=1&utm_source=meta&utm_medium=paid&utm_campaign=analytics-check&utm_content=check-${RUN}-under21`, true, null, 'no')
             // The ad entry page: answer Yes there; the app must open at / with the

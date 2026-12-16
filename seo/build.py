@@ -167,6 +167,27 @@ CAT_SLUGS = {c["category"] for c in SITE["categories"]}
 # The site's headline numbers, from the database's site_stats() (same
 # definition the app uses): a shop is an active store with at least one item
 # in stock; neighborhoods are those with such a shop; items are in stock there.
+# When prices were last checked: the newest scrape in the snapshot, as a New
+# York calendar date. Printed on every page that shows prices, set as
+# dateModified in its JSON-LD, and (because it sits in <main>) part of the
+# page fingerprint that moves <lastmod>.
+def _scrape_date():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    m = re.match(r"(\d{4}-\d\d-\d\d)[T ](\d\d:\d\d:\d\d)(?:\.(\d+))?(Z|[+-]\d\d:?\d\d)?$", SITE["last_scrape"])
+    if not m:
+        raise SystemExit(f"site.json last_scrape is not a timestamp: {SITE['last_scrape']!r}")
+    day, clock, frac, tz = m.groups()
+    tz = "+00:00" if tz in (None, "Z") else (tz if ":" in tz else tz[:3] + ":" + tz[3:])
+    t = datetime.fromisoformat(f"{day}T{clock}.{(frac or '0')[:6].ljust(6, '0')}{tz}")
+    return t.astimezone(ZoneInfo("America/New_York")).date()
+_CHECKED = _scrape_date()
+CHECKED_ISO = _CHECKED.isoformat()                                   # 2026-12-15
+CHECKED_DATE = (f"{_CHECKED.day} " + "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[_CHECKED.month - 1]
+                + f" {_CHECKED.year}")                                # 15 Dec 2026
+PRICES_CHECKED = f'<p class="checked">Prices checked <time datetime="{CHECKED_ISO}">{CHECKED_DATE}</time></p>'
+PRICE_PAGES = ("dispensary", "neighborhood", "brand", "category", "index")
+
 STATS = SITE.get("stats") or {"shops": len(SITE["dispensaries"]), "neighborhoods": len(SITE["neighborhoods"]),
                               "in_stock": sum(c["in_stock"] for c in SITE["categories"])}
 
@@ -200,7 +221,6 @@ button{font-family:inherit;font-size:inherit;letter-spacing:inherit;cursor:point
 .burger-x::before,.burger-x::after{top:6px;left:-2px;width:22px;box-shadow:none}
 .burger-x::before{transform:rotate(45deg)}.burger-x::after{transform:rotate(-45deg)}
 /* roles */
-.mark{font-size:clamp(64px,19vw,88px);font-weight:700;letter-spacing:-.05em;line-height:.9;margin:54px 0 0}
 .lede{font-size:21px;font-weight:400;line-height:1.3;margin:22px 0 0;max-width:22ch;letter-spacing:-.015em}
 .lede.sm{font-size:17px;max-width:34ch;margin-top:14px}
 .poster,h1{font-size:32px;font-weight:700;letter-spacing:-.03em;line-height:1;margin:14px 0 0}
@@ -345,6 +365,7 @@ main>h1:first-child{font-size:clamp(64px,19vw,88px);letter-spacing:-.05em;line-h
 .hero .bn{font-size:13px;font-weight:700;margin:26px 0 0}
 .hero h2{font-size:32px;font-weight:700;letter-spacing:-.03em;line-height:1;margin:14px 0 0}
 .hero p{font-size:15px;color:var(--mist);margin:12px 0 0;line-height:1.45}
+.checked{font-size:13px;color:var(--mist);margin:14px 0 0}
 /* section heads: a 2px rule, then a kicker */
 .sh{font-size:13px;font-weight:700;margin:40px 0 0}
 .sh::before{content:"";display:block;height:2px;background:var(--ink);margin-bottom:26px}
@@ -385,13 +406,6 @@ main>h1:first-child{font-size:clamp(64px,19vw,88px);letter-spacing:-.05em;line-h
 .xl .xk{font-size:11px;color:var(--mist)}
 .xl .xv{font-size:17px;font-weight:700;letter-spacing:-.02em;margin-top:4px}
 .xl .xd{font-size:13px;color:var(--mist);margin-top:2px}
-/* age gate */
-#ag{position:fixed;inset:0;z-index:90;background:var(--field);overflow:hidden;touch-action:none}
-#ag .box{max-width:520px;margin:0 auto;padding:0 28px 60px}
-#ag .cta{margin-top:34px}
-#ag .ghost{display:block;margin-top:22px}
-.ag-ok #ag{display:none}
-html:not(.ag-ok) body{overflow:hidden}
 /* menu: full-screen sheet, slides in from the left */
 #menu{position:fixed;inset:0;z-index:80;background:var(--field);overflow:auto;display:none}
 #menu .mbody{max-width:520px;margin:0 auto;padding:0 28px 40px}
@@ -416,7 +430,7 @@ html:not(.ag-ok) body{overflow:hidden}
    link), index lists run two columns, the footer and menu spread out. */
 @media (min-width:900px){
 .wrap{max-width:1160px;padding:0 48px 96px}
-main>h1:first-child,.mark{font-size:clamp(84px,7.2vw,108px)}
+main>h1:first-child{font-size:clamp(84px,7.2vw,108px)}
 .poster,h1{font-size:52px}
 .lede.sm{font-size:19px;max-width:52ch}
 .lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-areas:"lead side" "rest side";column-gap:80px;align-items:start}
@@ -432,7 +446,6 @@ main>h1:first-child,.mark{font-size:clamp(84px,7.2vw,108px)}
 .end .ft .contact{margin-top:40px}
 .end .ft .foot-mark{margin-top:48px}
 .end .ft .legal{max-width:720px}
-#ag .box{max-width:820px;padding:0 48px 60px}
 #menu .mbody{max-width:1160px;padding:0 48px 56px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:48px;align-items:start}
 #menu .mbody>.top{grid-column:1/-1}
 }
@@ -472,7 +485,7 @@ def menu_html(path, counts):
 {row("", "Cart", "Open in the app", f"{APP}/?entry=cart")}
 </div>
 <div class="grp"><div class="k">About</div>
-<p class="about">Sensei is an independent guide to New York's licensed dispensaries. Prices and stock come from each shop's live menu and refresh nightly. We don't sell anything (<u>including your personal information</u>); you order on the dispensary's own site.</p>
+<p class="about">Sensei is an independent guide to New York's licensed dispensaries. Prices and stock come from each shop's live menu, last checked {CHECKED_DATE}. We don't sell anything (<u>including your personal information</u>); you order on the dispensary's own site.</p>
 <span class="meta">21+ · adults in New York State</span>
 </div></div></div>
 <script>(function(){{var h=document.documentElement,o=document.getElementById('menu-open'),c=document.getElementById('menu-close');
@@ -483,18 +496,6 @@ window.addEventListener('popstate',close);document.addEventListener('keydown',fu
 }})();</script>"""
 
 MENU_COUNTS = (STATS["shops"], STATS["neighborhoods"], STATS["in_stock"])
-
-AGE_GATE = """
-<div id="ag" role="dialog" aria-label="Age check" aria-modal="true"><div class="box">
-<div class="top"><span class="tl"><span class="wm">Sensei</span></span></div>
-<h1 class="mark">Are you<br>21 or<br>older?</h1>
-<p class="lede">Cannabis products are for adults 21 and over in New York State.</p>
-<button class="cta" id="agy" type="button"><span>Yes, I'm 21 or older</span><span>→</span></button>
-<a class="ghost" href="https://www.google.com">I'm under 21</a></div></div>
-<script>(function(){var K='sensei_age_ok';try{if(sessionStorage.getItem(K)==='1')document.documentElement.classList.add('ag-ok')}catch(e){}
-var y=document.getElementById('agy');if(y)y.onclick=function(){document.documentElement.classList.add('ag-ok');try{sessionStorage.setItem(K,'1')}catch(e){}}})();</script>
-<noscript><style>#ag{display:none}</style></noscript>
-"""
 
 def pkey(brand, name):
     # Canonical product key — same slug the app uses (analytics.ts productKey).
@@ -611,14 +612,16 @@ def _lean_analytics(js):
     return js[:tail] + "window.senseiEv=function(n,p){ev(n,p);return GEO;};\n})();\n</script>"
 def page(title, desc, path, jsonld, body, page_type=None, ctx=None, secondary=None):
     canon = SITE_URL + path
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(j)}</script>' for j in jsonld)
     # The top line's right side names the borough on shop and neighborhood
     # pages; everything else is the city. Not an analytics property.
     ctx = dict(ctx or {})
     place = ctx.pop("borough", None) or "New York City"
-    # Secondary pages (terms, privacy, about) skip the 21+ check: they are
-    # marked cleared up front and carry no gate.
-    return f"""<!doctype html><html lang="en"{' class="ag-ok"' if secondary else ''}><head><meta charset="utf-8">
+    # No 21+ check on these pages (removed Dec 2026; decision of 27 Oct 2026).
+    # The app keeps its own bottom sheet and /start asks on the first tap.
+    if page_type in PRICE_PAGES and jsonld:
+        jsonld = [{**jsonld[0], "dateModified": CHECKED_ISO}] + list(jsonld[1:])
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(j)}</script>' for j in jsonld)
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -637,7 +640,7 @@ def page(title, desc, path, jsonld, body, page_type=None, ctx=None, secondary=No
 {_secondary_open(secondary) if secondary else ''}<div class="wrap">
 {'' if secondary else _TOP}
 <main>{body}</main>
-{_secondary_close(secondary) if secondary else _end(path) + menu_html(path, MENU_COUNTS)}{'' if secondary else AGE_GATE + TRAIL_JS}{analytics_js(page_type, ctx)}</body></html>
+{_secondary_close(secondary) if secondary else _end(path) + menu_html(path, MENU_COUNTS)}{'' if secondary else TRAIL_JS}{analytics_js(page_type, ctx)}</body></html>
 """
 
 _TOP = '<div class="top"><a class="wm" href="/">Sensei</a><button class="mnu" type="button" id="menu-open" aria-label="Menu"><span class="burger"></span>Menu</button></div>'
@@ -822,7 +825,8 @@ def build_dispensary(d):
 <div class="hero"><div class="bn">{esc(d.get('neighborhood') or 'NYC')} · live menu</div>
 <h2>Shop {esc(d['name'])} on Sensei</h2>
 <p>Compare every item here against nearby NYC shops — then order where it's cheapest.</p>
-<a class="cta" href="{app_store(d['slug'])}" data-ev="menu" data-dispensary="{esc(d['name'])}"><span>Browse {esc(d['name'])}</span><span>→</span></a></div></aside>
+<a class="cta" href="{app_store(d['slug'])}" data-ev="menu" data-dispensary="{esc(d['name'])}"><span>Browse {esc(d['name'])}</span><span>→</span></a></div>
+{PRICES_CHECKED}</aside>
 <div class="rest"><div class="sh">What's on the shelf</div>{cats}
 <div class="sh">Top brands here</div><div class="chips">{bchips}</div>
 <div class="sh">Featured right now</div>{feat}
@@ -865,7 +869,8 @@ def build_neighborhood(n):
 <div class="hero"><div class="bn">{n['stores']} shops · one search</div>
 <h2>Shop all of {esc(n['neighborhood'])} on Sensei</h2>
 <p>Every {esc(n['neighborhood'])} menu in one place, sorted by price and distance.</p>
-<a class="cta" href="{app_hood(n['neighborhood'])}" data-ev="menu"><span>Shop {esc(n['neighborhood'])}</span><span>→</span></a></div></aside>
+<a class="cta" href="{app_hood(n['neighborhood'])}" data-ev="menu"><span>Shop {esc(n['neighborhood'])}</span><span>→</span></a></div>
+{PRICES_CHECKED}</aside>
 <div class="rest"><div class="sh">Filter {esc(n['neighborhood'])} by category</div>{cats}
 <div class="sh">Dispensaries in {esc(n['neighborhood'])}</div>{stores}
 <div class="sh">Popular right now</div>{feat}
@@ -910,7 +915,8 @@ def build_brand(b):
 <div class="hero"><div class="bn">Carried at {b['stores']} shops</div>
 <h2>See every store stocking {esc(b['brand'])}</h2>
 <p>Compare {esc(b['brand'])} prices across all {b['stores']} NYC shops on Sensei.</p>
-<a class="cta" href="{app_brand(b['brand'])}" data-ev="menu" data-brand="{esc(b['brand'])}"><span>Find {esc(b['brand'])} nearby</span><span>→</span></a></div></aside>
+<a class="cta" href="{app_brand(b['brand'])}" data-ev="menu" data-brand="{esc(b['brand'])}"><span>Find {esc(b['brand'])} nearby</span><span>→</span></a></div>
+{PRICES_CHECKED}</aside>
 <div class="rest"><div class="sh">What {esc(b['brand'])} makes</div><div class="chips">{cchips}</div>
 <div class="sh">Stores carrying {esc(b['brand'])}</div>{stores}
 <div class="sh">Popular {esc(b['brand'])} products</div>{feat}
@@ -951,7 +957,8 @@ def build_category(c):
 <div class="hero"><div class="bn">{c['brands']} brands · {c['stores']} shops</div>
 <h2>Find the best {esc(label.lower())} near you</h2>
 <p>Every NYC {esc(label.lower())} listing, ranked by price and distance on Sensei.</p>
-<a class="cta" href="{app_cat(cat)}" data-ev="menu" data-cat="{esc(cat)}"><span>Browse {esc(label.lower())}</span><span>→</span></a></div></aside>
+<a class="cta" href="{app_cat(cat)}" data-ev="menu" data-cat="{esc(cat)}"><span>Browse {esc(label.lower())}</span><span>→</span></a></div>
+{PRICES_CHECKED}</aside>
 <div class="rest"><div class="sh">Top {esc(label.lower())} brands</div><div class="chips">{bchips}</div>
 <div class="sh">Where it's stocked</div><div class="chips">{hchips}</div>
 <div class="sh">Featured {esc(label.lower())}</div>{feat}
@@ -1047,6 +1054,7 @@ def _index(path, title, h1, lede, rows, crumb_name, exclude):
 {trail([("Sensei", "/"), (crumb_name, path)])}
 <h1>{esc(h1)}</h1>
 <p class="lede sm">{esc(lede)}</p>
+{PRICES_CHECKED}
 <div class="sh">{len(rows)} {esc(crumb_name.lower())}</div><div class="shops">{body_rows}</div>
 <div class="sh">Explore Sensei</div>{crosslinks(**exclude)}
 """
@@ -1131,7 +1139,7 @@ def build_about():
     body = f"""
 <div class="doc-head"><h1>About Sensei</h1></div>
 <div class="doc">
-<p>Sensei is an independent guide to New York's licensed dispensaries. Prices and stock come from each shop's live menu and refresh nightly. We don't sell anything (<u>including your personal information</u>); you order on the dispensary's own site.</p>
+<p>Sensei is an independent guide to New York's licensed dispensaries. Prices and stock come from each shop's live menu, last checked {CHECKED_DATE}. We don't sell anything (<u>including your personal information</u>); you order on the dispensary's own site.</p>
 <p>Right now that's {STATS["shops"]} licensed shops across {STATS["neighborhoods"]} neighborhoods.</p>
 <p>21+ only · adults in New York State.</p>
 <p>Questions or corrections? Email <a href="mailto:hello@sensei.nyc">hello@sensei.nyc</a>.</p>
@@ -1186,6 +1194,7 @@ def css_without(css, words):
     return "\n".join(out)
 
 START_CSS = """
+body{overflow:hidden}
 .st{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;max-width:560px;margin:0 auto;padding:0 16px}
 .st-main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:36px 0 40px}
 .st .bullets{margin:0;gap:10px}
@@ -1311,7 +1320,12 @@ def build_start():
 # A page's <lastmod> moves only when what Google reads on it changes: its
 # title, description and <main> content. Design-only rebuilds (CSS, menu,
 # footer) keep the old date. State lives in seo/data/lastmod.json.
+# The "Prices checked" date is part of <main> on every page that shows prices,
+# so a new scrape date moves those pages' <lastmod> even if nothing else did.
+# The URLs whose date moved in this build go to seo/data/changed.json, which
+# seo/indexnow.py sends to IndexNow after the deploy.
 LASTMOD_FILE = ROOT / "data" / "lastmod.json"
+CHANGED_FILE = ROOT / "data" / "changed.json"
 
 def page_fingerprint(path, home_block):
     import hashlib
@@ -1330,7 +1344,7 @@ def update_lastmod(paths, home_block):
     prev = json.loads(LASTMOD_FILE.read_text()) if LASTMOD_FILE.exists() else {}
     # First run: date every page by the snapshot it was built from.
     today = datetime.date.today().isoformat() if prev else SITE["generatedAt"]
-    out, changed = {}, 0
+    out, moved = {}, []
     for p in paths:
         h = page_fingerprint(p, home_block)
         old = prev.get(p)
@@ -1338,7 +1352,16 @@ def update_lastmod(paths, home_block):
             out[p] = old
         else:
             out[p] = {"hash": h, "date": today}
-            changed += 1
+            moved.append(p)
+    changed = len(moved)
+    # A second build on the same day adds to that day's list instead of
+    # wiping it, so nothing is lost between a rebuild and the push.
+    was = json.loads(CHANGED_FILE.read_text()) if CHANGED_FILE.exists() else {}
+    urls = [SITE_URL + p for p in moved]
+    if was.get("date") == today:
+        live = {SITE_URL + p for p in paths}
+        urls = [u for u in was.get("urls", []) if u in live and u not in urls] + urls
+    CHANGED_FILE.write_text(json.dumps({"date": today, "urls": sorted(urls)}, indent=1) + "\n")
     # Keep entries for pages no longer built, so a page that returns keeps history.
     for p, v in prev.items():
         out.setdefault(p, v)
@@ -1472,6 +1495,22 @@ if __name__ == "__main__":
             bad.append(str(f.relative_to(DIST)))
     if bad:
         raise SystemExit("placeholder text found in: " + ", ".join(bad))
+    # Every page has exactly one <h1> and no age gate; every page that shows
+    # prices says when they were checked, inside <main>.
+    for f in DIST.rglob("index.html"):
+        t = f.read_text(); rel = str(f.relative_to(DIST))
+        h1s = len(re.findall(r"<h1[\s>]", t))
+        if h1s != 1:
+            bad.append(f"{rel}: {h1s} <h1>")
+        # ("21 or older" alone is not the test: shop FAQs and the Terms say it.)
+        if any(x in t for x in ('id="ag"', 'id="agy"', "sensei_age_ok", "ag-ok", "I'm under 21")):
+            bad.append(f"{rel}: age gate")
+        if rel.split("/")[0] in ("dispensaries", "neighborhoods", "brands", "nyc"):
+            main = t.split("<main>", 1)[-1].split("</main>", 1)[0]
+            if PRICES_CHECKED not in main or f'"dateModified": "{CHECKED_ISO}"' not in t:
+                bad.append(f"{rel}: no price date")
+    if bad:
+        raise SystemExit("page checks failed: " + "; ".join(bad))
     print(f"Built {len(paths)} pages → {DIST}")
     print(f"  sitemap dates changed on {changed} page(s) · {len(redirects)} redirect(s) in app/vercel.json")
     print(f"  {len(PAGE_DISPS)} of {len(SITE['dispensaries'])} live shops have pages "
