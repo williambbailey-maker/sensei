@@ -314,7 +314,7 @@
   "florist-farms": {
     "intro": [
       "Florist Farms is a New York grower from Cortland, carried at {shops} of the {city.shops} licensed dispensaries we track with about {in_stock|about} products. It is one of the broadest home-grown lines: {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes, {cat.edibles} edibles and {cat.flower} flower listings, with the pre-rolls including live resin infused singles and five-packs. It is one of the most stocked pre-roll brands in the city.",
-      "Prices start at {min_price}, with infused pre-roll singles, five-packs and eighths of flower each a step up before tax. The brand's depth is concentrated at a few shops: {top_shops} list the most. The lowest entry price for the brand is at {low_shop}, from {low_shop_min}."
+      "Prices start at {min_price}, with infused pre-roll singles, five-packs and eighths of flower each a step up before tax. The brand's depth is concentrated at a few shops: {top_shops} list the most. The lowest entry price for the brand right now is at {low_shop}, from {low_shop_min}."
     ],
     "know": [
       "Carried at {shops} of {city.shops} licensed shops; about {in_stock|about} products.",
