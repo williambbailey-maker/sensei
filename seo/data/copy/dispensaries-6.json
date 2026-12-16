@@ -235,11 +235,11 @@
   },
   "sky-high-club": {
     "intro": [
-      "Sky High Club is at 129 Loisaida Avenue in the East Village, which is Avenue C near 8th Street, deep in Alphabet City. It is the smallest licensed dispensary we track in the East and West Village, with about {in_stock|about} products from {brands} brands. Edibles lead at {cat.edibles} listings, followed by {cat.pre-rolls} pre-rolls, {cat.flower} flower options and {cat.vaporizers} vapes, with {cat.concentrates|word} concentrates.",
+      "Sky High Club is at 129 Loisaida Avenue in the East Village, which is Avenue C near 8th Street, deep in Alphabet City. It is the smallest licensed dispensary we track in the East and West Village, with about {in_stock|about} products from {brands} brands. Flower leads at {cat.flower} listings, followed by {cat.edibles} edibles and {cat.pre-rolls} pre-rolls. There are no vapes or concentrates on the menu right now.",
       "The biggest brands on the menu are {top_brands}, then {more_brands}. The entry price is {min_price}, and single pre-rolls from Road Trip, Cheech & Chong, BudJet and Sunday, including a Blue Dream and a Lemon Cherry Gelato, are among the cheaper items. PRYZM on Avenue B and Gotham on the Bowery each carry far more products within a ten-minute walk, so Sky High Club is the convenient option for the far east side of the neighborhood."
     ],
     "know": [
-      "About {in_stock|about} products from {brands} brands; edibles ({cat.edibles}) and pre-rolls ({cat.pre-rolls}) lead, with flower at {cat.flower}.",
+      "About {in_stock|about} products from {brands} brands; flower ({cat.flower}) and edibles ({cat.edibles}) lead, with pre-rolls at {cat.pre-rolls}.",
       "{top_brand} is the biggest brand on the menu, with {top_brand_n} products.",
       "Entry price is {min_price}; single pre-rolls are among the cheaper items.",
       "PRYZM on Avenue B is the nearest larger licensed menu."
