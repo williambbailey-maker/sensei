@@ -1322,8 +1322,11 @@ def build_start():
 # footer) keep the old date. State lives in seo/data/lastmod.json.
 # The "Prices checked" date is part of <main> on every page that shows prices,
 # so a new scrape date moves those pages' <lastmod> even if nothing else did.
-# The URLs whose date moved in this build go to seo/data/changed.json, which
-# seo/indexnow.py sends to IndexNow after the deploy.
+# seo/data/changed.json lists the URLs whose entry differs from the last
+# commit's lastmod.json, i.e. what changed since the pages that are live;
+# seo/indexnow.py sends them to IndexNow after the deploy. Measuring against
+# the commit (not the previous build) means rebuilding twice before a push
+# loses nothing, and a rebuild after a push lists only what is new.
 LASTMOD_FILE = ROOT / "data" / "lastmod.json"
 CHANGED_FILE = ROOT / "data" / "changed.json"
 
@@ -1338,6 +1341,15 @@ def page_fingerprint(path, home_block):
         main = re.search(r"<main>(.*?)</main>", html, re.S)
         text = "\n".join(m.group(1) if m else "" for m in (title, desc, main))
     return hashlib.sha256(text.encode()).hexdigest()[:16]
+
+def _committed_lastmod():
+    import subprocess
+    try:
+        r = subprocess.run(["git", "show", "HEAD:seo/data/lastmod.json"], cwd=ROOT.parent,
+                           capture_output=True, text=True, timeout=20)
+        return json.loads(r.stdout) if r.returncode == 0 else None
+    except Exception:
+        return None
 
 def update_lastmod(paths, home_block):
     import datetime
@@ -1354,13 +1366,11 @@ def update_lastmod(paths, home_block):
             out[p] = {"hash": h, "date": today}
             moved.append(p)
     changed = len(moved)
-    # A second build on the same day adds to that day's list instead of
-    # wiping it, so nothing is lost between a rebuild and the push.
-    was = json.loads(CHANGED_FILE.read_text()) if CHANGED_FILE.exists() else {}
-    urls = [SITE_URL + p for p in moved]
-    if was.get("date") == today:
-        live = {SITE_URL + p for p in paths}
-        urls = [u for u in was.get("urls", []) if u in live and u not in urls] + urls
+    base = _committed_lastmod()
+    if base is None:  # no git here: fall back to what this build moved
+        urls = [SITE_URL + p for p in moved]
+    else:
+        urls = [SITE_URL + p for p in paths if base.get(p) != out[p]]
     CHANGED_FILE.write_text(json.dumps({"date": today, "urls": sorted(urls)}, indent=1) + "\n")
     # Keep entries for pages no longer built, so a page that returns keeps history.
     for p, v in prev.items():
