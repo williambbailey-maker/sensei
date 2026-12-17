@@ -1,0 +1,84 @@
+name: One-go test (temporary)
+
+# Temporary checks for the one-go branch, run on every push to it. Read-only
+# against the database (one seo_snapshot() call, reads of pipeline_runs and
+# products), and it never pushes or sends mail: every publish step runs with
+# REFRESH_MODE=dry-run. Removed before one-go is merged.
+
+on:
+  push:
+    branches: [one-go]
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: one-go-test
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      REFRESH_MODE: dry-run
+      REFRESH_EMAIL_TO: hello@sensei.nyc
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: "1. Snapshot: seo_snapshot() against the committed site.json"
+        run: |
+          start=$(date +%s)
+          python3 seo/snapshot.py --check || true
+          echo "took $(( $(date +%s) - start ))s"
+
+      - name: "2. Cheap check: is there a new finished refresh? (should say no, in seconds)"
+        run: |
+          start=$(date +%s)
+          python3 seo/refresh_publish.py check
+          echo "took $(( $(date +%s) - start ))s"
+          git status --porcelain | wc -l | xargs echo "files changed by the check:"
+
+      - name: Install the app's packages (for the build check)
+        run: npm ci --prefix app --no-audit --no-fund
+
+      - name: "3. Publish dry run on real data (newest full run, forced; no push, no email)"
+        env:
+          REFRESH_FORCE: "1"
+          REFRESH_OUT: ${{ runner.temp }}/dry
+        run: |
+          python3 seo/refresh_publish.py run || echo "exit $?"
+          echo "--- what a real publish would commit:"
+          git status --porcelain --untracked-files=all | awk '{print $2}' | awk -F/ '{print $1"/"$2"/"$3}' | sort | uniq -c | sort -rn | head -15
+          git diff --stat -- seo/data/site.json app/src/lib/snapshotStats.json | tail -3
+          git checkout -q -- . && git clean -qfd -- app seo
+
+      - name: "4. Bad-run test flag (no push, no email)"
+        env:
+          REFRESH_TEST: bad-run
+          REFRESH_OUT: ${{ runner.temp }}/bad
+        run: |
+          python3 seo/refresh_publish.py run || echo "exit $?"
+          git status --porcelain | wc -l | xargs echo "files changed by the bad run:"
+
+      - name: Attach both emails
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: one-go-test-emails
+          path: |
+            ${{ runner.temp }}/dry/email/
+            ${{ runner.temp }}/bad/email/
+          if-no-files-found: warn
+          retention-days: 14
