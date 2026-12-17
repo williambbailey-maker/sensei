@@ -65,7 +65,7 @@ can always be restored cleanly.
   Since Dec 17, 2026 the home carries deals: a "Best deals"
   sign (`.deals-title`: the orange D line bullet and the words at 46px, 68px
   on desktop) under the masthead (on desktop, a full row under the masthead
-  and the ways-in rows, which no longer carry a "Start here" title) with
+  and the ways-in rows, which no longer carry a "Start here" title or a Deals row; Deals stays in the menu's Find group) with
   three `.dcard`s (112px untreated square
   photo with the `.deal-pct` tag on it, name, brand, 26px sale price beside
   the struck regular price, shop; stacked on phones, three across on

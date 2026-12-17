@@ -2,7 +2,8 @@ import { BOROUGHS } from '../lib/labels'
 
 // The ways in, as lettered line bullets in their real MTA colors
 // (letters, not numbers: they are doors, not steps). The menu's Find group
-// uses the same bullets.
+// uses the same bullets, and is where the Deals row lives: on the home the
+// "Best deals" sign is the way into deals, so the home rows leave it out.
 export type Way = 'near' | 'borough' | 'search' | 'all'
 export type WayKey = Way | 'deals'
 
@@ -17,6 +18,8 @@ export function wayTitle(key: WayKey): string {
   return WAYS.find((w) => w.key === key)?.title ?? ''
 }
 
+const HOME_WAYS = WAYS.filter((w) => w.key !== 'deals')
+
 export function Ways({ onPick, busy, error }: { onPick: (w: WayKey) => void; busy?: WayKey | null; error?: string }) {
   return (
     <section className="wrap ways-section" aria-label="Ways to browse">
@@ -26,7 +29,7 @@ export function Ways({ onPick, busy, error }: { onPick: (w: WayKey) => void; bus
         </p>
       )}
       <div className="ways ways-big" style={{ marginTop: error ? 12 : 40 }}>
-        {WAYS.map((w) => (
+        {HOME_WAYS.map((w) => (
           <button key={w.key} type="button" onClick={() => onPick(w.key)} disabled={busy != null} className="way">
             <span className="way-l">
               <span className={`mb ${w.dark ? 'y' : ''}`} style={{ background: w.color }}>
