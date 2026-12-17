@@ -66,7 +66,7 @@ export function AgeGate({ onConfirm }: { onConfirm: () => void }) {
   }
 
   return (
-    <div ref={sheet} className="agesheet" role="dialog" aria-modal="true" aria-labelledby="agesheet-q" onKeyDown={trap}>
+    <div ref={sheet} className="agesheet" data-nosnippet role="dialog" aria-modal="true" aria-labelledby="agesheet-q" onKeyDown={trap}>
       <div className="wrap">
         <div className="agesheet-in">
           <h2 id="agesheet-q" className="agesheet-q">
