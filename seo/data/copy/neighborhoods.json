@@ -466,5 +466,471 @@
         "a": "1906 Boost tablets at Verdi Park Slope, sold as a two-pack for {min_price}. Be.'s cheapest items cost much more."
       }
     ]
+  },
+  "bay-ridge": {
+    "intro": [
+      "Both of Bay Ridge's licensed dispensaries are on Third Avenue, the commercial strip a block west of Fourth Avenue, so you can check one and walk to the other. Kaya Bliss at 8412 3rd Avenue, near 84th Street, lists about {shop.kayabliss-bayridge|about} products. Hii Bay Ridge is further south on the same avenue at 9206 3rd Avenue, near 92nd Street, with about {shop.hii-3rd-ave|about}. Together the {shops|word} shops hold about {in_stock|about} items in stock across {categories|word} product types. Bay Ridge sits on the Narrows in southwest Brooklyn, with Shore Road and its waterfront park on the west side, Sunset Park to the north and Dyker Heights to the east.",
+      "The combined shelf runs to {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes, {cat.flower} flower listings and {cat.edibles} edibles, plus {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals. Kaya Bliss stocks Ruby Farms, STIIIZY, Ayrloom, Jaunty, Rove and Cannabals in depth. Hii Bay Ridge carries a lot of MFNY, along with STIIIZY, Jeeter, Jaunty, 518 Hollow and Ayrloom. STIIIZY, Jaunty and Ayrloom appear on both menus, which makes Third Avenue a good place to compare what the same brand costs at counters about eight blocks apart. Of the products featured on this page, the least expensive is {min_price}."
+    ],
+    "know": [
+      "Both shops are on Third Avenue: Kaya Bliss at number 8412 and Hii Bay Ridge at number 9206.",
+      "Kaya Bliss lists about {shop.kayabliss-bayridge|about} products; Hii Bay Ridge lists about {shop.hii-3rd-ave|about}.",
+      "Between them: {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes, {cat.flower} flower listings and {cat.edibles} edibles.",
+      "STIIIZY, Jaunty and Ayrloom are stocked at both, so you can compare prices on the same products."
+    ],
+    "faq": [
+      {
+        "q": "Which streets are the Bay Ridge dispensaries on?",
+        "a": "Both are on Third Avenue. Kaya Bliss is at 8412 3rd Avenue near 84th Street, and Hii Bay Ridge is at 9206 3rd Avenue near 92nd Street. Fourth Avenue, where the R train runs, is one block east of each."
+      },
+      {
+        "q": "How big are the menus at the Bay Ridge shops?",
+        "a": "Kaya Bliss lists about {shop.kayabliss-bayridge|about} products and Hii Bay Ridge about {shop.hii-3rd-ave|about}, for about {in_stock|about} in the neighborhood. The counts update each time Sensei refreshes the menus."
+      },
+      {
+        "q": "Which Bay Ridge dispensary carries MFNY?",
+        "a": "MFNY is one of the main brands at Hii Bay Ridge, 9206 3rd Avenue. Open its listing below to see which MFNY products are in stock right now."
+      },
+      {
+        "q": "What are the cheapest products in Bay Ridge?",
+        "a": "Among the picks featured here, prices start at {min_price}. Open Kaya Bliss or Hii Bay Ridge on Sensei and set a price limit to look for anything cheaper."
+      },
+      {
+        "q": "Do I need ID to buy at a Bay Ridge dispensary?",
+        "a": "Yes. New York only allows licensed cannabis sales to adults 21 and over, so both Third Avenue shops will ask for a valid government-issued photo ID, such as a driver's license or passport."
+      }
+    ]
+  },
+  "bed-stuy": {
+    "intro": [
+      "Bed-Stuy's {shops|word} licensed dispensaries are at opposite ends of the neighborhood, roughly a mile apart, so which one is closer depends on which side you start from. On the east side, Happy Buds is at 225 Malcolm X Boulevard and lists about {shop.happy-buds-brooklyn-dispensary|about} products. On the west side, Jungle Kingdom Flower Company is at 515 Nostrand Avenue with about {shop.jungle-kingdom-flower-company|about} on its menu. Bedford-Stuyvesant covers a large stretch of north-central Brooklyn, with Williamsburg to the north, Bushwick to the east, Crown Heights to the south and Clinton Hill to the west, and these shops cover about {in_stock|about} items between them.",
+      "Across both menus there are {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.flower} flower listings and {cat.vaporizers} vapes, with {cat.concentrates} concentrates and {cat.tinctures} tinctures. Happy Buds puts a lot of weight on pre-rolls, and its shelves feature REVERT Cannabis, Dank By Definition, Off Hours, Ruby Farms, Edie Parker and Florette. Jungle Kingdom's menu tilts toward vapes and edibles, from brands including Jaunty, California Honey, PUFF Pre-Rolls, Untitled, CRU Cannabis and Cannabals. The {shops|word} shops lean on different brands, so it is worth checking both menus below before deciding which end of Bed-Stuy to head to. Prices among the highlighted products here open at {min_price}."
+    ],
+    "know": [
+      "Happy Buds is at 225 Malcolm X Boulevard on the east side; Jungle Kingdom Flower Company is at 515 Nostrand Avenue on the west side.",
+      "Happy Buds lists about {shop.happy-buds-brooklyn-dispensary|about} products and Jungle Kingdom about {shop.jungle-kingdom-flower-company|about}.",
+      "Neighborhood totals: {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.flower} flower listings, {cat.vaporizers} vapes.",
+      "The brand lists differ: REVERT and Dank By Definition at Happy Buds, Jaunty and California Honey at Jungle Kingdom."
+    ],
+    "faq": [
+      {
+        "q": "Is there a dispensary on Nostrand Avenue in Bed-Stuy?",
+        "a": "Yes. Jungle Kingdom Flower Company is at 515 Nostrand Avenue, on the west side of the neighborhood, with about {shop.jungle-kingdom-flower-company|about} products. Happy Buds is roughly a mile east at 225 Malcolm X Boulevard."
+      },
+      {
+        "q": "What brands do Bed-Stuy dispensaries carry?",
+        "a": "Happy Buds stocks REVERT Cannabis, Dank By Definition, Off Hours, Ruby Farms, Edie Parker and Florette. Jungle Kingdom carries Jaunty, California Honey, PUFF Pre-Rolls, Untitled, CRU Cannabis and Cannabals."
+      },
+      {
+        "q": "How cheap can I start in Bed-Stuy?",
+        "a": "On a budget, look at the highlighted products first: the lowest of them is {min_price}. On Sensei, either shop's full menu can also be narrowed with a price limit."
+      },
+      {
+        "q": "What ID do Bed-Stuy dispensaries ask for?",
+        "a": "A valid government photo ID showing you are 21 or older, such as a driver's license, state ID or passport. That is New York law for every licensed shop, Happy Buds and Jungle Kingdom included."
+      }
+    ]
+  },
+  "bensonhurst": {
+    "intro": [
+      "Bensonhurst's licensed dispensaries sit on its main shopping corridors. Grass Station is at 8415 18th Avenue and lists about {shop.cannabis-kingdom|about} products. The THC Shop NY is about half a mile southeast at 1981 86th Street, with about {shop.the-thc-shop-ny-86th-st|about}. That puts about {in_stock|about} items within an easy walk of each other in this part of southern Brooklyn, where Bensonhurst meets Dyker Heights to the west, Borough Park to the north, Gravesend to the east and Bath Beach to the south. If you live in any of those, it is worth checking both menus here as well as your own neighborhood's page.",
+      "The neighborhood shelf counts {cat.pre-rolls} pre-rolls, {cat.flower} flower listings, {cat.vaporizers} vapes and {cat.edibles} edibles, along with {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals. Grass Station's menu is heavy on pre-rolls, and its brands include PICC, MFNY, House of Sacci, STIIIZY, Ayrloom and To The Moon. The THC Shop spreads its menu across flower, edibles, pre-rolls and vapes and also keeps concentrates and topicals on hand, with MFNY, Ayrloom, ElectraLeaf, House of Sacci, LEAL and Off Hours among its brands. MFNY, House of Sacci and Ayrloom are on both menus. A good place to start on price: the cheapest of the featured items on this page is {min_price}."
+    ],
+    "know": [
+      "Grass Station is at 8415 18th Avenue; The THC Shop NY is at 1981 86th Street, about half a mile away.",
+      "Grass Station lists about {shop.cannabis-kingdom|about} products, The THC Shop about {shop.the-thc-shop-ny-86th-st|about}.",
+      "Pre-rolls ({cat.pre-rolls}) and flower ({cat.flower}) make up a big part of the neighborhood's {in_stock|about} items.",
+      "MFNY, House of Sacci and Ayrloom are carried by both shops."
+    ],
+    "faq": [
+      {
+        "q": "Are the Bensonhurst dispensaries close to each other?",
+        "a": "Yes, about half a mile. Grass Station is on 18th Avenue at number 8415, and The THC Shop NY is on 86th Street at number 1981, so you can visit both on one trip."
+      },
+      {
+        "q": "Which Bensonhurst dispensary carries MFNY or House of Sacci?",
+        "a": "Both do. MFNY and House of Sacci are among the brands at Grass Station on 18th Avenue and at The THC Shop NY on 86th Street, and Ayrloom is on both menus too."
+      },
+      {
+        "q": "Can I buy concentrates in Bensonhurst?",
+        "a": "Yes. The neighborhood has {cat.concentrates} concentrate listings in stock at the latest check. Open each shop's menu below to see which ones it carries."
+      },
+      {
+        "q": "What is the lowest price in Bensonhurst?",
+        "a": "Right now {min_price} is the floor among the products featured on this page; setting a price limit on Grass Station's or The THC Shop's full menu on Sensei may turn up lower ones."
+      },
+      {
+        "q": "How old do you have to be to shop at a Bensonhurst dispensary?",
+        "a": "You must be 21 or older and show a valid government-issued photo ID; that is the rule for every licensed shop in New York, including Grass Station and The THC Shop NY."
+      }
+    ]
+  },
+  "bergen-beach": {
+    "intro": [
+      "Fireleaf, at 2102 Ralph Avenue, is the licensed dispensary Sensei tracks in Bergen Beach, the residential neighborhood on Jamaica Bay in southeast Brooklyn, next to Mill Basin. It lists about {shop.fireleaf|about} products, so the neighborhood's whole count of about {in_stock|about} items sits on a single menu. That makes the page simple to use: what you see in Fireleaf's listing below is what is in stock in Bergen Beach today, updated each time Sensei refreshes the menus. If you are coming from Mill Basin, Marine Park or Canarsie, it is also worth comparing Fireleaf's menu with the shops near you.",
+      "The menu spans {categories|word} product types: {cat.pre-rolls} pre-rolls, {cat.flower} flower listings, {cat.edibles} edibles and {cat.vaporizers} vapes, plus {cat.concentrates} concentrates and {cat.tinctures} tinctures. Jaunty, Ayrloom and MFNY are among the brands Fireleaf stocks in depth, alongside Honey King, Ruby Farms and Heady Tree. Fireleaf items featured on this page go as low as {min_price}. If Fireleaf does not have what you are after, the nearest shops in adjoining areas are listed below."
+    ],
+    "know": [
+      "Fireleaf is at 2102 Ralph Avenue, Brooklyn 11234.",
+      "Its menu lists about {shop.fireleaf|about} products across {categories|word} product types.",
+      "Brands include Jaunty, Ayrloom, MFNY, Honey King, Ruby Farms and Heady Tree.",
+      "The closest shops in neighboring areas appear further down this page."
+    ],
+    "faq": [
+      {
+        "q": "Is there a dispensary in Bergen Beach?",
+        "a": "Yes: Fireleaf, on Ralph Avenue at number 2102, with a menu of about {shop.fireleaf|about} products shown below."
+      },
+      {
+        "q": "What does Fireleaf in Bergen Beach carry?",
+        "a": "Pre-rolls ({cat.pre-rolls}), flower ({cat.flower}), edibles ({cat.edibles}) and vapes ({cat.vaporizers}), plus concentrates and tinctures. Brands include Jaunty, Ayrloom, MFNY, Honey King, Ruby Farms and Heady Tree."
+      },
+      {
+        "q": "Where else can I shop near Bergen Beach?",
+        "a": "The nearest shops in adjoining areas are listed further down this page, worked out from each shop's location, so you can compare their menus with Fireleaf's."
+      },
+      {
+        "q": "What do prices start at in Bergen Beach?",
+        "a": "{min_price} is the lowest price among the Fireleaf products featured on this page, and the price filter on Sensei narrows its full menu to other budget options."
+      },
+      {
+        "q": "Will Fireleaf check my ID?",
+        "a": "Yes. Every licensed dispensary in New York has to confirm that buyers are 21 or older, so have a valid government-issued photo ID with you."
+      }
+    ]
+  },
+  "carroll-gardens": {
+    "intro": [
+      "Carroll Gardens' licensed dispensary is Emerald Dispensary at 548 Court Street, on the commercial street that runs north from here through Cobble Hill to Brooklyn Heights. The neighborhood sits in northwest Brooklyn, with Cobble Hill to the north, Gowanus to the east and Red Hook to the south, and Smith Street running parallel to Court a block away. Emerald lists about {shop.emerald-dispensary-carroll-gardens|about} products and the listing below shows what is on its shelves at the latest check.",
+      "Emerald's menu leans toward pre-rolls and edibles: {cat.pre-rolls} pre-rolls and {cat.edibles} edibles, with {cat.vaporizers} vapes and {cat.flower} flower listings, and {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals rounding it out. On the brand side it carries Ayrloom, Florist Farms, PICC, ElectraLeaf, Boukét and Fernway. On price, the featured Emerald products shown here begin at {min_price}. If you want to compare Emerald with other menus before you go, the nearest shops in adjoining areas are listed below."
+    ],
+    "know": [
+      "Emerald Dispensary is at 548 Court Street, Brooklyn 11231.",
+      "It lists about {shop.emerald-dispensary-carroll-gardens|about} products, including {cat.pre-rolls} pre-rolls and {cat.edibles} edibles.",
+      "Brands on the menu include Ayrloom, Florist Farms, PICC, ElectraLeaf, Boukét and Fernway.",
+      "To compare Court Street with other menus, see the shops in adjoining areas below."
+    ],
+    "faq": [
+      {
+        "q": "Where is the dispensary in Carroll Gardens?",
+        "a": "Emerald Dispensary is at 548 Court Street, the main commercial street of Carroll Gardens, with Smith Street one block east."
+      },
+      {
+        "q": "What can I buy at Emerald on Court Street?",
+        "a": "Its menu lists about {shop.emerald-dispensary-carroll-gardens|about} products: {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.vaporizers} vapes and {cat.flower} flower listings, plus a few concentrates, tinctures and topicals."
+      },
+      {
+        "q": "Does Emerald carry Florist Farms?",
+        "a": "Yes, Florist Farms is one of the main brands on Emerald's Carroll Gardens menu, along with Ayrloom, PICC and ElectraLeaf."
+      },
+      {
+        "q": "What is the starting price at Emerald in Carroll Gardens?",
+        "a": "Emerald's featured products on this page start from {min_price}, and a price limit on Sensei brings up other inexpensive items from its full menu."
+      },
+      {
+        "q": "Do I need to be 21 to shop at Emerald?",
+        "a": "Yes. New York sells adult-use cannabis only to people 21 and over, and you will need a valid government-issued photo ID to buy."
+      }
+    ]
+  },
+  "clinton-hill": {
+    "intro": [
+      "Clinton Hill has {shops|word} licensed dispensaries, and they sit at opposite ends of the neighborhood, roughly a mile apart with the Pratt Institute campus in between. Up on the northern edge, Puro Vita at 288 Flushing Avenue lists about {shop.puro-vita-retail|about} products. Down on the southern edge, By Any Other Name at 946 Fulton Street lists about {shop.xander-legacy|about}. Because Clinton Hill is a narrow strip between Fort Greene and Bedford-Stuyvesant, either shop is also an easy option for people on those sides.",
+      "Together the two menus hold about {in_stock|about} products across {categories|word} categories. Pre-rolls account for {cat.pre-rolls} of them, alongside {cat.vaporizers} vapes, {cat.flower} flower listings and {cat.edibles} edibles; concentrates ({cat.concentrates}), tinctures ({cat.tinctures}) and topicals ({cat.topicals}) are a small slice. Their best-stocked brands differ. Puro Vita's shelves include STIIIZY, Ruby Farms, Revert Cannabis, Ayrloom, Fernway and Jetty Extracts, while By Any Other Name stocks Florist Farms, Camino, Grams, Hudson Cannabis, Fyre and Gudtrip. If you are after a particular brand, check which end of the neighborhood carries it before you set out."
+    ],
+    "know": [
+      "Puro Vita is on Flushing Avenue at the north end (about {shop.puro-vita-retail|about} products); By Any Other Name is on Fulton Street at the south end (about {shop.xander-legacy|about}).",
+      "Across both shops: {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes, {cat.flower} flower and {cat.edibles} edibles.",
+      "STIIIZY, Ruby Farms and Jetty Extracts are on Puro Vita's menu; Florist Farms, Camino and Hudson Cannabis are on By Any Other Name's.",
+      "The shops are about a mile apart, so pick the one on your side of Clinton Hill."
+    ],
+    "faq": [
+      {
+        "q": "Where are the dispensaries in Clinton Hill?",
+        "a": "Puro Vita is at 288 Flushing Avenue, on the neighborhood's northern edge, and By Any Other Name is at 946 Fulton Street, on its southern edge. They are about a mile apart."
+      },
+      {
+        "q": "Which Clinton Hill dispensary carries Florist Farms?",
+        "a": "By Any Other Name on Fulton Street lists Florist Farms among its brands, along with Camino, Grams and Hudson Cannabis. Puro Vita's menu runs more to STIIIZY, Ruby Farms and Revert Cannabis."
+      },
+      {
+        "q": "How cheap can I shop in Clinton Hill?",
+        "a": "Of the products shown under Popular right now, the least expensive costs {min_price}. Puro Vita and By Any Other Name both have their complete price lists on Sensei, linked in the shop list above."
+      },
+      {
+        "q": "What do I need to bring to a Clinton Hill dispensary?",
+        "a": "A valid government-issued photo ID showing you are 21 or older. New York law requires it for every adult-use purchase, and no medical card is needed."
+      }
+    ]
+  },
+  "crown-heights": {
+    "intro": [
+      "Crown Heights covers a wide stretch of central Brooklyn on both sides of Eastern Parkway, and its {shops|word} licensed dispensaries sit on separate north–south avenues, about three-quarters of a mile apart. OC Dispensary at 769 Franklin Avenue, on the Franklin Avenue shopping strip in the western part of the neighborhood, lists about {shop.oc-dispensary|about} products. The Plug, at 428 Rogers Avenue in the 11225 ZIP code to the south, lists about {shop.the-plug-brooklyn-ny|about}. Between them that is about {in_stock|about} products.",
+      "The combined count breaks down into {cat.pre-rolls} pre-rolls, {cat.flower} flower options, {cat.vaporizers} vapes and {cat.edibles} edibles, plus {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals. OC Dispensary's shelves include STIIIZY, Florist Farms, Ayrloom, Jetpacks, Ruby Farms and Nanticoke. At The Plug you will find Ayrloom, Revert Cannabis, PUFF Pre-Rolls, the edibles maker Grön, Jaunty and STIIIZY. Ayrloom and STIIIZY turn up on both menus, so fans of those two can use whichever shop is closer; for Florist Farms or Grön, it pays to know which address to head to."
+    ],
+    "know": [
+      "OC Dispensary, 769 Franklin Avenue: about {shop.oc-dispensary|about} products.",
+      "The Plug, 428 Rogers Avenue: about {shop.the-plug-brooklyn-ny|about} products.",
+      "Ayrloom and STIIIZY are stocked at both shops; Florist Farms and Nanticoke are on OC's menu, Grön and PUFF Pre-Rolls on The Plug's.",
+      "{cat.concentrates} concentrates and {cat.tinctures} tinctures across the neighborhood, for anyone looking past flower and pre-rolls."
+    ],
+    "faq": [
+      {
+        "q": "Is there a dispensary on Franklin Avenue in Crown Heights?",
+        "a": "Yes. OC Dispensary is at 769 Franklin Avenue and lists about {shop.oc-dispensary|about} products, with brands such as STIIIZY, Florist Farms, Jetpacks and Nanticoke."
+      },
+      {
+        "q": "Where is The Plug in Crown Heights?",
+        "a": "The Plug is at 428 Rogers Avenue, Brooklyn, NY 11225, south of OC Dispensary. It lists about {shop.the-plug-brooklyn-ny|about} products, including Ayrloom, Revert Cannabis and Grön."
+      },
+      {
+        "q": "What do the products featured for Crown Heights cost?",
+        "a": "The cheapest of the featured Crown Heights picks is {min_price}, but that row is only a sample. Sort OC Dispensary's or The Plug's menu by price to see what else fits your budget."
+      },
+      {
+        "q": "Can I use an out-of-state ID at a Crown Heights dispensary?",
+        "a": "Yes. Any valid government-issued photo ID that shows you are at least 21 works, whether it is from New York, another state or another country."
+      }
+    ]
+  },
+  "east-new-york": {
+    "intro": [
+      "East New York, out in the far east of Brooklyn where the borough meets Queens, has {shops|word} licensed dispensaries, and both of them are on Fulton Street in the 11208 ZIP code, about a third of a mile apart. Hudson Haze, at 3043 Fulton Street, lists about {shop.hudson-haze-dispensary|about} products. Bud City Cannabis, a few blocks east at 3343 Fulton Street, currently lists {shop.bud-city-cannabis-llc} products. Because the two share one street, it is simple to check one menu and then walk to the other if something is missing.",
+      "Across both stores there are about {in_stock|about} products in stock: {cat.flower} flower listings, {cat.pre-rolls} pre-rolls, {cat.edibles} edibles and {cat.vaporizers} vapes, with {cat.concentrates} concentrates, {cat.topicals} topicals and {cat.tinctures} tinctures rounding out the count. Hudson Haze carries Ayrloom, Hashtag Honey, Ruby Farms, Rove, Cannabals and Animal House. Bud City's brands include Dumbo Electric, MFNY and Ayrloom. For shoppers on this side of Brooklyn, having two licensed menus on the same street means both can be compared in a single trip."
+    ],
+    "know": [
+      "Both shops are on Fulton Street: Hudson Haze at number 3043, Bud City Cannabis at number 3343.",
+      "Hudson Haze lists about {shop.hudson-haze-dispensary|about} products; Bud City Cannabis lists {shop.bud-city-cannabis-llc}.",
+      "Neighborhood totals: {cat.flower} flower, {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.vaporizers} vapes.",
+      "Hashtag Honey, Rove, Cannabals and Animal House are on the Hudson Haze menu; Dumbo Electric and MFNY are at Bud City."
+    ],
+    "faq": [
+      {
+        "q": "Are there licensed dispensaries in East New York?",
+        "a": "Yes, {shops|word} of them, both on Fulton Street: Hudson Haze at 3043 Fulton Street and Bud City Cannabis at 3343 Fulton Street, Brooklyn, NY 11208."
+      },
+      {
+        "q": "What brands does Hudson Haze carry?",
+        "a": "Its menu includes Ayrloom, Hashtag Honey, Ruby Farms, Rove, Cannabals and Animal House, across about {shop.hudson-haze-dispensary|about} products in stock."
+      },
+      {
+        "q": "What's the lowest price I'll see for East New York?",
+        "a": "A sampling of East New York products sits in the Popular right now row, beginning at {min_price}. Hudson Haze's and Bud City's own menus list every item with its current price."
+      },
+      {
+        "q": "How old do you have to be to buy cannabis in East New York?",
+        "a": "21. Bring a valid government photo ID; licensed New York dispensaries check it at the door or the counter."
+      }
+    ]
+  },
+  "flatbush": {
+    "intro": [
+      "Flatbush's {shops|word} licensed dispensaries are about a quarter mile apart, close to where Church Avenue crosses Flatbush Avenue, the long road the neighborhood shares its name with. Brooklyn Bourne is at 2225 Church Avenue and lists about {shop.brooklyn-bourne|about} products. Q Dispensary is a few blocks north at 733 Flatbush Avenue, on the stretch heading toward Prospect Park, with about {shop.oet-inc|about}. That puts about {in_stock|about} products within an easy walk of each other, so comparing both menus before buying takes very little effort.",
+      "Flower accounts for {cat.flower} of the Flatbush listings, next to {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes and {cat.edibles} edibles. There are also {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals. Brooklyn Bourne's brands include Florist Farms, Revert Cannabis, Cheevo, Cannabals, Ayrloom and Select. Q Dispensary carries Cannabals too, along with Budcracker, STIIIZY, 1906, Juiced and Bodega Boyz. Shoppers coming from Prospect Lefferts Gardens, Ditmas Park or East Flatbush can reach either address along Church or Flatbush Avenue."
+    ],
+    "know": [
+      "Brooklyn Bourne, 2225 Church Avenue, lists about {shop.brooklyn-bourne|about} products.",
+      "Q Dispensary, 733 Flatbush Avenue, lists about {shop.oet-inc|about}.",
+      "{cat.flower} flower listings across the neighborhood, plus {cat.concentrates} concentrates.",
+      "Cannabals is stocked at both; 1906 and Budcracker are at Q Dispensary, Cheevo and Select at Brooklyn Bourne."
+    ],
+    "faq": [
+      {
+        "q": "Which dispensaries are near Church Avenue and Flatbush Avenue?",
+        "a": "Brooklyn Bourne at 2225 Church Avenue and Q Dispensary at 733 Flatbush Avenue, a few blocks north. Walking between them takes only a few minutes."
+      },
+      {
+        "q": "Where can I find Select or Cheevo in Flatbush?",
+        "a": "Both are on the Brooklyn Bourne menu at 2225 Church Avenue, which lists about {shop.brooklyn-bourne|about} products in all."
+      },
+      {
+        "q": "Where do prices start in Flatbush?",
+        "a": "Check the Popular right now row below: its featured Flatbush items begin at {min_price}. For everything else, open Brooklyn Bourne's or Q Dispensary's menu and sort by price."
+      },
+      {
+        "q": "Is ID checked at Flatbush dispensaries?",
+        "a": "Yes. State law limits adult-use cannabis to people 21 and over, so both shops ask for a valid government-issued photo ID before a sale."
+      }
+    ]
+  },
+  "greenpoint": {
+    "intro": [
+      "Greenpoint, Brooklyn's northernmost neighborhood, faces the East River on one side and Long Island City across Newtown Creek on the other, and it has {shops|word} licensed dispensaries. Two of them are a short walk apart near the corner of Greenpoint Avenue and Manhattan Avenue: Milligrams at 58 Greenpoint Avenue, just west of Manhattan Avenue toward the river, lists about {shop.brooklyn-greenpoint-ny|about} products, and Culture House at 807 Manhattan Avenue lists about {shop.altitude-ny|about}. The third, Green Apple Distributors, is farther south at 572 Manhattan Avenue, closer to the Williamsburg side, with about {shop.green-apple-distributors|about}.",
+      "That is about {in_stock|about} products in all. Edibles are well represented at {cat.edibles}, beside {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes and {cat.flower} flower listings, with {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals as well. The brand mix differs shop to shop. Milligrams stocks Ruby Farms, Jaunty, MFNY, Rove, Ithaca Organics Cannabis Co. and BLOOM. Culture House has Ayrloom, Florist Farms, PAX, Fernway, Camino and Hashtag Honey. Green Apple Distributors carries Fernway, MFNY, Pyro, Mintz, Ayrloom and Ruby Farms, so MFNY and Fernway each show up at two of the three."
+    ],
+    "know": [
+      "Milligrams (58 Greenpoint Avenue) and Culture House (807 Manhattan Avenue) are a short walk apart; Green Apple Distributors is farther south at 572 Manhattan Avenue.",
+      "Menu sizes: Milligrams about {shop.brooklyn-greenpoint-ny|about}, Culture House about {shop.altitude-ny|about}, Green Apple about {shop.green-apple-distributors|about} products.",
+      "{cat.edibles} edibles and {cat.vaporizers} vapes across the neighborhood.",
+      "PAX and Camino are on the Culture House menu; Pyro and Mintz are at Green Apple Distributors."
+    ],
+    "faq": [
+      {
+        "q": "How many dispensaries are in Greenpoint?",
+        "a": "There are {shops|word} licensed shops: Milligrams at 58 Greenpoint Avenue, Culture House at 807 Manhattan Avenue and Green Apple Distributors at 572 Manhattan Avenue."
+      },
+      {
+        "q": "Which Greenpoint dispensary carries PAX?",
+        "a": "Culture House at 807 Manhattan Avenue lists PAX among its brands, along with Ayrloom, Florist Farms and Fernway."
+      },
+      {
+        "q": "What's the starting price at Greenpoint dispensaries?",
+        "a": "Greenpoint's featured products, shown under Popular right now, have a floor of {min_price}. To go beyond that handful, open Milligrams, Culture House or Green Apple Distributors from the shop list."
+      },
+      {
+        "q": "Do Greenpoint dispensaries need a medical card?",
+        "a": "No. Adult-use sales are open to anyone 21 or older with a valid government-issued photo ID, which the shop will check."
+      }
+    ]
+  },
+  "long-island-city": {
+    "intro": [
+      "Long Island City has {shops|word} licensed dispensary on our map: NYC Bud's Queens store at 44-45 Vernon Boulevard, with about {shop.nycbud|about} products in stock. Read the Queens way, the address puts it on Vernon near 44th Avenue, on the street that runs parallel to the East River through the neighborhood's waterfront side. Long Island City sits at the western tip of Queens, facing Midtown Manhattan across the river, with Astoria to the north, Sunnyside to the east and Greenpoint, Brooklyn, across Newtown Creek to the south.",
+      "NYC Bud's menu breaks down into {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.flower} flower options and {cat.vaporizers} vapes, with a short shelf of {cat.concentrates} concentrates and {cat.tinctures} tinctures. Brands on it include MFNY, Revert, Florist Farms, Ayrloom, Camino and ElectraLeaf. Prices on the menu start at {min_price}. With only one storefront in the neighborhood, it is worth comparing before you walk over: the closest dispensaries in the surrounding areas appear further down this page with their own menu sizes."
+    ],
+    "know": [
+      "NYC Bud (Queens) at 44-45 Vernon Boulevard is the neighborhood's licensed shop, with about {shop.nycbud|about} products.",
+      "On the menu: {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.flower} flower and {cat.vaporizers} vapes.",
+      "Brands carried include MFNY, Revert, Florist Farms and Ayrloom.",
+      "Cheapest listed item: {min_price}."
+    ],
+    "faq": [
+      {
+        "q": "Where is the dispensary in Long Island City?",
+        "a": "NYC Bud (Queens) is at 44-45 Vernon Boulevard, on Vernon near 44th Avenue. It is the only licensed shop we track in the neighborhood; nearby shops in adjoining areas are listed below."
+      },
+      {
+        "q": "What does NYC Bud in Long Island City carry?",
+        "a": "About {shop.nycbud|about} products: {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.flower} flower, {cat.vaporizers} vapes, {cat.concentrates} concentrates and {cat.tinctures} tinctures. MFNY, Revert, Florist Farms and Ayrloom are among the brands."
+      },
+      {
+        "q": "How cheap can you buy at the Long Island City dispensary?",
+        "a": "The lowest price on NYC Bud's current menu is {min_price}. Prices change with each menu update, so check the listing before you go."
+      },
+      {
+        "q": "Do I need ID to buy cannabis in Long Island City?",
+        "a": "Yes. New York law limits sales to adults 21 and over, and the shop checks a valid government-issued photo ID at the door or counter."
+      }
+    ]
+  },
+  "prospect-heights": {
+    "intro": [
+      "Prospect Heights has {shops|word} licensed dispensaries, and both sit on the big avenues that frame the neighborhood. BK Greenery is at 367 Flatbush Avenue, the western edge that Prospect Heights shares with Park Slope, and lists about {shop.bk-greenery|about} products. Take N Toke is at 994 Atlantic Avenue, the northern border, out toward Crown Heights, with about {shop.take-n-toke-dispensary|about}. The pair are less than a mile apart and carry about {in_stock|about} products between them across {categories|word} categories. To the south, Eastern Parkway forms the edge, with Grand Army Plaza at the southwest corner and Fort Greene and Clinton Hill across Atlantic to the north.",
+      "Across both menus there are {cat.edibles} edibles, {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes and {cat.flower} flower listings, plus {cat.concentrates} concentrates, {cat.tinctures} tinctures and {cat.topicals} topicals for anyone looking past smokables. Each shop has its own brand list. BK Greenery's shelves include Drops, MFNY, Ayrloom, Ithaca Organics, Ruby Farms and Nanticoke. Take N Toke carries Dank By Definition, Ayrloom, Off Hours, Grön, Hashtag Honey and Jaunty. The lowest price across the neighborhood is {min_price}."
+    ],
+    "know": [
+      "BK Greenery, 367 Flatbush Avenue: about {shop.bk-greenery|about} products.",
+      "Take N Toke, 994 Atlantic Avenue: about {shop.take-n-toke-dispensary|about} products.",
+      "Together: {cat.edibles} edibles, {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes and {cat.flower} flower.",
+      "BK Greenery stocks Drops, MFNY and Ithaca Organics; Take N Toke stocks Dank By Definition, Off Hours and Grön."
+    ],
+    "faq": [
+      {
+        "q": "How many dispensaries are in Prospect Heights?",
+        "a": "There are {shops|word}: BK Greenery at 367 Flatbush Avenue and Take N Toke at 994 Atlantic Avenue. Between them they list about {in_stock|about} products."
+      },
+      {
+        "q": "How big are the menus at BK Greenery and Take N Toke?",
+        "a": "BK Greenery lists about {shop.bk-greenery|about} products and Take N Toke about {shop.take-n-toke-dispensary|about}. Both stock flower, pre-rolls, edibles, vapes, concentrates, tinctures and topicals."
+      },
+      {
+        "q": "What is the cheapest thing at a Prospect Heights dispensary?",
+        "a": "Prices across both shops start at {min_price}. Menus update often, so the exact item at that price changes."
+      },
+      {
+        "q": "What do I need to bring to a dispensary in Prospect Heights?",
+        "a": "A valid government photo ID showing you are 21 or older. New York's licensed shops are required to check it for every sale."
+      }
+    ]
+  },
+  "sunset-park": {
+    "intro": [
+      "Sunset Cannabis Co at 512 55th Street is the {shops|word} licensed dispensary we track in Sunset Park, and its menu runs to about {shop.sunset-cannabis-club|about} products. The shop is south of the hilltop park that gives the neighborhood its name, the one with the view over the harbor toward the Statue of Liberty and Lower Manhattan. Sunset Park stretches along Brooklyn's Upper New York Bay waterfront, with Green-Wood Cemetery and Greenwood Heights to the north, Borough Park to the east and Bay Ridge to the south, so the store also serves people coming from those edges.",
+      "For a single storefront the range is wide. Smokers have {cat.pre-rolls} pre-rolls and {cat.flower} flower listings to choose from, vape users {cat.vaporizers} cartridges and pens, and there are {cat.edibles} edibles, {cat.concentrates} concentrates, {cat.topicals} topicals and {cat.tinctures} tinctures besides. The brand list mixes national names such as Runtz and STIIIZY with New York producers including Ayrloom and Ruby Farms, along with Hashtag Honey and Herb. The lowest price on the menu is {min_price}. Other shops near Sunset Park, in the neighboring areas, are listed below for comparison."
+    ],
+    "know": [
+      "Sunset Cannabis Co, 512 55th Street, lists about {shop.sunset-cannabis-club|about} products.",
+      "{cat.pre-rolls} pre-rolls and {cat.flower} flower listings, plus {cat.vaporizers} vapes and {cat.edibles} edibles.",
+      "Brands include Runtz, STIIIZY, Ayrloom, Ruby Farms, Hashtag Honey and Herb.",
+      "Lowest listed price: {min_price}."
+    ],
+    "faq": [
+      {
+        "q": "Is there a dispensary in Sunset Park, Brooklyn?",
+        "a": "Yes. Sunset Cannabis Co is at 512 55th Street, south of Sunset Park itself, with about {shop.sunset-cannabis-club|about} products on its menu."
+      },
+      {
+        "q": "Does Sunset Cannabis Co sell Runtz or STIIIZY?",
+        "a": "Both brands are on its menu, alongside Ayrloom, Ruby Farms, Hashtag Honey and Herb. Stock moves quickly, so check the live listing for a specific item."
+      },
+      {
+        "q": "What is the lowest price at the Sunset Park dispensary?",
+        "a": "Items at Sunset Cannabis Co start at {min_price}."
+      },
+      {
+        "q": "What ID does a Sunset Park dispensary accept?",
+        "a": "Any valid government-issued photo ID, such as a driver's license, state ID or passport, that shows you are 21 or older, as New York law requires."
+      }
+    ]
+  },
+  "tribeca": {
+    "intro": [
+      "Tribeca's licensed dispensary is Alto Canna, at 110 Chambers Street, with about {shop.alto|about} products in stock. Chambers Street marks the neighborhood's southern edge, so the shop sits where Tribeca meets the Civic Center, a couple of blocks west of City Hall Park. The rest of Tribeca, the Triangle Below Canal Street, runs north to Canal and west to the Hudson River waterfront, with SoHo and Hudson Square across Canal and the Financial District to the south. For now it is the {shops|word} store on our map inside those lines.",
+      "Alto's menu is built around everyday formats: {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes, {cat.flower} flower options and {cat.edibles} edibles, with a few tinctures ({cat.tinctures}) and topicals ({cat.topicals}). Jetty Extracts, MFNY, STIIIZY, Ayrloom, RYTHM and Florette are among the brands it stocks, which gives cartridge buyers and flower shoppers several familiar labels. The cheapest item on the list is {min_price}. Anyone downtown who wants a second menu to compare can scroll to the nearby shops in adjoining neighborhoods, listed further down."
+    ],
+    "know": [
+      "Alto Canna at 110 Chambers Street is Tribeca's licensed shop, with about {shop.alto|about} products.",
+      "Menu: {cat.pre-rolls} pre-rolls, {cat.vaporizers} vapes, {cat.flower} flower, {cat.edibles} edibles.",
+      "Brands include Jetty Extracts, MFNY, STIIIZY, Ayrloom, RYTHM and Florette.",
+      "Prices start at {min_price}."
+    ],
+    "faq": [
+      {
+        "q": "Where can I buy legal weed in Tribeca?",
+        "a": "Alto Canna, at 110 Chambers Street on Tribeca's southern edge near City Hall Park, is the licensed dispensary we track in the neighborhood."
+      },
+      {
+        "q": "What brands does Alto Canna carry?",
+        "a": "Its menu includes Jetty Extracts, MFNY, STIIIZY, Ayrloom, RYTHM and Florette, across about {shop.alto|about} products in flower, pre-rolls, vapes, edibles, tinctures and topicals."
+      },
+      {
+        "q": "How much does the cheapest item at Alto Canna cost?",
+        "a": "The lowest price on the current Tribeca menu is {min_price}."
+      },
+      {
+        "q": "Can tourists buy at the Tribeca dispensary?",
+        "a": "Yes, if they are 21 or older. New York accepts any valid government photo ID, including an out-of-state license or a passport."
+      }
+    ]
+  },
+  "woodside": {
+    "intro": [
+      "Woodside's licensed dispensary goes by Weedside, a play on the neighborhood's own name, and it is at 50-22 72nd Street, on 72nd Street near 50th Avenue on the eastern side of the neighborhood. It lists about {shop.kiki-buddz|about} products. Woodside is a Queens neighborhood between Sunnyside to the west and Jackson Heights to the east, with Astoria to the north and Maspeth to the south, and Weedside is the {shops|word} shop we track within its boundaries.",
+      "Vape shoppers get {cat.vaporizers} listings here, next to {cat.pre-rolls} pre-rolls, {cat.edibles} edibles and {cat.flower} flower options. There are also {cat.concentrates} concentrates for dabbers, plus tinctures ({cat.tinctures}) and topicals ({cat.topicals}). The brand mix runs from New York names like MFNY and Ayrloom to Hashtag Honey, Jaunty, RYTHM and Turn. The menu's starting price is {min_price}. If you want to see what else is close, the nearest shops in adjoining areas are listed under this guide with their menu sizes, so you can decide whether Weedside has what you are after before heading out."
+    ],
+    "know": [
+      "Weedside, 50-22 72nd Street: about {shop.kiki-buddz|about} products.",
+      "{cat.vaporizers} vapes, {cat.pre-rolls} pre-rolls, {cat.edibles} edibles, {cat.flower} flower and {cat.concentrates} concentrates.",
+      "MFNY, Hashtag Honey, Ayrloom, Jaunty, RYTHM and Turn are on the menu.",
+      "Starting price: {min_price}."
+    ],
+    "faq": [
+      {
+        "q": "What is the dispensary in Woodside, Queens?",
+        "a": "Weedside, at 50-22 72nd Street near 50th Avenue. It is the licensed shop we track in Woodside, with about {shop.kiki-buddz|about} products."
+      },
+      {
+        "q": "Does Weedside sell concentrates?",
+        "a": "Yes, {cat.concentrates} concentrates are listed right now, along with {cat.vaporizers} vapes and {cat.pre-rolls} pre-rolls."
+      },
+      {
+        "q": "What are the cheapest prices at Weedside?",
+        "a": "The menu starts at {min_price}. Check the live listing, since the lowest-priced item changes as stock sells through."
+      },
+      {
+        "q": "How old do you have to be to shop at a Woodside dispensary?",
+        "a": "21. Bring a valid government photo ID; New York's licensed dispensaries must check it before any sale."
+      }
+    ]
   }
 }

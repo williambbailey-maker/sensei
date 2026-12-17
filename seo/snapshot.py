@@ -47,8 +47,9 @@ def whole_numbers(o):
 def fetch():
     """The snapshot as the database returns it. Raises if it is not whole."""
     # Products need this many shops to be in the snapshot (seo_snapshot's
-    # product_min_shops; the release list decides which get a page).
-    min_shops = int(os.environ.get("SNAPSHOT_PRODUCT_MIN_SHOPS") or 20)
+    # product_min_shops). The release list decides which get a page; a
+    # published product page stays while it is on 10+ menus.
+    min_shops = int(os.environ.get("SNAPSHOT_PRODUCT_MIN_SHOPS") or 10)
     snap = whole_numbers(sb.rpc("seo_snapshot", {"product_min_shops": min_shops}, timeout=170, tries=3))
     if not isinstance(snap, dict):
         raise RuntimeError("seo_snapshot() did not return an object")

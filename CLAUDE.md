@@ -91,7 +91,15 @@ can always be restored cleanly.
   one cream `.cta` (24px, 28px on desktop). Same
   tokens, no new colors. `seo/build.py` also writes static deal pages at
   `/deals/<borough|type|under-20>/` (`/deals` itself stays the app); when
-  copying a build into `app/public`, copy `deals` with the other folders.
+  copying a build into `app/public`, copy `deals` and `products` with the
+  other folders.
+  Since Dec 17, 2026 (SEO phases 2 and 3) section labels on the static pages
+  are real `<h2 class="sh">` headings with the old look; shop pages carry
+  hours/phone/website/pickup-delivery when the menu platform gives them
+  (`.hours`, `.addr.det`) and up to two price lines (`.pline`); there is a
+  `/dispensaries/` index, borough pages at `/nyc/<borough>/` and product pages
+  at `/products/<slug>/` with a `/products/` index. New URLs publish only from
+  `seo/data/release.json` (batches of about 50) or `published.json`.
 
 ### How to revert to a checkpoint
 

@@ -65,7 +65,7 @@ SITE_URL = "https://sensei.nyc"
 DROP = 0.30          # products seen may fall this much against the previous good run
 PAGES_GONE_MAX = 5   # "more than a handful" of pages disappearing stops the publish
 # What a rebuild is allowed to change. Anything else stops the publish.
-COPIED = ["about", "brands", "deals", "dispensaries", "neighborhoods", "nyc", "privacy", "terms"]
+COPIED = ["about", "brands", "deals", "dispensaries", "neighborhoods", "nyc", "privacy", "products", "terms"]
 COPIED_FILES = ["sitemap.xml", "robots.txt"]
 ALLOWED = (["seo/data/", "seo/dist/", "app/index.html", "app/public/start/", "app/src/lib/snapshotStats.json", "app/vercel.json"]
            + [f"app/public/{d}/" for d in COPIED] + [f"app/public/{f}" for f in COPIED_FILES])

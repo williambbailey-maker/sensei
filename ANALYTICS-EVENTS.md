@@ -15,7 +15,13 @@ exceptions: `brand`, `product_key`, `dispensary`, `neighborhood`, `page_type`,
 | Static SEO pages | `seo/build.py` → `analytics_js()` | inline script, baked at build |
 
 `page_type` + `source` are registered as super-properties, so every event
-(including the automatic `$pageview`) carries all six fields. The four
+(including the automatic `$pageview`) carries all six fields.
+On the static pages `page_type` is the page's type: `home`, `dispensary`,
+`neighborhood`, `brand`, `category`, `deals`, `index` (the hubs, including
+`/dispensaries/` and `/products/`), and since SEO phase 3 `borough`
+(`/nyc/<borough>/`) and `product` (`/products/<slug>/`). No events were added
+or removed: the new page types send the same `$pageview`, `product_impression`,
+`chip_tap` and `menu_click` as the others. The four
 per-item fields default to `null` and are set on product/brand events.
 
 `product_key` = `slug(brand + " " + name)` — identical in both surfaces

@@ -12,7 +12,7 @@ on:
     inputs:
       product_min_shops:
         description: "Include products stocked by at least this many shops"
-        default: "20"
+        default: "10"
 
 permissions:
   contents: write

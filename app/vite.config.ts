@@ -29,6 +29,7 @@ export default defineConfig({
           '**/neighborhoods/**',
           '**/brands/**',
           '**/nyc/**',
+          '**/products/**',
           '**/deals/**',
           '**/terms/**',
           '**/privacy/**',
@@ -42,6 +43,7 @@ export default defineConfig({
           /^\/neighborhoods\//,
           /^\/brands\//,
           /^\/nyc\//,
+          /^\/products\//,
           // The static deal pages (/deals/brooklyn/); /deals itself is the app.
           /^\/deals\/[^/?]+/,
           /^\/terms\//,
