@@ -42,6 +42,18 @@ jobs:
           start=$(date +%s)
           python3 seo/snapshot.py --check || true
           echo "took $(( $(date +%s) - start ))s"
+          python3 - <<'PY'
+          import json, sys
+          sys.path.insert(0, "seo")
+          import snapshot
+          raw = open("seo/data/site.json").read(); c = json.loads(raw)
+          out = snapshot.dumps(snapshot.assemble(snapshot.fetch(), today=c["generatedAt"]))
+          a, b = raw.splitlines(), out.splitlines()
+          diffs = [(i, x, y) for i, (x, y) in enumerate(zip(a, b)) if x != y]
+          print(f"lines {len(a)} vs {len(b)}; {len(diffs)} differ")
+          for i, x, y in diffs[:12]:
+              print(f"  line {i}: committed {x.strip()[:90]!r}  new {y.strip()[:90]!r}")
+          PY
 
       - name: "2. Cheap check: is there a new finished refresh? (should say no, in seconds)"
         run: |
