@@ -1,5 +1,4 @@
-import { haversineMiles } from './geo'
-import type { LatLng, Product } from './types'
+import type { Product } from './types'
 
 // Whole-number percent off the regular price; 0 when the item isn't marked down.
 export function pctOff(p: Product): number {
@@ -40,22 +39,6 @@ export function homeDeals(list: Product[], day: number = nyDay()): Product[] {
     out.push(p)
   }
   return out
-}
-
-// "Near me": the biggest markdown at each of the three closest shops that
-// have a deal, nearest first.
-export function nearDeals(list: Product[], loc: LatLng, n = 3): Product[] {
-  const best = new Map<string, { p: Product; mi: number }>()
-  for (const p of list) {
-    if (p.store?.lat == null || p.store?.lng == null) continue
-    const cur = best.get(shopOf(p))
-    if (cur && pctOff(cur.p) >= pctOff(p)) continue
-    best.set(shopOf(p), { p, mi: cur?.mi ?? haversineMiles(loc, { lat: p.store.lat, lng: p.store.lng }) })
-  }
-  return [...best.values()]
-    .sort((a, b) => a.mi - b.mi)
-    .slice(0, n)
-    .map((x) => x.p)
 }
 
 // A link that opens this deal on the deals page.

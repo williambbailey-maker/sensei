@@ -1636,7 +1636,8 @@ if __name__ == "__main__":
     lastmod, changed = update_lastmod(paths, block)
     # The app's fallback for its headline numbers until the live count answers.
     (ROOT.parent / "app" / "src" / "lib" / "snapshotStats.json").write_text(
-        json.dumps({**STATS, "as_of": SITE.get("generatedAt"), "prices_checked": CHECKED_ISO}, indent=1) + "\n")
+        json.dumps({**STATS, "as_of": SITE.get("generatedAt"), "prices_checked": CHECKED_ISO,
+                    "last_scrape": SITE.get("last_scrape")}, indent=1) + "\n")
     build_sitemap(paths, lastmod)
     # Hard guard: no page may ship with placeholder text or unrendered braces.
     bad = []

@@ -173,8 +173,7 @@ the day, and deals can be shared.
 
 | Event | When | Props |
 |---|---|---|
-| `deal_open` | a deal is opened | the product props, `where` (`home`, `deals`, or `link` for a shared or static-page link), `rank`, `pct`; on the home also `slot` (1 to 3) and `near` |
-| `deals_near` | "Near me" on the home's deal cards | `where` (`home`) |
+| `deal_open` | a deal is opened | the product props, `where` (`home`, `deals`, or `link` for a shared or static-page link), `rank`, `pct`; on the home also `slot` (1 to 3) |
 | `deals_all` | "See all deals" on the home | `where` (`home`) |
 | `deal_share` | "Share this deal" (product detail or the deals page hero) | the product props, `how` (`shared`, `copied`, `failed`), `pct` |
 | `sale_only` | the "N on sale here" row on a results screen | `dispensary`, `count` |

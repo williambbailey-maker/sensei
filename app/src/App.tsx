@@ -161,8 +161,7 @@ export default function App() {
   }, [view, filters, stores])
 
 
-  // The full deals list loads once: when the deals page opens, or when the
-  // home's "Near me" needs every shop's deals.
+  // The full deals list loads once, the first time the deals page opens.
   const loadDeals = () => {
     if (dealsState !== 'idle') return
     setDealsState('loading')
@@ -262,7 +261,7 @@ export default function App() {
   const [locating, setLocating] = useState(false)
   const [wayError, setWayError] = useState('')
 
-  // Every screen change starts at the top; the home's "Start here" block is
+  // Every screen change starts at the top; the home's ways-in block is
   // a long way down, and the next screen must not open at that offset.
   // Runs before paint so the new screen never flashes at the old offset, and
   // the browser's own scroll restoration is off so the back gesture doesn't
@@ -390,6 +389,22 @@ export default function App() {
   const storeCount = stores.length > 0 ? stores.length : (siteStats?.shops ?? null)
   const hoodTotal = stores.length > 0 ? Object.keys(neighborhoodCounts).length : (siteStats?.neighborhoods ?? null)
   const productCount = siteStats?.in_stock ?? (snapshotStats.in_stock || null)
+  // When prices were last checked, to the minute, in New York time (the
+  // footer's one statement of how fresh everything on the site is).
+  const pricesChecked = useMemo(() => {
+    const iso = (snapshotStats as { last_scrape?: string }).last_scrape
+    const t = iso ? new Date(iso) : null
+    if (!t || Number.isNaN(t.getTime())) return null
+    return t.toLocaleString('en-US', {
+      timeZone: 'America/New_York',
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric',
+      hour: 'numeric',
+      minute: '2-digit',
+      timeZoneName: 'short',
+    })
+  }, [])
 
   return (
     <div className="min-h-full">
@@ -456,15 +471,8 @@ export default function App() {
         <main className="home-grid">
           <Masthead storeCount={storeCount} productCount={productCount} neighborhoods={hoodTotal} />
           {/* Deals sit under the masthead: after it on phones, and in a full
-              row under the masthead and "Start here" on desktop. */}
-          <HomeDeals
-            top={topDeals}
-            all={dealsState === 'done' ? dealProducts : null}
-            onNeedAll={loadDeals}
-            onAll={() => goTo('deals')}
-            onAdd={addToCart}
-            checked={(snapshotStats as { prices_checked?: string }).prices_checked ?? snapshotStats.as_of}
-          />
+              row under the masthead and the ways-in rows on desktop. */}
+          <HomeDeals top={topDeals} onAll={() => goTo('deals')} onAdd={addToCart} />
           <Ways onPick={goTo} busy={locating ? 'near' : null} error={wayError} />
         </main>
       )}
@@ -594,6 +602,7 @@ export default function App() {
           <b>Sensei</b> is an independent guide for adults 21 and over. Sensei does not sell or deliver cannabis and is
           not affiliated with any dispensary, delivery service, cultivator, processor, brand, or menu platform.
         </p>
+        {pricesChecked && <p className="foot-checked">Prices last checked {pricesChecked}</p>}
       </footer>
       </div>
     </div>

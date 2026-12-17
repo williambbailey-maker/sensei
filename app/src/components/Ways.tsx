@@ -19,17 +19,13 @@ export function wayTitle(key: WayKey): string {
 
 export function Ways({ onPick, busy, error }: { onPick: (w: WayKey) => void; busy?: WayKey | null; error?: string }) {
   return (
-    <section className="wrap ways-section">
-      <div className="rule" />
-      <h2 className="poster" style={{ marginTop: 30, textAlign: 'center' }}>
-        Start here
-      </h2>
+    <section className="wrap ways-section" aria-label="Ways to browse">
       {error && (
-        <p className="meta text-center text-ink" style={{ marginTop: 8 }}>
+        <p className="meta text-center text-ink" style={{ marginTop: 40 }}>
           {error}
         </p>
       )}
-      <div className="ways ways-big" style={{ marginTop: 22 }}>
+      <div className="ways ways-big" style={{ marginTop: error ? 12 : 40 }}>
         {WAYS.map((w) => (
           <button key={w.key} type="button" onClick={() => onPick(w.key)} disabled={busy != null} className="way">
             <span className="way-l">
