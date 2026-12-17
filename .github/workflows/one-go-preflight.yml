@@ -1,0 +1,64 @@
+name: One-go preflight (temporary)
+
+# Temporary, read-only check for the one-go build: which of the secrets the
+# refresh-publish workflow needs are set, and whether the Resend account has a
+# verified sensei.nyc sending domain. Prints "set" or "missing" only, never a
+# value. Runs once when this file is pushed to the one-go branch; removed
+# before one-go is merged.
+
+on:
+  push:
+    branches: [one-go]
+    paths:
+      - ".github/workflows/one-go-preflight.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Secrets (set or missing)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_EMAIL_FROM: ${{ secrets.REPORT_EMAIL_FROM }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          for n in RESEND_API_KEY REPORT_EMAIL_FROM REPORT_EMAIL_TO ANTHROPIC_API_KEY SUPABASE_URL SUPABASE_SERVICE_ROLE_KEY; do
+            if [ -n "${!n}" ]; then echo "check $n: set"; else echo "check $n: missing"; fi
+          done
+
+      - name: Resend sending domains (sensei.nyc only; others are counted, not named)
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: |
+          code=$(curl -sS -o domains.json -w '%{http_code}' -H "Authorization: Bearer $RESEND_API_KEY" https://api.resend.com/domains || true)
+          echo "check resend /domains: HTTP $code"
+          python3 - <<'PY'
+          import json
+          try:
+              d = json.load(open("domains.json"))
+          except Exception:
+              print("check resend: response was not JSON"); raise SystemExit(0)
+          rows = d.get("data") if isinstance(d, dict) else None
+          if rows is None:
+              print("check resend: no domain list returned:", (d.get("name") if isinstance(d, dict) else None))
+              raise SystemExit(0)
+          ours = [r for r in rows if str(r.get("name", "")).endswith("sensei.nyc")]
+          for r in ours:
+              print(f"check resend domain: {r.get('name')} status={r.get('status')}")
+          if not ours:
+              print("check resend domain: no sensei.nyc domain in this Resend account")
+          print(f"check resend other domains: {len(rows) - len(ours)}")
+          PY
+
+      - name: Is main a protected branch?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "check main protected: $(gh api repos/${{ github.repository }}/branches/main --jq '.protected' 2>&1 | head -1)"
