@@ -47,7 +47,7 @@ jobs:
               print("check resend: response was not JSON"); raise SystemExit(0)
           rows = d.get("data") if isinstance(d, dict) else None
           if rows is None:
-              print("check resend: no domain list returned:", (d.get("name") if isinstance(d, dict) else None))
+              print("check resend: no domain list returned:", (d.get("name") if isinstance(d, dict) else None), "|", (str(d.get("message"))[:120] if isinstance(d, dict) else None))
               raise SystemExit(0)
           ours = [r for r in rows if str(r.get("name", "")).endswith("sensei.nyc")]
           for r in ours:
