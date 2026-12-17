@@ -41,6 +41,10 @@ jobs:
           KEY=$(printf '%s' "$RESEND_API_KEY" | tr -d '[:space:]"'"'"'')
           [ "$KEY" = "$RESEND_API_KEY" ] && echo "check resend key: no stray spaces or quotes" || echo "check resend key: has stray spaces, newlines or quotes (trimmed for this check)"
           case "$KEY" in re_*) echo "check resend key: starts with re_";; *) echo "check resend key: does NOT start with re_";; esac
+          # If the secret is a pasted snippet, look for a key inside it.
+          TOK=$(printf '%s' "$RESEND_API_KEY" | grep -oE 're_[A-Za-z0-9_]{8,}' | head -1 || true)
+          if [ -n "$TOK" ] && [ "$TOK" != "$KEY" ]; then echo "check resend key: a re_ key is inside the pasted text (using it for this check)"; KEY="$TOK"; fi
+          [ -n "$TOK" ] || echo "check resend key: no re_ key anywhere in the secret"
           code=$(curl -sS -o domains.json -w '%{http_code}' -H "Authorization: Bearer $KEY" https://api.resend.com/domains || true)
           echo "check resend /domains: HTTP $code"
           python3 - <<'PY'
