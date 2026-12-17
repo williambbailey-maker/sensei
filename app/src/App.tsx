@@ -11,6 +11,7 @@ import { Trail } from './components/Trail'
 import { canGoBack, pushScreen, replaceScreen } from './lib/nav'
 import { Results } from './components/Results'
 import { DealsPage } from './components/DealsPage'
+import { HomeDeals } from './components/HomeDeals'
 import { Newsletter } from './components/Newsletter'
 import {
   fetchDealProducts,
@@ -59,6 +60,11 @@ export default function App() {
   // The deals page's full list, fetched the first time the page opens.
   const [dealProducts, setDealProducts] = useState<Product[]>([])
   const [dealsState, setDealsState] = useState<'idle' | 'loading' | 'done' | 'error'>('idle')
+  // The head of the pick, for the home's three deal cards.
+  const [topDeals, setTopDeals] = useState<Product[]>([])
+  // What a link to /deals asked for (?type= ?where= ?sort= ?deal=), read
+  // before the address bar is tidied to /deals.
+  const dealsQuery = useRef(onDealsPath() ? window.location.search : '')
   const [siteStats, setSiteStats] = useState<SiteStats | null>(null)
   const [loadError, setLoadError] = useState(false)
   // True while the products for the current filter set are being fetched, so
@@ -85,6 +91,7 @@ export default function App() {
   useEffect(() => {
     fetchStores().then(setStores).catch(() => {})
     fetchSiteStats().then(setSiteStats).catch(() => {})
+    fetchDealProducts(12).then(setTopDeals).catch(() => {})
   }, [])
 
   // Deep links from the SEO pages (/?brand=… /?store=… /?neighborhood=…
@@ -154,8 +161,10 @@ export default function App() {
   }, [view, filters, stores])
 
 
-  useEffect(() => {
-    if (view !== 'deals' || dealsState !== 'idle') return
+  // The full deals list loads once: when the deals page opens, or when the
+  // home's "Near me" needs every shop's deals.
+  const loadDeals = () => {
+    if (dealsState !== 'idle') return
     setDealsState('loading')
     fetchDealProducts()
       .then((rows) => {
@@ -163,6 +172,10 @@ export default function App() {
         setDealsState('done')
       })
       .catch(() => setDealsState('error'))
+  }
+  useEffect(() => {
+    if (view === 'deals') loadDeals()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [view, dealsState])
 
   // The tab title follows the deals page.
@@ -441,6 +454,14 @@ export default function App() {
 
       {view === 'journey' && way === null && (
         <main className="home-grid">
+          <HomeDeals
+            top={topDeals}
+            all={dealsState === 'done' ? dealProducts : null}
+            onNeedAll={loadDeals}
+            onAll={() => goTo('deals')}
+            onAdd={addToCart}
+            checked={(snapshotStats as { prices_checked?: string }).prices_checked ?? snapshotStats.as_of}
+          />
           <Masthead storeCount={storeCount} productCount={productCount} neighborhoods={hoodTotal} />
           <Ways onPick={goTo} busy={locating ? 'near' : null} error={wayError} />
         </main>
@@ -516,6 +537,7 @@ export default function App() {
             error={dealsState === 'error'}
             onBack={() => back()}
             onAdd={addToCart}
+            query={dealsQuery.current}
           />
         </main>
       )}

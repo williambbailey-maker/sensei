@@ -1,4 +1,5 @@
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { DealCard } from './HomeDeals'
 import { ProductCard, eventProps } from './ProductCard'
 import { ProductDetail } from './ProductDetail'
 import { Select } from './RefineBar'
@@ -7,6 +8,8 @@ import { track } from '../lib/analytics'
 import { requestLocation } from '../lib/geo'
 import { BOROUGHS, formatLabel } from '../lib/labels'
 import { productMiles } from '../lib/rank'
+import { dealOfTheDay, shareDeal } from '../lib/deals'
+import { cleanTitle } from '../lib/labels'
 import { EMPTY_FILTERS, type LatLng, type Product } from '../lib/types'
 
 type Sort = 'mix' | 'discount' | 'price-asc' | 'distance'
@@ -19,6 +22,19 @@ const SORT_LABELS: Record<Sort, string> = {
 // Product types in the order the rest of the app lists them.
 const TYPES = ['flower', 'pre-rolls', 'vaporizers', 'edibles', 'concentrates', 'tinctures', 'topicals']
 const PAGE = 25
+// The static deal pages seo/build.py writes (a page that stops being built
+// redirects here, so a link never dead-ends).
+const DEAL_PAGES: [string, string][] = [
+  ['manhattan', 'Manhattan'],
+  ['brooklyn', 'Brooklyn'],
+  ['queens', 'Queens'],
+  ['flower', 'Flower'],
+  ['pre-rolls', 'Pre-rolls'],
+  ['vaporizers', 'Vapes'],
+  ['edibles', 'Edibles'],
+  ['concentrates', 'Concentrates'],
+  ['under-20', 'Under $20'],
+]
 
 const off = (p: Product) => (p.price_was && p.price_min ? 1 - p.price_min / p.price_was : 0)
 
@@ -32,17 +48,34 @@ export function DealsPage({
   error,
   onBack,
   onAdd,
+  query = '',
 }: {
   products: Product[]
   loading: boolean
   error: boolean
   onBack: () => void
   onAdd?: (p: Product) => void
+  // The query string the page was opened with. The static deal pages and
+  // shared deals link here: ?type=pre-rolls, ?where=Brooklyn,
+  // ?sort=discount|price, ?deal=<product id>.
+  query?: string
 }) {
-  const [type, setType] = useState<string | null>(null)
-  const [borough, setBorough] = useState<string | null>(null)
+  const asked = useMemo(() => {
+    const q = new URLSearchParams(query)
+    const t = (q.get('type') ?? '').toLowerCase()
+    const w = BOROUGHS.find((b) => b.toLowerCase() === (q.get('where') ?? '').toLowerCase()) ?? null
+    const s = q.get('sort')
+    return {
+      type: TYPES.includes(t) ? t : null,
+      borough: w,
+      sort: (s === 'discount' ? 'discount' : s === 'price' ? 'price-asc' : 'mix') as Sort,
+      deal: q.get('deal'),
+    }
+  }, [query])
+  const [type, setType] = useState<string | null>(asked.type)
+  const [borough, setBorough] = useState<string | null>(asked.borough)
   const [userLoc, setUserLoc] = useState<LatLng | null>(null)
-  const [sort, setSort] = useState<Sort>('mix')
+  const [sort, setSort] = useState<Sort>(asked.sort)
   const [locating, setLocating] = useState(false)
   const [locError, setLocError] = useState('')
 
@@ -123,6 +156,29 @@ export function DealsPage({
   )
   const open = openIndex != null ? list[openIndex] : null
 
+  // A shared deal (?deal=<id>) opens on arrival, once, if it is still a deal.
+  const pendingDeal = useRef(asked.deal)
+  useEffect(() => {
+    if (!pendingDeal.current || products.length === 0) return
+    const i = list.findIndex((x) => x.id === pendingDeal.current)
+    pendingDeal.current = null
+    if (i < 0) return
+    track('deal_open', { ...eventProps(list[i]), where: 'link', rank: list[i].deal_rank ?? null, pct: Math.round(off(list[i]) * 100) })
+    setOpenIndex(i)
+  }, [products, list])
+
+  // The deal of the day leads the unfiltered page.
+  const plain = !type && !borough && !userLoc && sort === 'mix'
+  const hero = useMemo(() => (plain ? dealOfTheDay(products) : null), [plain, products])
+  const [shareNote, setShareNote] = useState('')
+  const shareHero = async () => {
+    if (!hero) return
+    const name = cleanTitle(hero.clean_name ?? hero.name ?? 'Unknown', hero.clean_brand ?? hero.brand)
+    const how = await shareDeal(hero, name)
+    track('deal_share', { ...eventProps(hero), how, where: 'deals' })
+    setShareNote(how === 'copied' ? 'Link copied' : how === 'failed' ? '' : 'Shared')
+  }
+
   const waiting = loading && products.length === 0
   const sorts: Sort[] = userLoc ? ['mix', 'distance', 'discount', 'price-asc'] : ['mix', 'discount', 'price-asc']
 
@@ -134,13 +190,24 @@ export function DealsPage({
         Deals
       </h1>
       <p className="lede lede-sm" style={{ marginTop: 12 }}>
-        Markdowns of 20% or more on today's menus, spread across every product type and borough.
+        Markdowns of 20% or more, spread across every product type and borough.
       </p>
       <p className="meta" style={{ marginTop: 10 }}>
         {waiting
           ? 'Pulling live menus'
           : `${list.length.toLocaleString()} deal${list.length === 1 ? '' : 's'} at ${shops} shop${shops === 1 ? '' : 's'}`}
       </p>
+
+      {hero && (
+        <div className="deal-hero">
+          <div className="dcards">
+            <DealCard p={hero} tag="Deal of the day" onOpen={openProduct} />
+          </div>
+          <button type="button" className="ghost" onClick={shareHero} style={{ marginTop: 10 }}>
+            {shareNote || 'Share this deal'}
+          </button>
+        </div>
+      )}
 
       {products.length > 0 && (
         <>
@@ -248,6 +315,19 @@ export function DealsPage({
           )}
         </>
       )}
+
+      {/* The static deal pages: every marked-down item in a borough or a
+          product type, not only the ones picked for this list. */}
+      <nav className="deal-more" aria-label="More deals">
+        <p className="k">More deals</p>
+        <p className="deal-more-links">
+          {DEAL_PAGES.map(([slug, label]) => (
+            <a key={slug} href={`/deals/${slug}/`}>
+              {label}
+            </a>
+          ))}
+        </p>
+      </nav>
     </div>
   )
 }

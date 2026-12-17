@@ -10,6 +10,7 @@ snapshot) into seo/dist/:
   /neighborhoods/<slug>/         18  (ItemList + Breadcrumb)
   /brands/<slug>/                15  (ItemList + Breadcrumb)
   /nyc/<category>/                7  (ItemList + Breadcrumb)
+  /deals/<borough|type|under-20>/   the marked-down items (/deals itself is the app)
   /sitemap.xml  /robots.txt
   /start  → app/public/start/ (the ad entry page; not in the sitemap)
 
@@ -186,7 +187,7 @@ CHECKED_ISO = _CHECKED.isoformat()                                   # 2026-12-1
 CHECKED_DATE = (f"{_CHECKED.day} " + "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[_CHECKED.month - 1]
                 + f" {_CHECKED.year}")                                # 15 Dec 2026
 PRICES_CHECKED = f'<p class="checked">Prices checked <time datetime="{CHECKED_ISO}">{CHECKED_DATE}</time></p>'
-PRICE_PAGES = ("dispensary", "neighborhood", "brand", "category", "index")
+PRICE_PAGES = ("dispensary", "neighborhood", "brand", "category", "index", "deals")
 
 STATS = SITE.get("stats") or {"shops": len(SITE["dispensaries"]), "neighborhoods": len(SITE["neighborhoods"]),
                               "in_stock": sum(c["in_stock"] for c in SITE["categories"])}
@@ -380,6 +381,12 @@ main>h1:first-child{font-size:clamp(64px,19vw,88px);letter-spacing:-.05em;line-h
 .card .r{text-align:right;white-space:nowrap}
 .card .pr{font-size:17px;font-weight:700;letter-spacing:-.02em}
 .card .pg{font-size:13px;color:var(--mist)}
+a.card{color:var(--ink)}
+.card .ws{text-decoration:line-through;margin-left:6px}
+.pct{display:inline-block;font-size:12px;font-weight:700;color:#0B0B0B;background:var(--ink);padding:1px 6px}
+.salerow{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:26px 0 0;padding:14px 0;border-top:2px solid var(--ink);font-size:16px;font-weight:700;letter-spacing:-.02em;color:var(--ink)}
+.salerow .pct{margin-right:10px}
+.salerow .c{font-weight:400;color:var(--mist);font-size:13px;margin-left:8px}
 /* tabs: one scrolling row, scrollbar hidden */
 .chips{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
 .chips::-webkit-scrollbar{display:none}
@@ -812,6 +819,10 @@ def build_dispensary(d):
     cats = catbars(d.get("categories") or {},
                    lambda c: (f"/nyc/{c}/" if c in CAT_SLUGS else app_cat(c, f"store={d['slug']}")))
     feat = "".join(pcard(p) for p in (d.get("featured") or [])[:4])
+    # Marked-down items at this shop, opened in the app with only those showing.
+    on_sale = d.get("on_sale") or 0
+    sale_row = (f'<a class="salerow" href="{app_store(d["slug"])}&sale=1" data-ev="menu" data-dispensary="{esc(d["name"])}">'
+                f'<span><span class="pct">Sale</span>{on_sale:,} item{"" if on_sale == 1 else "s"} on sale here</span><span>→</span></a>') if on_sale else ""
     body = f"""
 <div class="lay"><div class="lead">
 {trail(crumbs)}
@@ -827,7 +838,7 @@ def build_dispensary(d):
 <p>Compare every item here against nearby NYC shops — then order where it's cheapest.</p>
 <a class="cta" href="{app_store(d['slug'])}" data-ev="menu" data-dispensary="{esc(d['name'])}"><span>Browse {esc(d['name'])}</span><span>→</span></a></div>
 {PRICES_CHECKED}</aside>
-<div class="rest"><div class="sh">What's on the shelf</div>{cats}
+<div class="rest">{sale_row}<div class="sh">What's on the shelf</div>{cats}
 <div class="sh">Top brands here</div><div class="chips">{bchips}</div>
 <div class="sh">Featured right now</div>{feat}
 {copy_sections(cp, d['name'])}
@@ -875,6 +886,7 @@ def build_neighborhood(n):
 <div class="sh">Dispensaries in {esc(n['neighborhood'])}</div>{stores}
 <div class="sh">Popular right now</div>{feat}
 {copy_sections(cp, n['neighborhood'])}
+{deal_link((n.get('borough') or '').lower())}
 <div class="sh">Explore Sensei</div>{crosslinks(exclude_hood=slug)}
 </div></div>
 """
@@ -963,10 +975,136 @@ def build_category(c):
 <div class="sh">Where it's stocked</div><div class="chips">{hchips}</div>
 <div class="sh">Featured {esc(label.lower())}</div>{feat}
 {copy_sections(cp, label)}
+{deal_link(cat)}
 <div class="sh">Explore Sensei</div>{crosslinks(exclude_cat=cat)}
 </div></div>
 """
     write(path, page(title, desc, path, ld, body, "category", {"category": cat}))
+    return path
+
+# ---------- deal pages ----------
+# /deals/<key>/: every item a menu marks down 20-75% (the rule is in
+# seo/snapshot.sql and supabase/deals.sql), one page per borough, one per
+# product type and one by price. /deals itself is the app's deals page, so
+# these pages hang off it: the trail's "Deals" stop goes there and each
+# page's button opens it already filtered. A page with fewer than DEAL_MIN
+# deals is not built (and, once published, redirects to /deals).
+DEALS = SITE.get("deals") or {}
+DEAL_MIN = 8
+DEAL_PAGES = [g for g in (DEALS.get("pages") or []) if (g.get("n") or 0) >= DEAL_MIN and g.get("items")]
+DEAL_BY_KEY = {g["key"]: g for g in DEAL_PAGES}
+def deal_path(key): return f"/deals/{key}/"
+
+def deal_h1(g):
+    if g["kind"] == "borough": return f"Weed deals in {g['label']}"
+    if g["kind"] == "category": return f"{clabel(g['key'])} deals in NYC"
+    return f"Weed deals {g['label'].lower()}"
+
+def deal_link(key, text=None):
+    """A row linking to a deal page from another page, or nothing if that page isn't built."""
+    g = DEAL_BY_KEY.get(key)
+    if not g: return ""
+    return (f'<a class="salerow" href="{deal_path(key)}" data-ev="chip" data-cat="deals:{esc(key)}">'
+            f'<span><span class="pct">Sale</span>{esc(text or deal_h1(g))}<span class="c">{g["n"]:,} marked down</span></span><span>→</span></a>')
+
+def dcard(p):
+    """A deal row: like pcard, with the shop, the −% and the regular price. Opens the deal in the app."""
+    img = f'<img src="{esc(p.get("image_url"))}" alt="" loading="lazy">' if p.get("image_url") else ""
+    bits = [p.get("brand"), p.get("strain_type")]
+    if thc_ok(p): bits.append(f'{round(p["thc_pct"])}% THC')
+    if p.get("category"): bits.append(clabel(p["category"]))
+    meta = " · ".join(esc(b) for b in bits if b)
+    where = " · ".join(esc(b) for b in (p.get("store_name"), p.get("neighborhood") or p.get("borough")) if b)
+    name = p.get("name") or ""
+    attrs = (f'data-ev="product" data-brand="{esc(p.get("brand") or "")}" '
+             f'data-product-key="{esc(pkey(p.get("brand"), name))}" '
+             f'data-category="{esc(p.get("category") or "")}"')
+    return (f'<a class="card" href="{APP}/deals?deal={quote(str(p["id"]))}" {attrs}><span class="tile">{img}</span><div class="l">'
+            f'<div class="nm">{esc(name)}</div><div class="mt">{meta}</div><div class="mt">{where}</div></div>'
+            f'<div class="r"><div class="pr">{money(p.get("price_min"))}</div>'
+            f'<div class="pg"><span class="pct">−{p["pct"]}%</span><span class="ws">{money(p.get("price_was"))}</span></div></div></a>')
+
+def _series_text(pairs):
+    parts = [f"{a} ({n:,})" for a, n in pairs]
+    return parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+
+def build_deal_page(g):
+    key, kind, label = g["key"], g["kind"], g["label"]
+    path = deal_path(key)
+    n, shops, avg, top, low = g["n"], g["shops"], int(g["avg_pct"]), int(g["max_pct"]), g["min_price"]
+    h1 = deal_h1(g)
+    if kind == "borough":
+        title = f"Weed Deals in {label} — {n:,} Items Marked Down | Sensei"
+        what, scope = "items", f"in {label}"
+        app_link, cta = f"{APP}/deals?where={quote(label)}", f"See {label} deals"
+    elif kind == "category":
+        noun = clabel(key).lower()
+        title = f"{clabel(key)} Deals in NYC — {n:,} Marked Down, up to {top}% Off | Sensei"
+        what, scope = noun, "across New York City"
+        app_link, cta = f"{APP}/deals?type={quote(key)}", f"See {noun} deals"
+    else:
+        title = f"Weed Deals {label} in NYC — {n:,} Items Marked Down | Sensei"
+        what, scope = f"items {label.lower()}", "across New York City"
+        app_link, cta = f"{APP}/deals?sort=price", "See the cheapest deals"
+    desc = (f"{n:,} {what} marked down at {shops} licensed dispensaries {scope}, {avg}% off on average and up to {top}% off. "
+            f"Sale prices from {money(low)}. Prices checked {CHECKED_DATE}.")
+    crumbs = [("Sensei", "/"), ("Deals", "/deals"), (label, path)]
+    # The intro is written from the numbers, so it is never stale and never thin.
+    p1 = (f"{n:,} {what} are marked down at {shops} licensed dispensar{'y' if shops == 1 else 'ies'} {scope}, "
+          f"by {avg}% on average and by as much as {top}%. Sale prices start at {money(low)}.")
+    if kind == "category":
+        mix = sorted((g.get("by_borough") or {}).items(), key=lambda kv: -kv[1])
+        p2 = f"By borough, that is {_series_text(mix)}." if mix else ""
+    else:
+        mix = sorted((g.get("by_cat") or {}).items(), key=lambda kv: -kv[1])[:4]
+        p2 = f"By product type, the most are {_series_text([(clabel(c).lower(), k) for c, k in mix])}." if mix else ""
+    ts = g.get("top_shops") or []
+    if ts:
+        p2 += f" The shops with the most are {_series_text([(_shop_name(x['name']), x['n']) for x in ts[:3]])}."
+    p3 = ("A deal here is an item that the shop's own menu shows at a sale price 20% to 75% below its regular price, at $5 or more. "
+          "Prices are menu prices, before New York's cannabis tax is added at the register. "
+          "Shops end sales without notice, so check the shop's menu before you make the trip.")
+    faq = [{"q": "How does Sensei find these deals?",
+            "a": "Each licensed shop's menu lists a regular price and, when an item is marked down, a sale price. "
+                 "Sensei reads both from every menu and lists the items marked down 20% or more."},
+           {"q": "How current are these prices?",
+            "a": f"They were last checked on {CHECKED_DATE}. A shop can end a sale at any time, so confirm on the shop's menu before you go."},
+           {"q": "Do these prices include tax?",
+            "a": "No. They are menu prices. New York's cannabis tax is added at the register."}]
+    items = g["items"]
+    ld = [itemlist(h1, [((x.get("brand") or "") + " " + (x.get("name") or "")).strip() for x in items]),
+          breadcrumb(crumbs), faq_ld({"faq": faq})]
+    rows = "".join(dcard(x) for x in items)
+    shoprows = ""
+    for x in ts:
+        href = disp_path(x["slug"]) if x["slug"] in STORE_SLUGS else app_store(x["slug"])
+        shoprows += (f'<a class="row" href="{href}"><div class="l"><span class="mb s">{esc((x["name"] or "?")[:1].upper())}</span>'
+                     f'<div><div class="snm">{esc(x["name"])}</div></div></div><div class="sn"><b>{x["n"]:,}</b>deals</div></a>')
+    more = "".join(f'<a class="chip" href="{deal_path(o["key"])}" data-ev="chip" data-cat="deals:{esc(o["key"])}">{esc(o["label"])} <span class="c">{o["n"]:,}</span></a>'
+                   for o in DEAL_PAGES if o["key"] != key)
+    faq_html = "".join(f'<details class="qa"><summary>{esc(q["q"])}</summary><p>{esc(q["a"])}</p></details>' for q in faq)
+    body = f"""
+<div class="lay"><div class="lead">
+{trail(crumbs)}
+<p class="kicker">Deals · New York City</p>
+<h1>{esc(h1)}</h1>
+<div class="intro"><p>{esc(p1)}</p><p>{esc(p2.strip())}</p><p>{esc(p3)}</p></div>
+</div><aside class="side"><div class="stats"><div class="stat"><span class="n">{n:,}</span><span class="k">Marked down</span></div>
+<div class="stat"><span class="n">{shops}</span><span class="k">Shops</span></div>
+<div class="stat"><span class="n">{top}%</span><span class="k">Biggest cut</span></div></div>
+<div class="hero"><div class="bn">{avg}% off on average</div>
+<h2>Every deal, sorted your way</h2>
+<p>Filter by product type and borough, or see what is marked down closest to you.</p>
+<a class="cta" href="{app_link}" data-ev="menu"><span>{esc(cta)}</span><span>→</span></a></div>
+{PRICES_CHECKED}</aside>
+<div class="rest"><div class="sh">Biggest markdowns</div>{rows}
+<div class="sh">Shops with the most deals</div><div class="shops">{shoprows}</div>
+<div class="sh">More deals</div><div class="chips">{more}</div>
+<div class="sh">Deals FAQ</div><div class="faq">{faq_html}</div>
+<div class="sh">Explore Sensei</div>{crosslinks()}
+</div></div>
+"""
+    write(path, page(title, desc, path, ld, body, "deals", {"category": key if kind == "category" else None}))
     return path
 
 # representative cross-links to the other page types (connected graph for crawl)
@@ -1398,7 +1536,7 @@ def redirect_target(info):
             return disp_path(info["store"])
         h = info.get("hood")
         return f"/neighborhoods/{h}/" if h in HOOD_SLUGS else "/neighborhoods/"
-    return {"neighborhood": "/neighborhoods/", "brand": "/brands/", "category": "/nyc/"}.get(t, "/")
+    return {"neighborhood": "/neighborhoods/", "brand": "/brands/", "category": "/nyc/", "deals": "/deals"}.get(t, "/")
 
 def update_published(meta):
     prev = json.loads(PUBLISHED_FILE.read_text()) if PUBLISHED_FILE.exists() else {}
@@ -1408,7 +1546,7 @@ def update_published(meta):
         if p in built:
             continue
         dest = redirect_target(info)
-        if dest == p or (dest not in built and dest not in ("/", "/neighborhoods/", "/brands/", "/nyc/")):
+        if dest == p or (dest not in built and dest not in ("/", "/neighborhoods/", "/brands/", "/nyc/", "/deals")):
             raise SystemExit(f"redirect for {p} points at {dest}, which this build does not produce")
         redirects.append((p, dest))
     allp = dict(prev)
@@ -1443,6 +1581,7 @@ def home_block():
                    for c in sorted(SITE["categories"], key=lambda c: -c["in_stock"]))
     brands = "".join(f'<li><a href="/brands/{slugify(b["brand"])}/">{esc(b["brand"])}</a></li>'
                      for b in sorted(SITE["brands"], key=lambda b: -b["stores"]))
+    deals = "".join(f'<li><a href="{deal_path(g["key"])}">{esc(deal_h1(g))}</a></li>' for g in DEAL_PAGES)
     return (f'<div class="seo-home">\n'
             f'<h1>Every menu. One stop.</h1>\n'
             f"<p>One search across New York's licensed dispensaries. See who has it, what it costs and how far it is. "
@@ -1452,6 +1591,7 @@ def home_block():
             f'<h2>Neighborhoods</h2><ul>{hoods}</ul>\n'
             f'<h2>Products</h2><ul>{cats}</ul>\n'
             f'<h2>Brands</h2><ul>{brands}</ul>\n'
+            + (f'<h2>Deals</h2><ul>{deals}</ul>\n' if deals else '') +
             f'</div>')
 
 def write_home_block(block):
@@ -1473,6 +1613,7 @@ if __name__ == "__main__":
     paths.append(build_index_neighborhoods())
     paths.append(build_index_brands())
     paths.append(build_index_categories())
+    for g in DEAL_PAGES: paths.append(build_deal_page(g))
     build_home(paths)
     for lp, lf, lc in LEGAL: paths.append(build_legal(lp, lf, lc))
     paths.append(build_about())
@@ -1485,6 +1626,7 @@ if __name__ == "__main__":
     for b in SITE["brands"]: meta[f"/brands/{slugify(b['brand'])}/"] = {"type": "brand"}
     for c in SITE["categories"]: meta[f"/nyc/{c['category']}/"] = {"type": "category"}
     for p in ("/neighborhoods/", "/brands/", "/nyc/"): meta[p] = {"type": "hub"}
+    for g in DEAL_PAGES: meta[deal_path(g["key"])] = {"type": "deals"}
     for lp, _, _ in LEGAL: meta[lp] = {"type": "legal"}
     meta["/about/"] = {"type": "legal"}
     assert set(meta) == set(paths), sorted(set(meta) ^ set(paths))
@@ -1494,7 +1636,7 @@ if __name__ == "__main__":
     lastmod, changed = update_lastmod(paths, block)
     # The app's fallback for its headline numbers until the live count answers.
     (ROOT.parent / "app" / "src" / "lib" / "snapshotStats.json").write_text(
-        json.dumps({**STATS, "as_of": SITE.get("generatedAt")}, indent=1) + "\n")
+        json.dumps({**STATS, "as_of": SITE.get("generatedAt"), "prices_checked": CHECKED_ISO}, indent=1) + "\n")
     build_sitemap(paths, lastmod)
     # Hard guard: no page may ship with placeholder text or unrendered braces.
     bad = []
@@ -1515,7 +1657,7 @@ if __name__ == "__main__":
         # ("21 or older" alone is not the test: shop FAQs and the Terms say it.)
         if any(x in t for x in ('id="ag"', 'id="agy"', "sensei_age_ok", "ag-ok", "I'm under 21")):
             bad.append(f"{rel}: age gate")
-        if rel.split("/")[0] in ("dispensaries", "neighborhoods", "brands", "nyc"):
+        if rel.split("/")[0] in ("dispensaries", "neighborhoods", "brands", "nyc", "deals"):
             main = t.split("<main>", 1)[-1].split("</main>", 1)[0]
             if PRICES_CHECKED not in main or f'"dateModified": "{CHECKED_ISO}"' not in t:
                 bad.append(f"{rel}: no price date")

@@ -166,6 +166,24 @@ Passive signals: recorded, but not counted as "did something" in reports.
 | `scroll_depth` | first pass of 25/50/75/100% of the home's scroll | `view` ("home"), `pct` |
 | `time_on_site` | 10, 30, 60 and 180 seconds with the tab on screen | `seconds` |
 
+## Added Dec 17: deals up front
+
+The home opens with three deal cards, the deals page leads with the deal of
+the day, and deals can be shared.
+
+| Event | When | Props |
+|---|---|---|
+| `deal_open` | a deal is opened | the product props, `where` (`home`, `deals`, or `link` for a shared or static-page link), `rank`, `pct`; on the home also `slot` (1 to 3) and `near` |
+| `deals_near` | "Near me" on the home's deal cards | `where` (`home`) |
+| `deals_all` | "See all deals" on the home | `where` (`home`) |
+| `deal_share` | "Share this deal" (product detail or the deals page hero) | the product props, `how` (`shared`, `copied`, `failed`), `pct` |
+| `sale_only` | the "N on sale here" row on a results screen | `dispensary`, `count` |
+
+The static deal pages (`/deals/brooklyn/` and the rest) send the same
+`pageviews` row and `page_seen` as the other static pages, with page type
+`deals`. Their deal rows link to `/deals?deal=<product id>`, which the app
+records as `deal_open` with `where: "link"`.
+
 ## Changed Oct 27: the 21+ check is a bottom sheet
 
 In the app the 21+ question is now a sheet pinned to the bottom of the screen,

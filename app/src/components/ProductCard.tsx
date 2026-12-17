@@ -53,13 +53,14 @@ export function productFacts(p: Product, userLoc?: LatLng | null) {
 
 // A result row: thumb · name / brand · size · strain · THC / store · hood ·
 // distance · price. Tapping it opens the detail panel, which Results owns so
-// the panel can step from product to product. `showPct` adds the −N% badge
-// (the deals page).
+// the panel can step from product to product. A marked-down row shows the
+// −N% badge and the regular price under the sale price (`showPct`, on
+// everywhere by default).
 export function ProductCard({
   p,
   userLoc,
   onOpen,
-  showPct = false,
+  showPct = true,
 }: {
   p: Product
   userLoc?: LatLng | null

@@ -802,6 +802,113 @@ select:focus {
   padding: 1px 6px;
 }
 
+/* Large deal cards (the home's three, the deals page's deal of the day):
+   photo with the −% on it, name, brand, sale price beside the regular one,
+   shop. Stacked rows on phones; three across on desktop. */
+.home-deals {
+  padding-top: 26px;
+}
+.home-deals-head {
+  @apply flex items-baseline justify-between;
+  gap: 16px;
+}
+.dcards {
+  margin-top: 14px;
+  border-top: 2px solid #f8f4e9;
+}
+.dcard {
+  @apply flex w-full text-left text-ink;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(248, 244, 233, 0.16);
+}
+.dcard-img {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  flex: none;
+  background: #1e1e1e;
+  overflow: hidden;
+}
+.dcard-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.dcard-img .deal-pct {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-size: 13px;
+  padding: 3px 7px;
+}
+.dcard-body {
+  @apply flex min-w-0 flex-col;
+  gap: 3px;
+}
+.dcard-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(248, 244, 233, 0.6);
+}
+.dcard-name {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.dcard-price {
+  @apply flex items-baseline;
+  gap: 8px;
+  margin-top: 2px;
+}
+.dcard-now {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.home-deals .board-all {
+  border-bottom: 0;
+}
+.deal-hero {
+  margin-top: 22px;
+}
+/* "N on sale here" on a results screen. */
+.sale-row {
+  @apply flex w-full items-center justify-between text-left text-ink;
+  margin-top: 16px;
+  padding: 13px 0;
+  border-top: 1px solid rgba(248, 244, 233, 0.16);
+  border-bottom: 1px solid rgba(248, 244, 233, 0.16);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.sale-row .deal-pct {
+  margin-right: 10px;
+}
+/* Links to the static deal pages under the deals list. */
+.deal-more {
+  margin-top: 56px;
+  padding-top: 18px;
+  border-top: 2px solid #f8f4e9;
+}
+.deal-more-links {
+  @apply flex flex-wrap;
+  gap: 10px 20px;
+  margin-top: 12px;
+  font-size: 15px;
+}
+.deal-more-links a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* The exit bar above the footer. */
 .exit {
   @apply flex items-center justify-between;
@@ -1156,6 +1263,35 @@ select:focus {
   }
   .home-grid > section.ways-section {
     padding-top: 62px;
+  }
+
+  /* Home: the deal cards run across both columns, three abreast, photo on top. */
+  .home-grid > .home-deals {
+    grid-column: 1 / -1;
+    padding-top: 34px;
+  }
+  .dcards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+  }
+  .dcard {
+    flex-direction: column;
+    gap: 14px;
+    border-bottom: 0;
+    padding: 20px 0 8px;
+  }
+  .dcard-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+  .deal-hero .dcards {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 360px;
+  }
+  .home-deals .board-all {
+    border-top: 1px solid rgba(248, 244, 233, 0.16);
   }
 
   /* Results: product rows in two columns. */

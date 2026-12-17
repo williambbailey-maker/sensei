@@ -160,13 +160,17 @@ export async function fetchDeals(limit = 12): Promise<Deal[]> {
 // Every picked deal as a full product row (for the deals page and the product
 // detail), at today's prices, in pick order. Same rule as live_deals: still
 // in stock and still marked down.
-export async function fetchDealProducts(): Promise<Product[]> {
-  const { data, error } = await supabase
+// `top` keeps only the head of the pick (the home's cards need a dozen rows,
+// not three hundred).
+export async function fetchDealProducts(top?: number): Promise<Product[]> {
+  let q = supabase
     .from('products')
     .select(`${PRODUCT_COLS},deals!inner(sort)`)
     .eq('deals.kind', 'sale')
     .eq('in_stock', true)
     .eq('on_sale', true)
+  if (top != null) q = q.lte('deals.sort', top)
+  const { data, error } = await q
   if (error) throw error
   type Row = Product & { deals: { sort: number }[] }
   return ((data ?? []) as unknown as Row[])

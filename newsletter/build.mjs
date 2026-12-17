@@ -189,7 +189,7 @@ function render({ stats, deals, cheapest }, date) {
 
   ${section('Deals', 'biggest markdowns this week')}
   ${deals.length ? deals.map(dealRow).join('') : `<tr><td style="padding:14px 0;${FONT}font-size:14px;color:${MIST};">No markdowns worth a row this week.</td></tr>`}
-  <tr><td style="padding:18px 0 0 0;${FONT}font-size:14px;"><a href="${SITE}/#deals" style="color:${INK};font-weight:700;text-decoration:underline;text-underline-offset:3px;">See the live board &rarr;</a></td></tr>
+  <tr><td style="padding:18px 0 0 0;${FONT}font-size:14px;"><a href="${SITE}/deals" style="color:${INK};font-weight:700;text-decoration:underline;text-underline-offset:3px;">See the live board &rarr;</a></td></tr>
 
   ${section('Cheapest in the city', 'by product type')}
   ${cheapest.map(cheapRow).join('')}
@@ -217,7 +217,7 @@ function render({ stats, deals, cheapest }, date) {
     '',
     'DEALS · biggest markdowns this week',
     ...deals.map((d) => `  ${money(d.price)} (was ${money(d.price_was)}, ${d.pct}% off)  ${title(d.title, d.description)} · ${[d.description, d.store_name, d.store_borough].filter(Boolean).join(' · ')}\n    ${d.url || SITE}`),
-    `  Live board: ${SITE}/#deals`,
+    `  Live board: ${SITE}/deals`,
     '',
     'CHEAPEST IN THE CITY · by product type',
     ...cheapest.map((c) => `  ${c.label}: ${money(c.price_min)}  ${title(c.clean_name ?? c.name, c.clean_brand ?? c.brand)} · ${[c.clean_brand ?? c.brand, c.store?.name, c.store?.borough].filter(Boolean).join(' · ')}`),

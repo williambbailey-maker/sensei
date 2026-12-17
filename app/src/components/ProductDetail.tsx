@@ -4,6 +4,7 @@ import { formatLabel } from '../lib/labels'
 import { track } from '../lib/analytics'
 import { fetchProductText } from '../lib/supabase'
 import { eventProps, formatPrice, productFacts } from './ProductCard'
+import { pctOff, shareDeal } from '../lib/deals'
 import type { LatLng, Product } from '../lib/types'
 
 const PILL_COLORS = ['var(--o)', 'var(--b)', 'var(--y)']
@@ -112,6 +113,15 @@ export function ProductDetail({
 
   const [imgOk, setImgOk] = useState(true)
   useEffect(() => setImgOk(true), [p.id])
+  // Deals (rows from the pick) can be shared: the link opens this product on
+  // the deals page.
+  const [shareNote, setShareNote] = useState('')
+  useEffect(() => setShareNote(''), [p.id])
+  const share = async () => {
+    const how = await shareDeal(p, name)
+    track('deal_share', { ...evProps, how, pct: pctOff(p) })
+    setShareNote(how === 'copied' ? 'Link copied' : how === 'failed' ? '' : 'Shared')
+  }
   const hasImg = !!p.image_url && imgOk
   const pad = (n: number) => String(n).padStart(2, '0')
   const entrance = dirRef.current === 1 ? 'sheet-enter-r' : dirRef.current === -1 ? 'sheet-enter-l' : 'sheet-in'
@@ -283,19 +293,26 @@ export function ProductDetail({
             <span>View on Dutchie</span>
           </a>
         )}
-        {onAdd && (
-          <div className="mt-5">
-            <button
-              type="button"
-              onClick={() => {
-                track('save', evProps)
-                onAdd(p)
-                onClose()
-              }}
-              className="ghost"
-            >
-              Add to cart
-            </button>
+        {(onAdd || p.deal_rank != null) && (
+          <div className="mt-5 flex items-center gap-6">
+            {onAdd && (
+              <button
+                type="button"
+                onClick={() => {
+                  track('save', evProps)
+                  onAdd(p)
+                  onClose()
+                }}
+                className="ghost"
+              >
+                Add to cart
+              </button>
+            )}
+            {p.deal_rank != null && (
+              <button type="button" onClick={share} className="ghost">
+                {shareNote || 'Share this deal'}
+              </button>
+            )}
           </div>
         )}
         </div>

@@ -216,6 +216,8 @@ export function filtersFromQuery(search: string, stores: StoreLite[]): Filters |
       f.borough = s.borough
     }
   }
+  // ?sale=1 (the "on sale here" links on the shop pages): marked-down items only.
+  if (q.get('sale') === '1') f.onSale = true
   // Brand and store pages promise "cheapest first" more than a vibe match.
   if (f.brand || f.store) f.sort = 'price-asc'
   return f

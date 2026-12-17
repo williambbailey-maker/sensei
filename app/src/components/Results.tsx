@@ -48,6 +48,12 @@ export function Results({
       : (filters.neighborhood ?? filters.borough)
 
   const waiting = loading && ranked.length === 0
+  // How many of these are marked down: on a shop's results it is the way to
+  // that shop's sale items.
+  const saleCount = useMemo(
+    () => ranked.filter((p) => p.on_sale && p.price_was != null && p.price_min != null && p.price_was > p.price_min).length,
+    [ranked],
+  )
 
   // The trail: where, then each choice that narrows the list, then Results.
   // Tapping a stop reopens the journey at that step.
@@ -113,6 +119,22 @@ export function Results({
       <p className="meta" style={{ marginTop: 10 }}>
         {waiting ? 'Pulling live menus' : `${ranked.length.toLocaleString()} match${ranked.length === 1 ? '' : 'es'}`}
       </p>
+      {!waiting && !filters.onSale && saleCount > 0 && saleCount < ranked.length && (
+        <button
+          type="button"
+          className="sale-row"
+          onClick={() => {
+            track('sale_only', { dispensary: filters.storeName ?? filters.store ?? null, count: saleCount })
+            onChange({ ...filters, onSale: true })
+          }}
+        >
+          <span>
+            <span className="deal-pct">Sale</span>
+            {saleCount.toLocaleString()} on sale{filters.store ? ' here' : ''}
+          </span>
+          <span aria-hidden="true">→</span>
+        </button>
+      )}
 
       <div style={{ marginTop: 24 }}>
         <RefineBar f={filters} onChange={onChange} neighborhoodsByBorough={neighborhoodsByBorough} />
