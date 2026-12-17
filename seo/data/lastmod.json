@@ -1,7 +1,7 @@
 {
  "/": {
-  "date": "2026-12-16",
-  "hash": "4275a0bbe67b47c3"
+  "date": "2026-12-17",
+  "hash": "55574c74b5be147f"
  },
  "/about/": {
   "date": "2026-12-16",
@@ -71,33 +71,77 @@
   "date": "2026-12-16",
   "hash": "a9f3f521a535f7d6"
  },
+ "/deals/brooklyn/": {
+  "date": "2026-12-17",
+  "hash": "0450a50ee69a972f"
+ },
+ "/deals/concentrates/": {
+  "date": "2026-12-17",
+  "hash": "ccf7530b608e230a"
+ },
+ "/deals/edibles/": {
+  "date": "2026-12-17",
+  "hash": "aa1c7e8e4389420f"
+ },
+ "/deals/flower/": {
+  "date": "2026-12-17",
+  "hash": "b5ff9df303f83c14"
+ },
+ "/deals/manhattan/": {
+  "date": "2026-12-17",
+  "hash": "ae0f70e63f6fa89c"
+ },
+ "/deals/pre-rolls/": {
+  "date": "2026-12-17",
+  "hash": "363f8c8e799f1fc0"
+ },
+ "/deals/queens/": {
+  "date": "2026-12-17",
+  "hash": "b74afff78df5535e"
+ },
+ "/deals/tinctures/": {
+  "date": "2026-12-17",
+  "hash": "c6fdaec7c7c1e32d"
+ },
+ "/deals/topicals/": {
+  "date": "2026-12-17",
+  "hash": "e089c28fd6904ad6"
+ },
+ "/deals/under-20/": {
+  "date": "2026-12-17",
+  "hash": "3e69b4e74c27713b"
+ },
+ "/deals/vaporizers/": {
+  "date": "2026-12-17",
+  "hash": "62a96ec90f98bf88"
+ },
  "/dispensaries/afny/": {
   "date": "2026-10-21",
   "hash": "2f3af934fb0d1b83"
  },
  "/dispensaries/alta-lower-manhattan/": {
-  "date": "2026-12-16",
-  "hash": "423a74d91a9a10f7"
+  "date": "2026-12-17",
+  "hash": "60f2a5a894457dc4"
  },
  "/dispensaries/alto-canna/": {
-  "date": "2026-12-16",
-  "hash": "ea04693e75dbef38"
+  "date": "2026-12-17",
+  "hash": "fe3f447cc15f35db"
  },
  "/dispensaries/astoria-bud-boutique/": {
-  "date": "2026-12-16",
-  "hash": "322b7b514bced3b1"
+  "date": "2026-12-17",
+  "hash": "968a3bda0ea30f86"
  },
  "/dispensaries/baiked/": {
   "date": "2026-10-21",
   "hash": "a70898c13d7a0c46"
  },
  "/dispensaries/be-brooklyn-ny/": {
-  "date": "2026-12-16",
-  "hash": "375a6b7016c61270"
+  "date": "2026-12-17",
+  "hash": "738724ed70c74c09"
  },
  "/dispensaries/bellanova/": {
-  "date": "2026-12-16",
-  "hash": "018cb68db016bc2f"
+  "date": "2026-12-17",
+  "hash": "c697fe7a1a9b6220"
  },
  "/dispensaries/bk-greenery/": {
   "date": "2026-12-16",
@@ -108,8 +152,8 @@
   "hash": "fbc9b09b5c33813f"
  },
  "/dispensaries/broadway-strains/": {
-  "date": "2026-12-16",
-  "hash": "79770d71ee7debc0"
+  "date": "2026-12-17",
+  "hash": "cf1a68b71089ea32"
  },
  "/dispensaries/brooklyn-bourne/": {
   "date": "2026-12-16",
@@ -140,20 +184,20 @@
   "hash": "755dd413b49b41f2"
  },
  "/dispensaries/cannabis-on-lex/": {
-  "date": "2026-12-16",
-  "hash": "a95a09fb21dd1120"
+  "date": "2026-12-17",
+  "hash": "cbe50d1278b2dac8"
  },
  "/dispensaries/cannadreams/": {
-  "date": "2026-12-16",
-  "hash": "cf35e3628c616287"
+  "date": "2026-12-17",
+  "hash": "a7154d833251d476"
  },
  "/dispensaries/cannaisseur/": {
   "date": "2026-10-21",
   "hash": "77b80479282ade20"
  },
  "/dispensaries/cannavita/": {
-  "date": "2026-12-16",
-  "hash": "e4ecef9d0117331c"
+  "date": "2026-12-17",
+  "hash": "212af96db21dd80b"
  },
  "/dispensaries/case-management/": {
   "date": "2026-10-21",
@@ -168,20 +212,20 @@
   "hash": "8b142513b0ac7c31"
  },
  "/dispensaries/conbud-les/": {
-  "date": "2026-12-16",
-  "hash": "52f72a248c004271"
+  "date": "2026-12-17",
+  "hash": "ce63d02469808517"
  },
  "/dispensaries/coney-island-cannabis/": {
   "date": "2026-12-16",
   "hash": "74cc58251e5dbad0"
  },
  "/dispensaries/culture-house-greenpoint/": {
-  "date": "2026-12-16",
-  "hash": "81fed61e8682ccd7"
+  "date": "2026-12-17",
+  "hash": "e284222b97014fec"
  },
  "/dispensaries/culture-house/": {
-  "date": "2026-12-16",
-  "hash": "cbd5dd22366df637"
+  "date": "2026-12-17",
+  "hash": "85f1b16e367d89cb"
  },
  "/dispensaries/dagmar-cannabis-west-broadway/": {
   "date": "2026-12-16",
@@ -196,16 +240,16 @@
   "hash": "74b3683b6c981912"
  },
  "/dispensaries/dankley/": {
-  "date": "2026-12-16",
-  "hash": "71b260cb5c85efa1"
+  "date": "2026-12-17",
+  "hash": "fb67702be3968971"
  },
  "/dispensaries/dazed-union-square/": {
   "date": "2026-12-16",
   "hash": "0739ee15cf3a5b78"
  },
  "/dispensaries/dispo-brooklyn/": {
-  "date": "2026-12-16",
-  "hash": "34e5613403e4a703"
+  "date": "2026-12-17",
+  "hash": "b046d599fdb9a6f1"
  },
  "/dispensaries/dizzpensary/": {
   "date": "2026-10-21",
@@ -232,8 +276,8 @@
   "hash": "fdab1343e9d6a937"
  },
  "/dispensaries/fireleaf/": {
-  "date": "2026-12-16",
-  "hash": "f5a013fbb840fd62"
+  "date": "2026-12-17",
+  "hash": "6aed3799866978da"
  },
  "/dispensaries/flower-power/": {
   "date": "2026-12-16",
@@ -252,24 +296,24 @@
   "hash": "5aaa0cb4dcc66dab"
  },
  "/dispensaries/good-company/": {
-  "date": "2026-12-16",
-  "hash": "2ca54e090e31727c"
+  "date": "2026-12-17",
+  "hash": "019d4fdae176caa6"
  },
  "/dispensaries/gotham-bowery/": {
-  "date": "2026-12-16",
-  "hash": "1b4a0b20a7899afe"
+  "date": "2026-12-17",
+  "hash": "bd04ba953893655f"
  },
  "/dispensaries/gotham-buds/": {
   "date": "2026-12-16",
   "hash": "65b4496bc32a9acf"
  },
  "/dispensaries/gotham-chelsea/": {
-  "date": "2026-12-16",
-  "hash": "d0a2b01c524f9ae9"
+  "date": "2026-12-17",
+  "hash": "f1b26ba2104911eb"
  },
  "/dispensaries/gotham-domino/": {
-  "date": "2026-12-16",
-  "hash": "546d60d9bc3d291d"
+  "date": "2026-12-17",
+  "hash": "3f80d4255a440064"
  },
  "/dispensaries/gotham-nyc-3rd-st/": {
   "date": "2026-10-22",
@@ -284,16 +328,16 @@
   "hash": "558c135a8cfb3b7e"
  },
  "/dispensaries/grass-station/": {
-  "date": "2026-12-16",
-  "hash": "79071f3b26e5b353"
+  "date": "2026-12-17",
+  "hash": "4dd2177508982bff"
  },
  "/dispensaries/green-apple-distributors/": {
   "date": "2026-12-16",
   "hash": "fd2a021802fccfec"
  },
  "/dispensaries/green-genius-nyc/": {
-  "date": "2026-12-16",
-  "hash": "33833dde5a7bcdb5"
+  "date": "2026-12-17",
+  "hash": "b271573469fb7532"
  },
  "/dispensaries/green-jungle/": {
   "date": "2026-10-21",
@@ -304,24 +348,24 @@
   "hash": "7b3bb734cd0a700b"
  },
  "/dispensaries/green-rise/": {
-  "date": "2026-12-16",
-  "hash": "2ded5610ecef2c01"
+  "date": "2026-12-17",
+  "hash": "a3f783897ccd8fbb"
  },
  "/dispensaries/green-room-ny/": {
-  "date": "2026-12-16",
-  "hash": "2910a721b8262691"
+  "date": "2026-12-17",
+  "hash": "9a4e4118a09c9e63"
  },
  "/dispensaries/green-street-brooklyn/": {
   "date": "2026-10-22",
   "hash": "11e915bfe89a9dd3"
  },
  "/dispensaries/greene-street-brooklyn/": {
-  "date": "2026-12-16",
-  "hash": "98631b716f7af14b"
+  "date": "2026-12-17",
+  "hash": "2fd07d10513ae5db"
  },
  "/dispensaries/grow-together-brooklyn/": {
-  "date": "2026-12-16",
-  "hash": "e391d4a30eb0c649"
+  "date": "2026-12-17",
+  "hash": "c64a69d97b180494"
  },
  "/dispensaries/happy-buds-brooklyn-dispensary/": {
   "date": "2026-10-22",
@@ -332,8 +376,8 @@
   "hash": "79864c5f35ec17f7"
  },
  "/dispensaries/happy-munkey-dyckman/": {
-  "date": "2026-12-16",
-  "hash": "b11fad229b55c25d"
+  "date": "2026-12-17",
+  "hash": "a434fee736234595"
  },
  "/dispensaries/healthy-choice/": {
   "date": "2026-10-21",
@@ -344,32 +388,32 @@
   "hash": "c4e048df17edc37f"
  },
  "/dispensaries/herbology/": {
-  "date": "2026-12-16",
-  "hash": "4dc7524763d91efa"
+  "date": "2026-12-17",
+  "hash": "83945188a62e7ad8"
  },
  "/dispensaries/herbwell-madison/": {
   "date": "2026-12-16",
   "hash": "c0ef0d8148a126bd"
  },
  "/dispensaries/high-tidez/": {
-  "date": "2026-12-16",
-  "hash": "69297ac977b6b329"
+  "date": "2026-12-17",
+  "hash": "fad587397e9b5721"
  },
  "/dispensaries/highest-standards-fidi/": {
-  "date": "2026-12-16",
-  "hash": "8e0157be5dbf43d5"
+  "date": "2026-12-17",
+  "hash": "3cbfe8dfedf3d657"
  },
  "/dispensaries/hii-bay-ridge/": {
-  "date": "2026-12-16",
-  "hash": "47a6143c7bd39fea"
+  "date": "2026-12-17",
+  "hash": "1fb5b3a27bf5aeb2"
  },
  "/dispensaries/hii-williamsburg/": {
-  "date": "2026-12-16",
-  "hash": "852bae5f5ac9e181"
+  "date": "2026-12-17",
+  "hash": "12337d51db43aa61"
  },
  "/dispensaries/housing-works-broadway/": {
-  "date": "2026-12-16",
-  "hash": "c112f4264d1e4b56"
+  "date": "2026-12-17",
+  "hash": "d7075a50dafd8f6e"
  },
  "/dispensaries/hudson-haze/": {
   "date": "2026-12-16",
@@ -380,116 +424,116 @@
   "hash": "b6770f93c8ca9729"
  },
  "/dispensaries/indoor-treez-8th-avenue/": {
-  "date": "2026-12-16",
-  "hash": "dfb203d6a1726181"
+  "date": "2026-12-17",
+  "hash": "2193fe36458dd878"
  },
  "/dispensaries/indoor-treez-fashion-avenue/": {
-  "date": "2026-12-16",
-  "hash": "8acd77fc155efdaf"
+  "date": "2026-12-17",
+  "hash": "6f2c56f2c4c159cd"
  },
  "/dispensaries/jungle-kingdom-flower-company/": {
   "date": "2026-12-16",
   "hash": "efe14d5e9fea1dff"
  },
  "/dispensaries/kaya-bliss-bay-ridge/": {
-  "date": "2026-12-16",
-  "hash": "ed838f4d5c4fe8c2"
+  "date": "2026-12-17",
+  "hash": "2c05b23a8c3d2b20"
  },
  "/dispensaries/kiki-buddz/": {
   "date": "2026-10-21",
   "hash": "7de32c286f189077"
  },
  "/dispensaries/kushklub/": {
-  "date": "2026-12-16",
-  "hash": "fc9a4c32710a8049"
+  "date": "2026-12-17",
+  "hash": "6d36f4d44068c441"
  },
  "/dispensaries/lighthouse-cannabis/": {
-  "date": "2026-12-16",
-  "hash": "d64ffda8d7abdb05"
+  "date": "2026-12-17",
+  "hash": "1622f37fa47fd61a"
  },
  "/dispensaries/mello-tymes/": {
   "date": "2026-12-16",
   "hash": "df07679630b20e11"
  },
  "/dispensaries/midnight-moon/": {
-  "date": "2026-12-16",
-  "hash": "b60f4c1a1cdc2464"
+  "date": "2026-12-17",
+  "hash": "dd73d3739a3e492e"
  },
  "/dispensaries/mighty-lucky/": {
-  "date": "2026-12-16",
-  "hash": "d7241251b1ae5c56"
+  "date": "2026-12-17",
+  "hash": "991cb885c3afcf78"
  },
  "/dispensaries/milligrams-greenpoint/": {
-  "date": "2026-12-16",
-  "hash": "6f2db48db0671a24"
+  "date": "2026-12-17",
+  "hash": "675d1264c64dce8e"
  },
  "/dispensaries/nicklz/": {
   "date": "2026-12-16",
   "hash": "da9406e6e4d8952d"
  },
  "/dispensaries/ny-canna-co-5th-ave/": {
-  "date": "2026-12-16",
-  "hash": "9fae40acb512daf5"
+  "date": "2026-12-17",
+  "hash": "be2af39a1373cdee"
  },
  "/dispensaries/ny-cannabis-co/": {
-  "date": "2026-12-16",
-  "hash": "f57c3738ac6fbc69"
+  "date": "2026-12-17",
+  "hash": "dea1f588141d8795"
  },
  "/dispensaries/nyc-bud/": {
-  "date": "2026-12-16",
-  "hash": "e24c708417f73359"
+  "date": "2026-12-17",
+  "hash": "96164a256ad9d4bd"
  },
  "/dispensaries/oc-dispensary/": {
-  "date": "2026-12-16",
-  "hash": "60f42183f230433f"
+  "date": "2026-12-17",
+  "hash": "b555a9b1dca14fb3"
  },
  "/dispensaries/organic-relief-leaf/": {
   "date": "2026-10-22",
   "hash": "2bc4cc6c0150b411"
  },
  "/dispensaries/poppin/": {
-  "date": "2026-12-16",
-  "hash": "df514dc5b120a251"
+  "date": "2026-12-17",
+  "hash": "d6406cb517112f94"
  },
  "/dispensaries/pryzm/": {
-  "date": "2026-12-16",
-  "hash": "ba58356064adc02b"
+  "date": "2026-12-17",
+  "hash": "a10bc08bef22c4a6"
  },
  "/dispensaries/pure-blossoms/": {
   "date": "2026-12-16",
   "hash": "afaf7aae64a7b702"
  },
  "/dispensaries/puro-vita/": {
-  "date": "2026-12-16",
-  "hash": "7df089ef1602f19a"
+  "date": "2026-12-17",
+  "hash": "89eda65ed7f44fc5"
  },
  "/dispensaries/purple-buds-inc-recreational/": {
   "date": "2026-10-22",
   "hash": "579e3c68be827331"
  },
  "/dispensaries/purple-buds/": {
-  "date": "2026-12-16",
-  "hash": "fd8eb106fc4361fb"
+  "date": "2026-12-17",
+  "hash": "41eb00ceaa392df1"
  },
  "/dispensaries/q-dispensary/": {
   "date": "2026-12-16",
   "hash": "2996f2694c8dc1da"
  },
  "/dispensaries/quality-control-ny/": {
-  "date": "2026-12-16",
-  "hash": "9069039d6682ef0d"
+  "date": "2026-12-17",
+  "hash": "a15b0ccf575e8c5c"
  },
  "/dispensaries/qube-manhattan/": {
-  "date": "2026-12-16",
-  "hash": "cb154666100c5a5c"
+  "date": "2026-12-17",
+  "hash": "e2fe5e2550e8271d"
  },
  "/dispensaries/rezidue/": {
   "date": "2026-12-16",
   "hash": "3a65b694358b4b64"
  },
  "/dispensaries/rnr-dispensary/": {
-  "date": "2026-12-16",
-  "hash": "26c71f7ac90927a6"
+  "date": "2026-12-17",
+  "hash": "0619f0c0cfcfe057"
  },
  "/dispensaries/robin-hood-cannabis-west-broadway/": {
   "date": "2026-10-22",
@@ -512,24 +556,24 @@
   "hash": "05973134eab5f9bf"
  },
  "/dispensaries/sparkboro/": {
-  "date": "2026-12-16",
-  "hash": "55fd0629f7a3d3f4"
+  "date": "2026-12-17",
+  "hash": "262d449bf7dfc960"
  },
  "/dispensaries/stash-master/": {
-  "date": "2026-12-16",
-  "hash": "5575d2202c86b1b6"
+  "date": "2026-12-17",
+  "hash": "625df1187ea4046b"
  },
  "/dispensaries/stoop/": {
   "date": "2026-10-21",
   "hash": "6ee0bf85d1df86ad"
  },
  "/dispensaries/stoops-flatiron/": {
-  "date": "2026-12-16",
-  "hash": "f184dc6484c2a835"
+  "date": "2026-12-17",
+  "hash": "78575c0917d7c246"
  },
  "/dispensaries/sunflower-cannabis/": {
-  "date": "2026-12-16",
-  "hash": "93a5cf7f78337a71"
+  "date": "2026-12-17",
+  "hash": "471d118dc7ba690c"
  },
  "/dispensaries/sunflower-dispensary-retail/": {
   "date": "2026-10-22",
@@ -540,20 +584,20 @@
   "hash": "e5ff36023a34ee45"
  },
  "/dispensaries/sunset-cannabis-co/": {
-  "date": "2026-12-16",
-  "hash": "e233a9f0ff3e9435"
+  "date": "2026-12-17",
+  "hash": "c841daf374822158"
  },
  "/dispensaries/superfly/": {
-  "date": "2026-12-16",
-  "hash": "3247efd9202ccf22"
+  "date": "2026-12-17",
+  "hash": "1116ab9633ac2831"
  },
  "/dispensaries/sweet-life-nyc/": {
-  "date": "2026-12-16",
-  "hash": "1bb7a8f88290b4f9"
+  "date": "2026-12-17",
+  "hash": "28db2720bd5a5a26"
  },
  "/dispensaries/take-n-toke/": {
-  "date": "2026-12-16",
-  "hash": "f0b60632297d3482"
+  "date": "2026-12-17",
+  "hash": "39c33cf6d7d688f2"
  },
  "/dispensaries/tango-hotel-charlie-ventures/": {
   "date": "2026-10-21",
@@ -564,8 +608,8 @@
   "hash": "4df1cc4f84b32d78"
  },
  "/dispensaries/terp-bros-astoria/": {
-  "date": "2026-12-16",
-  "hash": "e31514eb5c2aabef"
+  "date": "2026-12-17",
+  "hash": "15d9b71fbe5ad8e5"
  },
  "/dispensaries/tetra-east-harlem/": {
   "date": "2026-12-16",
@@ -588,52 +632,52 @@
   "hash": "9fdb8121c8e59104"
  },
  "/dispensaries/the-emerald-dispensary-bushwick/": {
-  "date": "2026-12-16",
-  "hash": "ed123c811c3e3443"
+  "date": "2026-12-17",
+  "hash": "e0f40b9758fccd9c"
  },
  "/dispensaries/the-emerald-dispensary-manhattan/": {
-  "date": "2026-12-16",
-  "hash": "9e6eec15e09a97f4"
+  "date": "2026-12-17",
+  "hash": "e8e4f7ea78b840bd"
  },
  "/dispensaries/the-flowery-brooklyn/": {
-  "date": "2026-12-16",
-  "hash": "840ba74b071f47b0"
+  "date": "2026-12-17",
+  "hash": "7dd948ad8933a22c"
  },
  "/dispensaries/the-flowery-chinatown/": {
-  "date": "2026-12-16",
-  "hash": "785938962c4d15ee"
+  "date": "2026-12-17",
+  "hash": "4df344b5f4fdd74d"
  },
  "/dispensaries/the-flowery-east-village/": {
-  "date": "2026-12-16",
-  "hash": "405bc1abb35c424d"
+  "date": "2026-12-17",
+  "hash": "b7da8500cee70969"
  },
  "/dispensaries/the-flowery-soho/": {
-  "date": "2026-12-16",
-  "hash": "732f574a10b68d44"
+  "date": "2026-12-17",
+  "hash": "85ce3bac050efd49"
  },
  "/dispensaries/the-flowery-upper-west-side/": {
-  "date": "2026-12-16",
-  "hash": "470ff9a7fa66ccb2"
+  "date": "2026-12-17",
+  "hash": "bcb816a15a9a47ae"
  },
  "/dispensaries/the-flowery-west-village/": {
   "date": "2026-12-16",
   "hash": "11fc180613b99fc7"
  },
  "/dispensaries/the-garden-club/": {
-  "date": "2026-12-16",
-  "hash": "0d7d195629725d81"
+  "date": "2026-12-17",
+  "hash": "d4c734c49743910e"
  },
  "/dispensaries/the-herbal-care/": {
   "date": "2026-12-16",
   "hash": "d1a281ea0d4a60a6"
  },
  "/dispensaries/the-plug-brooklyn/": {
-  "date": "2026-12-16",
-  "hash": "aad7ada58ec0226d"
+  "date": "2026-12-17",
+  "hash": "08e7e0b2e8d220b8"
  },
  "/dispensaries/the-thc-shop-86th-street/": {
-  "date": "2026-12-16",
-  "hash": "bd8cf2ee068ccbd5"
+  "date": "2026-12-17",
+  "hash": "ec7b530468521df4"
  },
  "/dispensaries/the-travel-agency-downtown-brooklyn/": {
   "date": "2026-12-16",
@@ -652,20 +696,20 @@
   "hash": "3bccdbb18106003d"
  },
  "/dispensaries/torches-nyc/": {
-  "date": "2026-12-16",
-  "hash": "6acf80d808208a72"
+  "date": "2026-12-17",
+  "hash": "623f73607d18b9d1"
  },
  "/dispensaries/tru-cannabis/": {
-  "date": "2026-12-16",
-  "hash": "24f46599a4f31b51"
+  "date": "2026-12-17",
+  "hash": "29d355f4bd3a10c0"
  },
  "/dispensaries/twenty-one-thirty/": {
   "date": "2026-10-21",
   "hash": "12bf709ca86e12d6"
  },
  "/dispensaries/twenty8gramz/": {
-  "date": "2026-12-16",
-  "hash": "abd828cc6e1ed86f"
+  "date": "2026-12-17",
+  "hash": "bfc65a8a1a193024"
  },
  "/dispensaries/twinn-leaf/": {
   "date": "2026-12-16",
@@ -676,16 +720,16 @@
   "hash": "4aa6e4cef7f81ad8"
  },
  "/dispensaries/twisted-vibrations/": {
-  "date": "2026-12-16",
-  "hash": "fca55e7554ffac0b"
+  "date": "2026-12-17",
+  "hash": "94ac27faedcd85f6"
  },
  "/dispensaries/uplift-royal/": {
   "date": "2026-12-16",
   "hash": "8307568c515988f2"
  },
  "/dispensaries/urban-leaf/": {
-  "date": "2026-12-16",
-  "hash": "52b0c6adc7186db7"
+  "date": "2026-12-17",
+  "hash": "3dbff2b5d8162da6"
  },
  "/dispensaries/verdi-chelsea/": {
   "date": "2026-12-16",
@@ -708,8 +752,8 @@
   "hash": "44a758515b1ee9f1"
  },
  "/dispensaries/weedside/": {
-  "date": "2026-12-16",
-  "hash": "f74f43a707c2b126"
+  "date": "2026-12-17",
+  "hash": "ca72e9d07828721f"
  },
  "/dispensaries/xander-legacy/": {
   "date": "2026-10-21",
@@ -720,108 +764,108 @@
   "hash": "ac453a88f0323ecf"
  },
  "/neighborhoods/astoria/": {
-  "date": "2026-12-16",
-  "hash": "03243ab7cf2e1264"
+  "date": "2026-12-17",
+  "hash": "448f3cb287c730ee"
  },
  "/neighborhoods/brooklyn-heights-downtown/": {
-  "date": "2026-12-16",
-  "hash": "b18d0b4e0b36ace4"
+  "date": "2026-12-17",
+  "hash": "9423c98bd6e9801b"
  },
  "/neighborhoods/bushwick/": {
-  "date": "2026-12-16",
-  "hash": "d51c9cf48af240e2"
+  "date": "2026-12-17",
+  "hash": "f588aef9d7f36d87"
  },
  "/neighborhoods/chelsea-flatiron/": {
-  "date": "2026-12-16",
-  "hash": "b53f28a9ba268f11"
+  "date": "2026-12-17",
+  "hash": "cfafec3be3d4acc0"
  },
  "/neighborhoods/chinatown-les/": {
-  "date": "2026-12-16",
-  "hash": "38b806309f8505bb"
+  "date": "2026-12-17",
+  "hash": "cd8bc8dd63868d71"
  },
  "/neighborhoods/coney-island/": {
-  "date": "2026-12-16",
-  "hash": "23b81340e4a8ab24"
+  "date": "2026-12-17",
+  "hash": "36e82711d902978c"
  },
  "/neighborhoods/east-west-village/": {
-  "date": "2026-12-16",
-  "hash": "aebae8601f54ea22"
+  "date": "2026-12-17",
+  "hash": "8fb311ca7fa38ce4"
  },
  "/neighborhoods/fidi/": {
-  "date": "2026-12-16",
-  "hash": "106ed7b959a75011"
+  "date": "2026-12-17",
+  "hash": "8380230a3ce57e49"
  },
  "/neighborhoods/gramercy-union-square/": {
-  "date": "2026-12-16",
-  "hash": "d98e73b399bf06d9"
+  "date": "2026-12-17",
+  "hash": "c44ba1c6ecb810e8"
  },
  "/neighborhoods/harlem-washington-heights/": {
-  "date": "2026-12-16",
-  "hash": "c66343fbfd4babe7"
+  "date": "2026-12-17",
+  "hash": "05134098854f963f"
  },
  "/neighborhoods/jackson-heights/": {
-  "date": "2026-12-16",
-  "hash": "f284fcb201340bf4"
+  "date": "2026-12-17",
+  "hash": "e59dcd4efac86f9e"
  },
  "/neighborhoods/midtown/": {
-  "date": "2026-12-16",
-  "hash": "2d64d847a8a67569"
+  "date": "2026-12-17",
+  "hash": "01b97c2e4211a707"
  },
  "/neighborhoods/park-slope/": {
-  "date": "2026-12-16",
-  "hash": "bc965c69a5b5a81a"
+  "date": "2026-12-17",
+  "hash": "401a15feff277745"
  },
  "/neighborhoods/sheepshead-bay/": {
-  "date": "2026-12-16",
-  "hash": "0742b23d3f856d74"
+  "date": "2026-12-17",
+  "hash": "adf17e67b6e6dafe"
  },
  "/neighborhoods/soho/": {
-  "date": "2026-12-16",
-  "hash": "0d1d74c8966a7b2e"
+  "date": "2026-12-17",
+  "hash": "b1ad35885f061708"
  },
  "/neighborhoods/upper-east-side/": {
-  "date": "2026-12-16",
-  "hash": "ba4fdefabc5bccd1"
+  "date": "2026-12-17",
+  "hash": "b1766cb56239ddfa"
  },
  "/neighborhoods/upper-west-side/": {
-  "date": "2026-12-16",
-  "hash": "730e27ce5bb163e6"
+  "date": "2026-12-17",
+  "hash": "1ed9fc4654b02302"
  },
  "/neighborhoods/williamsburg/": {
-  "date": "2026-12-16",
-  "hash": "eb565de7badfbc47"
+  "date": "2026-12-17",
+  "hash": "4d51edc6b8702f5f"
  },
  "/nyc/": {
   "date": "2026-12-16",
   "hash": "db64a2a00d2af479"
  },
  "/nyc/concentrates/": {
-  "date": "2026-12-16",
-  "hash": "5dbec79a5221f9aa"
+  "date": "2026-12-17",
+  "hash": "f5bb2bc0365297d3"
  },
  "/nyc/edibles/": {
-  "date": "2026-12-16",
-  "hash": "707bbdfcc4460719"
+  "date": "2026-12-17",
+  "hash": "0a82f873342456ee"
  },
  "/nyc/flower/": {
-  "date": "2026-12-16",
-  "hash": "9408cfaff076097b"
+  "date": "2026-12-17",
+  "hash": "2998708ce4e36ff2"
  },
  "/nyc/pre-rolls/": {
-  "date": "2026-12-16",
-  "hash": "6ec7a993ff3d11ce"
+  "date": "2026-12-17",
+  "hash": "223a5d3771304cc4"
  },
  "/nyc/tinctures/": {
-  "date": "2026-12-16",
-  "hash": "7040f05fe9860229"
+  "date": "2026-12-17",
+  "hash": "cb82146930a67064"
  },
  "/nyc/topicals/": {
-  "date": "2026-12-16",
-  "hash": "db4a9194da2b60d6"
+  "date": "2026-12-17",
+  "hash": "26b8d3b77450b9d3"
  },
  "/nyc/vaporizers/": {
-  "date": "2026-12-16",
-  "hash": "d43df0b142eb488c"
+  "date": "2026-12-17",
+  "hash": "8d53e0bd8104a8a7"
  },
  "/privacy/": {
   "date": "2026-10-22",

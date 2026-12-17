@@ -4123,7 +4123,8 @@
      "brand": "1937"
     }
    ],
-   "neighborhood": "Bushwick"
+   "neighborhood": "Bushwick",
+   "on_sale": 1
   },
   {
    "lat": 40.786,
@@ -4212,7 +4213,8 @@
      "brand": "Fernway"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 1
   },
   {
    "lat": 40.721,
@@ -4301,7 +4303,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "SoHo"
+   "neighborhood": "SoHo",
+   "on_sale": 9
   },
   {
    "lat": 40.73,
@@ -4390,7 +4393,8 @@
      "brand": "Hashtag Honey"
     }
    ],
-   "neighborhood": "Greenpoint"
+   "neighborhood": "Greenpoint",
+   "on_sale": 14
   },
   {
    "lat": 40.715,
@@ -4478,7 +4482,8 @@
      "brand": "Florette"
     }
    ],
-   "neighborhood": "Tribeca"
+   "neighborhood": "Tribeca",
+   "on_sale": 35
   },
   {
    "lat": 40.762,
@@ -4567,7 +4572,8 @@
      "brand": "Drops"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.682,
@@ -4656,7 +4662,8 @@
      "brand": "Curio Wellness"
     }
    ],
-   "neighborhood": "Park Slope"
+   "neighborhood": "Park Slope",
+   "on_sale": 190
   },
   {
    "lat": 40.728,
@@ -4743,7 +4750,8 @@
      "brand": "Cheevo"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 38
   },
   {
    "lat": 40.677,
@@ -4832,7 +4840,8 @@
      "brand": "Nanticoke"
     }
    ],
-   "neighborhood": "Prospect Heights"
+   "neighborhood": "Prospect Heights",
+   "on_sale": 0
   },
   {
    "lat": 40.745,
@@ -4921,7 +4930,8 @@
      "brand": "LEAL"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.744,
@@ -5010,7 +5020,8 @@
      "brand": "Kushy Punch"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.65,
@@ -5099,7 +5110,8 @@
      "brand": "Select"
     }
    ],
-   "neighborhood": "Flatbush"
+   "neighborhood": "Flatbush",
+   "on_sale": 0
   },
   {
    "lat": 40.73,
@@ -5188,7 +5200,8 @@
      "brand": "BLOOM"
     }
    ],
-   "neighborhood": "Greenpoint"
+   "neighborhood": "Greenpoint",
+   "on_sale": 147
   },
   {
    "lat": 40.744,
@@ -5277,7 +5290,8 @@
      "brand": "Dank By Definition."
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.681,
@@ -5351,7 +5365,8 @@
      "brand": "ayrloom"
     }
    ],
-   "neighborhood": "East New York"
+   "neighborhood": "East New York",
+   "on_sale": 0
   },
   {
    "lat": 40.689,
@@ -5440,7 +5455,8 @@
      "brand": "1906"
     }
    ],
-   "neighborhood": "Brooklyn Heights & Downtown"
+   "neighborhood": "Brooklyn Heights & Downtown",
+   "on_sale": 0
   },
   {
    "lat": 40.611,
@@ -5529,7 +5545,8 @@
      "brand": "To The Moon"
     }
    ],
-   "neighborhood": "Bensonhurst"
+   "neighborhood": "Bensonhurst",
+   "on_sale": 765
   },
   {
    "lat": 40.753,
@@ -5617,7 +5634,8 @@
      "brand": "Dank By Definition"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 8
   },
   {
    "lat": 40.767,
@@ -5706,7 +5724,8 @@
      "brand": "Ayrloom"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 8
   },
   {
    "lat": 40.751,
@@ -5795,7 +5814,8 @@
      "brand": "Kiva"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 16
   },
   {
    "lat": 40.589,
@@ -5884,7 +5904,8 @@
      "brand": "Doobie Labs"
     }
    ],
-   "neighborhood": "Sheepshead Bay"
+   "neighborhood": "Sheepshead Bay",
+   "on_sale": 97
   },
   {
    "lat": 40.575,
@@ -5973,7 +5994,8 @@
      "brand": "ayrloom"
     }
    ],
-   "neighborhood": "Coney Island"
+   "neighborhood": "Coney Island",
+   "on_sale": 68
   },
   {
    "lat": 40.74,
@@ -6062,7 +6084,8 @@
      "brand": "The Healing Rose"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.718,
@@ -6151,7 +6174,8 @@
      "brand": "MFNY"
     }
    ],
-   "neighborhood": "Chinatown & LES"
+   "neighborhood": "Chinatown & LES",
+   "on_sale": 23
   },
   {
    "lat": 40.751,
@@ -6239,7 +6263,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 4
   },
   {
    "lat": 40.739,
@@ -6328,7 +6353,8 @@
      "brand": "Dank By Definition."
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 0
   },
   {
    "lat": 40.714,
@@ -6416,7 +6442,8 @@
      "brand": "Golden Garden"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 0
   },
   {
    "lat": 40.71,
@@ -6504,7 +6531,8 @@
      "brand": "ayrloom"
     }
    ],
-   "neighborhood": "FiDi"
+   "neighborhood": "FiDi",
+   "on_sale": 104
   },
   {
    "lat": 40.737,
@@ -6593,7 +6621,8 @@
      "brand": "Kushy Punch"
     }
    ],
-   "neighborhood": "Gramercy & Union Square"
+   "neighborhood": "Gramercy & Union Square",
+   "on_sale": 0
   },
   {
    "lat": 40.664,
@@ -6681,7 +6710,8 @@
      "brand": "Boukét"
     }
    ],
-   "neighborhood": "Park Slope"
+   "neighborhood": "Park Slope",
+   "on_sale": 3
   },
   {
    "lat": 40.681,
@@ -6769,7 +6799,8 @@
      "brand": "Drops"
     }
    ],
-   "neighborhood": "Brooklyn Heights & Downtown"
+   "neighborhood": "Brooklyn Heights & Downtown",
+   "on_sale": 4
   },
   {
    "lat": 40.764,
@@ -6858,7 +6889,8 @@
      "brand": "LAYUP"
     }
    ],
-   "neighborhood": "Astoria"
+   "neighborhood": "Astoria",
+   "on_sale": 30
   },
   {
    "lat": 40.722,
@@ -6947,7 +6979,8 @@
      "brand": "Jaunty"
     }
    ],
-   "neighborhood": "SoHo"
+   "neighborhood": "SoHo",
+   "on_sale": 6
   },
   {
    "lat": 40.677,
@@ -7036,7 +7069,8 @@
      "brand": "Fernway"
     }
    ],
-   "neighborhood": "Carroll Gardens"
+   "neighborhood": "Carroll Gardens",
+   "on_sale": 0
   },
   {
    "lat": 40.762,
@@ -7125,7 +7159,8 @@
      "brand": "Heavy Hitters"
     }
    ],
-   "neighborhood": "Jackson Heights"
+   "neighborhood": "Jackson Heights",
+   "on_sale": 0
   },
   {
    "lat": 40.622,
@@ -7213,7 +7248,8 @@
      "brand": "Heady Tree"
     }
    ],
-   "neighborhood": "Bergen Beach"
+   "neighborhood": "Bergen Beach",
+   "on_sale": 3
   },
   {
    "lat": 40.773,
@@ -7302,7 +7338,8 @@
      "brand": "Supernaturals"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 0
   },
   {
    "lat": 40.712,
@@ -7391,7 +7428,8 @@
      "brand": "Florist Farms"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 39
   },
   {
    "lat": 40.69,
@@ -7480,7 +7518,8 @@
      "brand": "Select"
     }
    ],
-   "neighborhood": "Brooklyn Heights & Downtown"
+   "neighborhood": "Brooklyn Heights & Downtown",
+   "on_sale": 0
   },
   {
    "lat": 40.785,
@@ -7569,7 +7608,8 @@
      "brand": "Anthem"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 34
   },
   {
    "lat": 40.809,
@@ -7657,7 +7697,8 @@
      "brand": "Honey King"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 0
   },
   {
    "lat": 40.745,
@@ -7746,7 +7787,8 @@
      "brand": "RYTHM"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 19
   },
   {
    "lat": 40.725,
@@ -7835,7 +7877,8 @@
      "brand": "Boukét"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 21
   },
   {
    "lat": 40.715,
@@ -7924,7 +7967,8 @@
      "brand": "MajorNY"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 0
   },
   {
    "lat": 40.722,
@@ -8012,7 +8056,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Greenpoint"
+   "neighborhood": "Greenpoint",
+   "on_sale": 0
   },
   {
    "lat": 40.736,
@@ -8101,7 +8146,8 @@
      "brand": "Florist Farms"
     }
    ],
-   "neighborhood": "Gramercy & Union Square"
+   "neighborhood": "Gramercy & Union Square",
+   "on_sale": 26
   },
   {
    "lat": 40.762,
@@ -8190,7 +8236,8 @@
      "brand": "Nyce"
     }
    ],
-   "neighborhood": "Astoria"
+   "neighborhood": "Astoria",
+   "on_sale": 95
   },
   {
    "lat": 40.707,
@@ -8278,7 +8325,8 @@
      "brand": "Wyld"
     }
    ],
-   "neighborhood": "FiDi"
+   "neighborhood": "FiDi",
+   "on_sale": 0
   },
   {
    "lat": 40.76,
@@ -8367,7 +8415,8 @@
      "brand": "Grön"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 6
   },
   {
    "lat": 40.585,
@@ -8456,7 +8505,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Sheepshead Bay"
+   "neighborhood": "Sheepshead Bay",
+   "on_sale": 108
   },
   {
    "lat": 40.601,
@@ -8545,7 +8595,8 @@
      "brand": "Wyld"
     }
    ],
-   "neighborhood": "Sheepshead Bay"
+   "neighborhood": "Sheepshead Bay",
+   "on_sale": 57
   },
   {
    "lat": 40.598,
@@ -8632,7 +8683,8 @@
      "brand": "Honey King"
     }
    ],
-   "neighborhood": "Coney Island"
+   "neighborhood": "Coney Island",
+   "on_sale": 65
   },
   {
    "lat": 40.689,
@@ -8720,7 +8772,8 @@
      "brand": "Florette"
     }
    ],
-   "neighborhood": "Bed-Stuy"
+   "neighborhood": "Bed-Stuy",
+   "on_sale": 0
   },
   {
    "lat": 40.863,
@@ -8809,7 +8862,8 @@
      "brand": "STIIIZY"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 48
   },
   {
    "lat": 40.834,
@@ -8898,7 +8952,8 @@
      "brand": "Heady Tree"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 17
   },
   {
    "lat": 40.757,
@@ -8986,7 +9041,8 @@
      "brand": "MajorNY"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.76,
@@ -9075,7 +9131,8 @@
      "brand": "Revert"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.703,
@@ -9164,7 +9221,8 @@
      "brand": "Smokiez Edibles"
     }
    ],
-   "neighborhood": "FiDi"
+   "neighborhood": "FiDi",
+   "on_sale": 2
   },
   {
    "lat": 40.62,
@@ -9253,7 +9311,8 @@
      "brand": "ayrloom"
     }
    ],
-   "neighborhood": "Bay Ridge"
+   "neighborhood": "Bay Ridge",
+   "on_sale": 72
   },
   {
    "lat": 40.72,
@@ -9342,7 +9401,8 @@
      "brand": "Jaunty"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 6
   },
   {
    "lat": 40.73,
@@ -9431,7 +9491,8 @@
      "brand": "Back Home Cannabis Co."
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 15
   },
   {
    "lat": 40.681,
@@ -9520,7 +9581,8 @@
      "brand": "Animal House"
     }
    ],
-   "neighborhood": "East New York"
+   "neighborhood": "East New York",
+   "on_sale": 0
   },
   {
    "lat": 40.715,
@@ -9609,7 +9671,8 @@
      "brand": "Florist Farms"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 15
   },
   {
    "lat": 40.755,
@@ -9698,7 +9761,8 @@
      "brand": "High Peaks"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 23
   },
   {
    "lat": 40.752,
@@ -9787,7 +9851,8 @@
      "brand": "High Falls Canna"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 25
   },
   {
    "lat": 40.682,
@@ -9874,7 +9939,8 @@
      "brand": "Cannabals"
     }
    ],
-   "neighborhood": "Bed-Stuy"
+   "neighborhood": "Bed-Stuy",
+   "on_sale": 0
   },
   {
    "lat": 40.625,
@@ -9963,7 +10029,8 @@
      "brand": "Cannabals"
     }
    ],
-   "neighborhood": "Bay Ridge"
+   "neighborhood": "Bay Ridge",
+   "on_sale": 3
   },
   {
    "lat": 40.743,
@@ -10052,7 +10119,8 @@
      "brand": "turn"
     }
    ],
-   "neighborhood": "Woodside"
+   "neighborhood": "Woodside",
+   "on_sale": 60
   },
   {
    "lat": 40.722,
@@ -10139,7 +10207,8 @@
      "brand": "STIIIZY"
     }
    ],
-   "neighborhood": "Chinatown & LES"
+   "neighborhood": "Chinatown & LES",
+   "on_sale": 1
   },
   {
    "lat": 40.719,
@@ -10227,7 +10296,8 @@
      "brand": "Wyld"
     }
    ],
-   "neighborhood": "SoHo"
+   "neighborhood": "SoHo",
+   "on_sale": 19
   },
   {
    "lat": 40.802,
@@ -10316,7 +10386,8 @@
      "brand": "Dragonfly"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 51
   },
   {
    "lat": 40.855,
@@ -10405,7 +10476,8 @@
      "brand": "Cannabals"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 0
   },
   {
    "lat": 40.819,
@@ -10494,7 +10566,8 @@
      "brand": "Grassroots"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 74
   },
   {
    "lat": 40.724,
@@ -10583,7 +10656,8 @@
      "brand": "Fernway"
     }
    ],
-   "neighborhood": "Chinatown & LES"
+   "neighborhood": "Chinatown & LES",
+   "on_sale": 3
   },
   {
    "lat": 40.579,
@@ -10662,7 +10736,8 @@
      "brand": "Rec Roots"
     }
    ],
-   "neighborhood": "Coney Island"
+   "neighborhood": "Coney Island",
+   "on_sale": 0
   },
   {
    "lat": 40.764,
@@ -10751,7 +10826,8 @@
      "brand": "BLOOM"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 7
   },
   {
    "lat": 40.749,
@@ -10840,7 +10916,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 62
   },
   {
    "lat": 40.749,
@@ -10928,7 +11005,8 @@
      "brand": "ElectraLeaf"
     }
    ],
-   "neighborhood": "Long Island City"
+   "neighborhood": "Long Island City",
+   "on_sale": 58
   },
   {
    "lat": 40.672,
@@ -11017,7 +11095,8 @@
      "brand": "Nanticoke"
     }
    ],
-   "neighborhood": "Crown Heights"
+   "neighborhood": "Crown Heights",
+   "on_sale": 64
   },
   {
    "lat": 40.653,
@@ -11104,7 +11183,8 @@
      "brand": "BODEGA BOYZ"
     }
    ],
-   "neighborhood": "Flatbush"
+   "neighborhood": "Flatbush",
+   "on_sale": 0
   },
   {
    "lat": 40.756,
@@ -11193,7 +11273,8 @@
      "brand": "Jeeter"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 55
   },
   {
    "lat": 40.723,
@@ -11281,7 +11362,8 @@
      "brand": "ZIPS"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 7
   },
   {
    "lat": 40.793,
@@ -11369,7 +11451,8 @@
      "brand": "Electraleaf"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 0
   },
   {
    "lat": 40.699,
@@ -11458,7 +11541,8 @@
      "brand": "Jetty Extracts"
     }
    ],
-   "neighborhood": "Clinton Hill"
+   "neighborhood": "Clinton Hill",
+   "on_sale": 502
   },
   {
    "lat": 40.747,
@@ -11547,7 +11631,8 @@
      "brand": "STIIIZY"
     }
    ],
-   "neighborhood": "Jackson Heights"
+   "neighborhood": "Jackson Heights",
+   "on_sale": 8
   },
   {
    "lat": 40.754,
@@ -11636,7 +11721,8 @@
      "brand": "Timeless"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 427
   },
   {
    "lat": 40.767,
@@ -11725,7 +11811,8 @@
      "brand": "Camino"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.706,
@@ -11813,7 +11900,8 @@
      "brand": "Heavy Hitters"
     }
    ],
-   "neighborhood": "Bushwick"
+   "neighborhood": "Bushwick",
+   "on_sale": 5
   },
   {
    "lat": 40.721,
@@ -11900,7 +11988,8 @@
      "brand": "ayrloom"
     }
    ],
-   "neighborhood": "SoHo"
+   "neighborhood": "SoHo",
+   "on_sale": 0
   },
   {
    "lat": 40.725,
@@ -11986,7 +12075,8 @@
      "brand": "SUPERDOPE"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 0
   },
   {
    "lat": 40.716,
@@ -12075,7 +12165,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Chinatown & LES"
+   "neighborhood": "Chinatown & LES",
+   "on_sale": 16
   },
   {
    "lat": 40.743,
@@ -12164,7 +12255,8 @@
      "brand": "budd"
     }
    ],
-   "neighborhood": "Gramercy & Union Square"
+   "neighborhood": "Gramercy & Union Square",
+   "on_sale": 0
   },
   {
    "lat": 40.783,
@@ -12253,7 +12345,8 @@
      "brand": "Off Hours"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 0
   },
   {
    "lat": 40.848,
@@ -12341,7 +12434,8 @@
      "brand": "Hashtag Honey"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 37
   },
   {
    "lat": 40.694,
@@ -12430,7 +12524,8 @@
      "brand": "Hashtag Honey"
     }
    ],
-   "neighborhood": "Bushwick"
+   "neighborhood": "Bushwick",
+   "on_sale": 39
   },
   {
    "lat": 40.74,
@@ -12519,7 +12614,8 @@
      "brand": "MFNY"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 73
   },
   {
    "lat": 40.714,
@@ -12607,7 +12703,8 @@
      "brand": "Cheevo"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 1
   },
   {
    "lat": 40.642,
@@ -12696,7 +12793,8 @@
      "brand": "Herb"
     }
    ],
-   "neighborhood": "Sunset Park"
+   "neighborhood": "Sunset Park",
+   "on_sale": 122
   },
   {
    "lat": 40.777,
@@ -12785,7 +12883,8 @@
      "brand": "Dime Industries"
     }
    ],
-   "neighborhood": "Upper East Side"
+   "neighborhood": "Upper East Side",
+   "on_sale": 5
   },
   {
    "lat": 40.682,
@@ -12874,7 +12973,8 @@
      "brand": "Jaunty"
     }
    ],
-   "neighborhood": "Prospect Heights"
+   "neighborhood": "Prospect Heights",
+   "on_sale": 19
   },
   {
    "lat": 40.723,
@@ -12963,7 +13063,8 @@
      "brand": "MFNY"
     }
    ],
-   "neighborhood": "SoHo"
+   "neighborhood": "SoHo",
+   "on_sale": 0
   },
   {
    "lat": 40.745,
@@ -13049,7 +13150,8 @@
      "brand": "Kings & Queens"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.701,
@@ -13138,7 +13240,8 @@
      "brand": "Cannabals"
     }
    ],
-   "neighborhood": "Bushwick"
+   "neighborhood": "Bushwick",
+   "on_sale": 2
   },
   {
    "lat": 40.729,
@@ -13225,7 +13328,8 @@
      "brand": "Revert Cannabis"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 0
   },
   {
    "lat": 40.771,
@@ -13314,7 +13418,8 @@
      "brand": "HASHTAG HONEY"
     }
    ],
-   "neighborhood": "Astoria"
+   "neighborhood": "Astoria",
+   "on_sale": 181
   },
   {
    "lat": 40.757,
@@ -13403,7 +13508,8 @@
      "brand": "MFNY"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.799,
@@ -13492,7 +13598,8 @@
      "brand": "1906"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 0
   },
   {
    "lat": 40.739,
@@ -13581,7 +13688,8 @@
      "brand": "turn"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.759,
@@ -13670,7 +13778,8 @@
      "brand": "PAX"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.736,
@@ -13759,7 +13868,8 @@
      "brand": "Timeless"
     }
    ],
-   "neighborhood": "Gramercy & Union Square"
+   "neighborhood": "Gramercy & Union Square",
+   "on_sale": 0
   },
   {
    "lat": 40.776,
@@ -13847,7 +13957,8 @@
      "brand": "Wyld"
     }
    ],
-   "neighborhood": "Upper East Side"
+   "neighborhood": "Upper East Side",
+   "on_sale": 9
   },
   {
    "lat": 40.728,
@@ -13936,7 +14047,8 @@
      "brand": "Heavy Hitters"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 7
   },
   {
    "lat": 40.784,
@@ -14025,7 +14137,8 @@
      "brand": "Gudtrip"
     }
    ],
-   "neighborhood": "Upper East Side"
+   "neighborhood": "Upper East Side",
+   "on_sale": 0
   },
   {
    "lat": 40.662,
@@ -14113,7 +14226,8 @@
      "brand": "STIIIZY"
     }
    ],
-   "neighborhood": "Crown Heights"
+   "neighborhood": "Crown Heights",
+   "on_sale": 30
   },
   {
    "lat": 40.604,
@@ -14202,7 +14316,8 @@
      "brand": "Off Hours"
     }
    ],
-   "neighborhood": "Bensonhurst"
+   "neighborhood": "Bensonhurst",
+   "on_sale": 9
   },
   {
    "lat": 40.752,
@@ -14291,7 +14406,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 9
   },
   {
    "lat": 40.787,
@@ -14380,7 +14496,8 @@
      "brand": "Mfused"
     }
    ],
-   "neighborhood": "Upper West Side"
+   "neighborhood": "Upper West Side",
+   "on_sale": 5
   },
   {
    "lat": 40.598,
@@ -14469,7 +14586,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Sheepshead Bay"
+   "neighborhood": "Sheepshead Bay",
+   "on_sale": 197
   },
   {
    "lat": 40.755,
@@ -14557,7 +14675,8 @@
      "brand": "Ruby Farms"
     }
    ],
-   "neighborhood": "Midtown"
+   "neighborhood": "Midtown",
+   "on_sale": 0
   },
   {
    "lat": 40.709,
@@ -14646,7 +14765,8 @@
      "brand": "Ithaca Cultivated"
     }
    ],
-   "neighborhood": "Williamsburg"
+   "neighborhood": "Williamsburg",
+   "on_sale": 11
   },
   {
    "lat": 40.788,
@@ -14734,7 +14854,8 @@
      "brand": "Gron"
     }
    ],
-   "neighborhood": "Harlem & Washington Heights"
+   "neighborhood": "Harlem & Washington Heights",
+   "on_sale": 0
   },
   {
    "lat": 40.745,
@@ -14823,7 +14944,8 @@
      "brand": "MFNY"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.672,
@@ -14912,7 +15034,8 @@
      "brand": "PUFF Pre-Rolls"
     }
    ],
-   "neighborhood": "Park Slope"
+   "neighborhood": "Park Slope",
+   "on_sale": 0
   },
   {
    "lat": 40.749,
@@ -15001,7 +15124,8 @@
      "brand": "ayrloom"
     }
    ],
-   "neighborhood": "Chelsea & Flatiron"
+   "neighborhood": "Chelsea & Flatiron",
+   "on_sale": 0
   },
   {
    "lat": 40.736,
@@ -15090,7 +15214,8 @@
      "brand": "Revert"
     }
    ],
-   "neighborhood": "East & West Village"
+   "neighborhood": "East & West Village",
+   "on_sale": 0
   },
   {
    "lat": 40.684,
@@ -15179,7 +15304,8 @@
      "brand": "Gudtrip"
     }
    ],
-   "neighborhood": "Clinton Hill"
+   "neighborhood": "Clinton Hill",
+   "on_sale": 0
   }
  ],
  "neighborhoods": [
@@ -16851,5 +16977,4489 @@
    ],
    "neighborhood": "Park Slope"
   }
- ]
+ ],
+ "deals": {
+  "pages": [
+   {
+    "n": 669,
+    "key": "manhattan",
+    "kind": "borough",
+    "items": [
+     {
+      "id": "305f017d-9480-4a56-9cd5-471dbf9be16c",
+      "pct": 63,
+      "url": "https://dutchie.com/dispensary/indoor-treez-8th-avenue/product/plug-pack-flower-infused-pre-ground-melon-burn-14g",
+      "name": "Plug Pack | Flower | Infused | Pre-ground | Melon Burn | 14g",
+      "brand": "The Plug Pack",
+      "borough": "Manhattan",
+      "thc_pct": 39.19,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6a2d49e989e0f2d67a74e72985d134f3",
+      "price_min": 25.53,
+      "price_was": 69,
+      "store_name": "Indoor Treez 8th Avenue",
+      "store_slug": "indoor-treez-8th-avenue",
+      "strain_type": "Indica",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "aa6bdd0d-9322-4f86-b7aa-a4c6cfe3c805",
+      "pct": 60,
+      "url": "https://happymunkey.com/shop/dyckman/products/b-noble-788022/pre-roll/b-noble-pre-roll-boogie-wuggie-2pk-2g-8736517",
+      "name": "B-Noble | Pre-roll | Boogie Wuggie | 2pk 2g",
+      "brand": "B Noble",
+      "borough": "Manhattan",
+      "thc_pct": 31.36,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-08-02-201257-8b8d31d1-f534-4392-8926-e46a1916b585.jpg",
+      "price_min": 11.2,
+      "price_was": 28,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Indica",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "cc2b0fc0-7ca6-419f-aa54-288b2cc84322",
+      "pct": 54,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/up-cactus-cool-botanical-blends-aio-1g",
+      "name": "Up - Cactus Cool | Botanical Blends AIO | 1g",
+      "brand": "Turn",
+      "borough": "Manhattan",
+      "thc_pct": 90.24,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/959230d38421bc597759b09e7778913f",
+      "price_min": 25,
+      "price_was": 54.12,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "f82e0b2f-3163-4026-9c20-5c227e0fb5df",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/highest-standards-fidi/product/jerome-baker-cherry-gushers-box-set-flower-7g",
+      "name": "Jerome Baker | Cherry Gushers | Box Set | Flower | 7g",
+      "brand": "Jerome Baker",
+      "borough": "Manhattan",
+      "thc_pct": 25.4,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d29f517b1cedf14a84351454197c4aaf",
+      "price_min": 100,
+      "price_was": 200,
+      "store_name": "Highest Standards - FiDi",
+      "store_slug": "highest-standards-fidi",
+      "strain_type": "Indica",
+      "neighborhood": "FiDi"
+     },
+     {
+      "id": "f70ec710-b643-4a51-9cec-fb4f39c16b00",
+      "pct": 50,
+      "url": "https://cannadreams.nyc/menu/sundrift/sundrift-hard-candybutterscotch20pk-100mg",
+      "name": "SunDrift | Hard Candy | Butterscotch | 20pk 100MG",
+      "brand": "SunDrift",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://imgix.dispenseapp.com/55e6bc0c93d44d8a_4bcc5e94-a2c3-4d46-990b-76fb0e5a-ab285a2c-53c2-4e9a-a9ed-e1a1535842d5.jpg",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "Cannadreams",
+      "store_slug": "cannadreams",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "181d50a9-b60e-40cd-9766-ea96d19a0d16",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/green-rise-retail/product/fire-og-mini-blunts-5-pack-3-5g-39467",
+      "name": "Fire OG Mini Blunts 5-pack | 3.5g",
+      "brand": "Sluggers",
+      "borough": "Manhattan",
+      "thc_pct": 42.68,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/52ff7879ecbbbba34afffa20dd76e880",
+      "price_min": 36,
+      "price_was": 60,
+      "store_name": "Green Rise - Retail",
+      "store_slug": "green-rise-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "042bf813-1f45-46a2-b77c-412a90bd7914",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/healthy-choice/product/fortune-cookie-3-5g-flower-86611",
+      "name": "Fortune Cookie │3.5g Flower",
+      "brand": "LEAL",
+      "borough": "Manhattan",
+      "thc_pct": 26.71,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1f749064b12e6f7f32a5a8d1cd472051",
+      "price_min": 15,
+      "price_was": 25,
+      "store_name": "Broadway Strains",
+      "store_slug": "healthy-choice",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "6b713a01-2609-4986-92ec-607477c650f5",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/head-heal-max-strength-tincture-1000mg-thc",
+      "name": "Head & Heal | Max Strength Tincture | 1000mg THC",
+      "brand": "Head & Heal",
+      "borough": "Manhattan",
+      "thc_pct": 69.84,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/70a297b6a35f4e55c295158b1996b140",
+      "price_min": 84.68,
+      "price_was": 131.08,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "d67f1075-15bd-4b91-8bf9-5235f85e248e",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/ny-canna-co-5th-ave/product/apples-and-bananas-quad-infused-xl-jeeter-joint-2g-62343",
+      "name": "Apples and Bananas Quad-Infused XL Jeeter Joint | 2g",
+      "brand": "Jeeter",
+      "borough": "Manhattan",
+      "thc_pct": 37.71,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/eb718d30a271d94f3fc463cbb4d40c6c",
+      "price_min": 37,
+      "price_was": 57,
+      "store_name": "NY Canna Co - 5th Ave",
+      "store_slug": "ny-canna-co-5th-ave",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "89cba736-3254-4b31-af12-23f3baa5c6d6",
+      "pct": 32,
+      "url": "https://dutchie.com/dispensary/bellanova-retail/product/forbidden-fruit-standard-3-5g-63577",
+      "name": "Forbidden Fruit - Standard - 3.5g",
+      "brand": "Rolling Green Cannabis",
+      "borough": "Manhattan",
+      "thc_pct": 30.15,
+      "category": "flower",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/60e8254203a36c47d47b5f0e5395f10f",
+      "price_min": 29.99,
+      "price_was": 44,
+      "store_name": "Bellanova",
+      "store_slug": "bellanova-retail",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "East & West Village"
+     },
+     {
+      "id": "5865602f-93e0-47d1-a629-32ae29d3b1d0",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/mad-ny-1/product/cheetah-live-resin-disposable-sour-d-x-donny-burger-pink-h",
+      "name": "Cheetah Live Resin Disposable Sour D x Donny Burger - Pink (H)",
+      "brand": "Cheetah",
+      "borough": "Manhattan",
+      "thc_pct": 67.69,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a503af8ff3243b349af45feb32f5e2b8",
+      "price_min": 45.5,
+      "price_was": 65,
+      "store_name": "TRU Cannabis West Harlem",
+      "store_slug": "mad-ny-1",
+      "strain_type": "Hybrid",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "654463b1-a31c-4553-b147-ffb7b81fd61a",
+      "pct": 30,
+      "url": "https://altocanna.nyc/menu/products/mechanic-farm-698462/flowers/mechanic-farms-stank-41-35g-hybrid-9239637",
+      "name": "Mechanic Farms | Stank 41 | 3.5G Hybrid",
+      "brand": "Mechanic Farm",
+      "borough": "Manhattan",
+      "thc_pct": 25.79,
+      "category": "flower",
+      "image_url": "https://tymber-blaze-products.imgix.net/Stank41---3-5g-jar--1--ed63f2ed-7126-4821-9f6d-c3e5053cf304.png",
+      "price_min": 42,
+      "price_was": 60,
+      "store_name": "Alto Canna",
+      "store_slug": "alto",
+      "strain_type": "Hybrid",
+      "neighborhood": "Tribeca"
+     },
+     {
+      "id": "9e3a2586-c859-40e1-83f3-3496a4f0eb3a",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/good-company/product/animal-house-vanilla-cream-indica-mixed-light-flower",
+      "name": "Animal House | Vanilla Cream | Indica | Mixed Light Flower",
+      "brand": "Animal House",
+      "borough": "Manhattan",
+      "thc_pct": 24.4,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/fd25a884d5500aa0f2854c21d5382e8c",
+      "price_min": 32.2,
+      "price_was": 46,
+      "store_name": "Good Company",
+      "store_slug": "good-company",
+      "strain_type": "Indica",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "6992af03-74ef-4e86-ba36-ec077b6bc75e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/sparkboro/product/taste-makerz-preroll-5pk-hybrid-apple-fritter-diamonds-kief-terp-infused",
+      "name": "Taste Makerz | Preroll | 5pk | Hybrid | Apple Fritter | Diamonds, Kief, Terp Infused",
+      "brand": "Taste Makerz",
+      "borough": "Manhattan",
+      "thc_pct": 14.64,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/45c8b95e142593ef211da60468022995",
+      "price_min": 31.5,
+      "price_was": 45,
+      "store_name": "Sparkboro",
+      "store_slug": "sparkboro",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "07062828-e184-45fb-b009-994216d55c3e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-emerald-dispensary-manhattan/product/lit-moodz-pack-mule-indica",
+      "name": "Lit Moodz | Pack Mule | Indica",
+      "brand": "Lit Moodz",
+      "borough": "Manhattan",
+      "thc_pct": 28.06,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/39d28e492eaf5417ef0500280a6ff134",
+      "price_min": 28,
+      "price_was": 40,
+      "store_name": "The Emerald Dispensary (Manhattan)",
+      "store_slug": "the-emerald-dispensary-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "Upper East Side"
+     },
+     {
+      "id": "cba71dc1-a379-430a-b266-8f90068cf68e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/cannaisseur/product/b-noble-boogie-wuggie-indica-2-pack-pre-rolls",
+      "name": "B Noble | Boogie Wuggie | Indica | 2 Pack Pre-Rolls",
+      "brand": "B Noble",
+      "borough": "Manhattan",
+      "thc_pct": 35.17,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/46ea3404b3509c2e249c75c2d58413c7",
+      "price_min": 17.5,
+      "price_was": 25,
+      "store_name": "Poppin",
+      "store_slug": "cannaisseur",
+      "strain_type": "Indica",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "7e5575b5-93f6-4880-aed7-5ddaf3a821fc",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/lighthouse-cannabis-dispensary/product/cannabals-live-resin-gummies-pineapple-passionfruit-hybrid-10x10mg",
+      "name": "Cannabals Live Resin Gummies Pineapple Passionfruit (Hybrid)(10x10mg)",
+      "brand": "Cannabals",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6cc2497639ecd52c07cfb3242edff5e3",
+      "price_min": 17.35,
+      "price_was": 24.78,
+      "store_name": "Lighthouse Cannabis - Dispensary",
+      "store_slug": "lighthouse-cannabis-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "SoHo"
+     },
+     {
+      "id": "13c699ce-c536-416d-980a-4cff21d8730b",
+      "pct": 29,
+      "url": "https://dutchie.com/dispensary/organic-relief-leaf/product/rythm-afternoon-delight-4-tier-2-solventless-live-rosin-concentrate",
+      "name": "Rythm | Afternoon Delight #4 Tier 2- [Solventless Live Rosin] | Concentrate",
+      "brand": "RYTHM",
+      "borough": "Manhattan",
+      "thc_pct": 72.35,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c32c95b39f8fb63851a4928ffb797bb2",
+      "price_min": 59.75,
+      "price_was": 84.75,
+      "store_name": "Urban Leaf",
+      "store_slug": "organic-relief-leaf",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "62d5beb5-aecc-4d65-b097-00f1102bdd07",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-genius-nyc/product/blueberry-crush-roll-your-own-diamond-bubble-hash-infused-ground-14g",
+      "name": "Blueberry Crush Roll-Your-Own Diamond & Bubble Hash-Infused (Ground) | 14g",
+      "brand": "Stone Road",
+      "borough": "Manhattan",
+      "thc_pct": 27.73,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a2c165ed7ca7128725bdaed3c5b6307d",
+      "price_min": 67.7,
+      "price_was": 90.27,
+      "store_name": "Green Genius NYC",
+      "store_slug": "green-genius-nyc",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Gramercy & Union Square"
+     },
+     {
+      "id": "54d41c6c-638e-40ec-95d3-d9c772fa967c",
+      "pct": 25,
+      "url": "https://hwcannabis.co/menu/broadway/products/house-of-trees-771387/flower/house-of-trees-blue-nerds-7g-flower-8586962",
+      "name": "House of Trees | Blue Nerds - 7g - Flower",
+      "brand": "House of Trees",
+      "borough": "Manhattan",
+      "thc_pct": 23.94,
+      "category": "flower",
+      "image_url": "https://tymber-blaze-products.imgix.net/Blue_Nerds_3-5g_Jar-3c29cbc0-9551-465a-b662-96ed4e9b8a78.jpeg",
+      "price_min": 56.25,
+      "price_was": 75,
+      "store_name": "Housing Works | Broadway",
+      "store_slug": "housing-works-broadway",
+      "strain_type": "Sativa Dominant",
+      "neighborhood": "East & West Village"
+     },
+     {
+      "id": "1961b8dc-327d-4adb-9e2e-464926f89e0b",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/ny-canna-co/product/muha-meds-jealousy-5-pack-7g-prerolls-3-5g",
+      "name": "Muha Meds - Jealousy - 5 pack .7G Prerolls (3.5G)",
+      "brand": "Muha Meds",
+      "borough": "Manhattan",
+      "thc_pct": 24,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/preroll-stock-3-v1.jpg",
+      "price_min": 48.75,
+      "price_was": 65,
+      "store_name": "NY Cannabis Co.",
+      "store_slug": "ny-canna-co",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "c734dc61-a3c3-4857-913b-03cba2ee2eef",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/midnight-moon/product/lemon-pepper-infused-pre-roll-full-melt-bubble-hash-sativa-hybrid-5-pack-2-5g-umamii",
+      "name": "Lemon Pepper | Infused Pre-Roll | Full Melt Bubble Hash | Sativa-Hybrid | 5-Pack (2.5g) | Umamii",
+      "brand": "Umamii",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/819e40681ec9e54e127296bcce84c100",
+      "price_min": 33.75,
+      "price_was": 45,
+      "store_name": "Midnight Moon - A Cannabis Store",
+      "store_slug": "midnight-moon",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "3b607028-3c68-4ece-b82a-f9d2c2442785",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/mighty-lucky/product/daytime-chews-1-1-1-adaptogens-100mg",
+      "name": "Daytime Chews 1:1:1 + Adaptogens | 100mg",
+      "brand": "Foy",
+      "borough": "Manhattan",
+      "thc_pct": 0.11,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c52af11daf8e4eb7b3ac73d4355e1fa2",
+      "price_min": 23.73,
+      "price_was": 31.64,
+      "store_name": "Mighty Lucky",
+      "store_slug": "mighty-lucky",
+      "strain_type": "Sativa",
+      "neighborhood": "Chinatown & LES"
+     },
+     {
+      "id": "2f3a78da-6942-405b-a6de-0b3f6ab1b298",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/elevate-soho/product/moonlit-hash-co-mac-1-1-2g-infused-preroll",
+      "name": "MoonLit Hash Co. MAC 1 1.2g Infused Preroll",
+      "brand": "MoonLit Hash Co",
+      "borough": "Manhattan",
+      "thc_pct": 45.12,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3302f2ff54fe73cc2cb32788c024e40b",
+      "price_min": 15.26,
+      "price_was": 20.35,
+      "store_name": "The Flowery - Soho",
+      "store_slug": "elevate-soho",
+      "strain_type": "Hybrid",
+      "neighborhood": "SoHo"
+     }
+    ],
+    "label": "Manhattan",
+    "shops": 34,
+    "by_cat": {
+     "flower": 229,
+     "edibles": 92,
+     "topicals": 3,
+     "pre-rolls": 179,
+     "tinctures": 6,
+     "vaporizers": 114,
+     "concentrates": 46
+    },
+    "avg_pct": 25,
+    "max_pct": 63,
+    "min_price": 5.84,
+    "top_shops": [
+     {
+      "n": 91,
+      "name": "Qube - Manhattan",
+      "slug": "qube-manhattan"
+     },
+     {
+      "n": 79,
+      "name": "Dankley",
+      "slug": "dankley-manhattan"
+     },
+     {
+      "n": 62,
+      "name": "NY Canna Co - 5th Ave",
+      "slug": "ny-canna-co-5th-ave"
+     },
+     {
+      "n": 53,
+      "name": "Midnight Moon - A Cannabis Store",
+      "slug": "midnight-moon"
+     },
+     {
+      "n": 38,
+      "name": "Dyckman St",
+      "slug": "happy-munkey"
+     }
+    ],
+    "by_borough": {
+     "Manhattan": 669
+    }
+   },
+   {
+    "n": 1935,
+    "key": "brooklyn",
+    "kind": "borough",
+    "items": [
+     {
+      "id": "b9d1e5be-4537-4d4d-bf8f-f07da3fe2ff1",
+      "pct": 54,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/muha-meds-510-vape-cart-grandaddy-purp-i",
+      "name": "Muha Meds | 510 Vape Cart Grandaddy Purp (I)",
+      "brand": "Muha Meds",
+      "borough": "Brooklyn",
+      "thc_pct": 70.52,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7242f66fb7244be8fd205c5f4f727606",
+      "price_min": 17,
+      "price_was": 37,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Indica",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "99fc1c5c-062c-4df5-b480-421be9d80ae5",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/blue-dream-legacy-briq2-aio-vape-hybrid-2g",
+      "name": "Blue Dream | Legacy BRIQ2 AIO Vape | Hybrid | 2g",
+      "brand": "Select",
+      "borough": "Brooklyn",
+      "thc_pct": 82.46,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c826834773f62a7474377b5e72f001d7",
+      "price_min": 41.5,
+      "price_was": 83,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "956f02fc-6782-46d0-b1b8-612b3b2f7e0e",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/case-management/product/hashtag-honey-vape-aio-king-louie-2g-indica-thc-88-1",
+      "name": "Hashtag Honey | Vape | AIO | King Louie | 2g | Indica | THC 88.1%",
+      "brand": "Hashtag Honey",
+      "borough": "Brooklyn",
+      "thc_pct": 88.19,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/e722ad3d35e90a9142c471e60086a9c6",
+      "price_min": 34,
+      "price_was": 68,
+      "store_name": "Quality Control NY",
+      "store_slug": "case-management",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "920e364b-a0d5-428e-8f6c-3ad29eca919e",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/oc-dispensary/product/edible-gummies-camino-chews-forest-berry-thcv-cbc-10-5-5-100mg-10pk",
+      "name": "Edible Gummies | Camino | Chews Forest Berry - THCv CBC 10:5:5 | 100mg - 10pk",
+      "brand": "Kiva",
+      "borough": "Brooklyn",
+      "thc_pct": 0.23,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3de5ac1943a9f759212d08155f8ecd99",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "OC Dispensary",
+      "store_slug": "oc-dispensary",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "e3f4076c-a1a0-41df-986d-50d709a9f901",
+      "pct": 44,
+      "url": "https://dutchie.com/dispensary/stash-master/product/5boro-hood-candyz-7g",
+      "name": "5Boro - Hood Candyz - .7g",
+      "brand": "5boro",
+      "borough": "Brooklyn",
+      "thc_pct": 24.05,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c507ec8ff9451b38482d41041cf3bb59",
+      "price_min": 5,
+      "price_was": 9,
+      "store_name": "Stash Master",
+      "store_slug": "stash-master",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "d5a51e1c-2a8b-4a87-8877-e58cc7874633",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/be-brooklyn-ny/product/bumper-og-live-resin-disposable-2g",
+      "name": "Bumper OG Live Resin Disposable | 2g",
+      "brand": "Cheetah",
+      "borough": "Brooklyn",
+      "thc_pct": 74.6,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d9cfcb5534765ed1353cdd68ad267692",
+      "price_min": 58.49,
+      "price_was": 90,
+      "store_name": "Be. - Brooklyn",
+      "store_slug": "be-brooklyn-ny",
+      "strain_type": "Hybrid",
+      "neighborhood": "Park Slope"
+     },
+     {
+      "id": "bea9d457-86a6-42ce-a525-bf877cb7b873",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/cannabals-cones-pumpkin-spice-100mg",
+      "name": "Cannabals | Cones | Pumpkin Spice | 100mg",
+      "brand": "Cannabals",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/41cf286bf2dd373d00e19e464d3f641e",
+      "price_min": 19.38,
+      "price_was": 30,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "4e01bffe-bf09-480e-9040-039c23e1af2a",
+      "pct": 33,
+      "url": "https://dutchie.com/dispensary/green-street-brooklyn/product/sensei-the-kolektor-big-apple",
+      "name": "Sensei | The Kolektor Big Apple",
+      "brand": "Sensei",
+      "borough": "Brooklyn",
+      "thc_pct": 20.92,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/ba633d3edb23b271ea7feca3447ae67a",
+      "price_min": 40,
+      "price_was": 60,
+      "store_name": "Greene Street - Brooklyn",
+      "store_slug": "green-street-brooklyn",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "840fed29-5a1f-4614-98e5-b81c97d1f3c3",
+      "pct": 32,
+      "url": "https://dutchie.com/dispensary/sunset-cannabis-club/product/gr-n-1-1-blackberry-mega-pearl-sleepy-indica-cbn-thc-100mg",
+      "name": "Grön 1:1 Blackberry Mega Pearl - Sleepy Indica - CBN/THC - 100MG",
+      "brand": "MEGA GRON",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3e5a0e36429f385880f203283c8862ad",
+      "price_min": 12.58,
+      "price_was": 18.58,
+      "store_name": "Sunset Cannabis Co",
+      "store_slug": "sunset-cannabis-club",
+      "strain_type": "Indica",
+      "neighborhood": "Sunset Park"
+     },
+     {
+      "id": "78f47ae1-57e0-4c0d-9a4f-2c445747e954",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/rnr-dispensary/product/j-cannabis-billy-clubs-peach-be-with-you-pre-rolls-14pk-7g",
+      "name": "J Cannabis Billy Clubs | Peach Be With You - Pre Rolls 14pk 7g",
+      "brand": "J Cannabis",
+      "borough": "Brooklyn",
+      "thc_pct": 31.02,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/49a6a08f05e72385465d7a1b5bb1da0b",
+      "price_min": 69.3,
+      "price_was": 99,
+      "store_name": "RNR Dispensary",
+      "store_slug": "rnr-dispensary",
+      "strain_type": "THC",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "bc7ad320-0aa1-447b-b9ba-5ec4c0ad3d15",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-thc-shop-ny-86th-st/product/trout-co-super-funk-private-reserve-live-rosin-jar-1g",
+      "name": "Trout & Co. | Super Funk Private Reserve | Live Rosin Jar | 1g",
+      "brand": "Trout & Co",
+      "borough": "Brooklyn",
+      "thc_pct": 77.53,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/2b0fad4c725250c57a105a2178cf01ee",
+      "price_min": 61.6,
+      "price_was": 88,
+      "store_name": "The THC Shop NY - Brooklyn",
+      "store_slug": "the-thc-shop-ny-86th-st",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "d4dcc0da-e264-4564-af86-a214f476ea62",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/green-room-dispensary/product/geek-thcx-blue-razz-ice-aio-1g",
+      "name": "Geek THCX | Blue Razz Ice | AIO | 1g",
+      "brand": "GEEK THCX",
+      "borough": "Brooklyn",
+      "thc_pct": 86.05,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a5c5d732213211a2b7c4566c9363385f",
+      "price_min": 42.27,
+      "price_was": 60,
+      "store_name": "Green Room - NY",
+      "store_slug": "green-room-dispensary",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "2439ac69-4e34-43d7-a226-93261daf64eb",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/cbj-retail/product/picc-o-yeah-blueberry-muffin-infused-pre-roll-2-5g",
+      "name": "Picc-O-Yeah - Blueberry Muffin Infused Pre-roll - 2.5g",
+      "brand": "PICC",
+      "borough": "Brooklyn",
+      "thc_pct": 31.2,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/496f76dec3d2ace0c8ea1ab85f243eec",
+      "price_min": 19.6,
+      "price_was": 28,
+      "store_name": "High Tidez",
+      "store_slug": "cbj-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Coney Island"
+     },
+     {
+      "id": "cb77a58a-3856-4ff8-82fb-6689da511230",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/dizzpensary/product/blueberry-haze-1-1-1-thc-cbd-cbn-20pk-gummies-100mg",
+      "name": "'Blueberry Haze' | 1:1:1 THC:CBD:CBN 20pk Gummies | 100MG",
+      "brand": "REMZzz",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c7cf0cc831f4a138ec9a2d2b0b2ab314",
+      "price_min": 15.4,
+      "price_was": 22,
+      "store_name": "The Garden Club",
+      "store_slug": "dizzpensary",
+      "strain_type": "Indica",
+      "neighborhood": "Brooklyn Heights & Downtown"
+     },
+     {
+      "id": "f4d723c2-ff10-40af-a0a9-cd5d0ca55361",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/take-n-toke-dispensary/product/skywalker-og-melted-diamond-live-resin-vaporizer-1-0g-reload",
+      "name": "Skywalker OG | Melted Diamond Live Resin Vaporizer | 1.0g (Reload)",
+      "brand": "Rove",
+      "borough": "Brooklyn",
+      "thc_pct": 90.92,
+      "category": "vaporizers",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/3b70e7c611effe7490f1a6b5a6938c40",
+      "price_min": 60.4,
+      "price_was": 80.53,
+      "store_name": "Take N Toke - Dispensary",
+      "store_slug": "take-n-toke-dispensary",
+      "strain_type": "Indica",
+      "neighborhood": "Prospect Heights"
+     },
+     {
+      "id": "1eb669e2-f46e-48a4-8f4d-e482b2cc2bef",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/altitude-ny/product/bloom-papaya-indica-hybrid-rosin-aio",
+      "name": "Bloom | Papaya | Indica/Hybrid | Rosin AIO",
+      "brand": "BLOOM",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/38bef78b324acd27e8f5021b4e259f3b",
+      "price_min": 52.2,
+      "price_was": 69.6,
+      "store_name": "Culture House - Greenpoint",
+      "store_slug": "altitude-ny",
+      "strain_type": "Indica",
+      "neighborhood": "Greenpoint"
+     },
+     {
+      "id": "a4059972-6f13-421b-82d7-a2d05c40a1d8",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/hii-williamsburg/product/craft-cartel-indoor-flower-brown-sugar-sh",
+      "name": "Craft Cartel Indoor Flower | Brown Sugar (SH)",
+      "brand": "Craft Cartel",
+      "borough": "Brooklyn",
+      "thc_pct": 35.15,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/e156deeb056b97b4abbe4e417db83245",
+      "price_min": 45,
+      "price_was": 60,
+      "store_name": "Hii Williamsburg",
+      "store_slug": "hii-williamsburg",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Williamsburg"
+     },
+     {
+      "id": "76f9ec00-7eb1-4dbf-ac3c-06a011f16edb",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/brooklyn-greenpoint-ny/product/pure-bud-recovery-topical-1-1",
+      "name": "Pure Bud | Recovery Topical 1:1",
+      "brand": "Pure Bud",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/cb20a902e72593f8d13866d561ca7da6",
+      "price_min": 37.5,
+      "price_was": 50,
+      "store_name": "Milligrams Brooklyn NY",
+      "store_slug": "brooklyn-greenpoint-ny",
+      "strain_type": "1 to 1",
+      "neighborhood": "Greenpoint"
+     },
+     {
+      "id": "97f8accd-e68d-41a6-b9b0-89516c510597",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/the-plug-brooklyn-ny/product/amnesia-haze-510-cartridge-cdt-1g-24452",
+      "name": "Amnesia Haze | 510 Cartridge | CDT | 1g",
+      "brand": "Jaunty",
+      "borough": "Brooklyn",
+      "thc_pct": 81.61,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1bc779737b0dd61a06bbf637df1fa6ad",
+      "price_min": 33.9,
+      "price_was": 45.2,
+      "store_name": "The Plug - Brooklyn",
+      "store_slug": "the-plug-brooklyn-ny",
+      "strain_type": "Sativa",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "1b039474-3cb4-4ed2-a611-b10191e89376",
+      "pct": 22,
+      "url": "https://dutchie.com/dispensary/grow-together-brooklyn/product/stiiizy-2pk-1g-pods-ny-diesel-sativa",
+      "name": "STIIIZY - 2PK 1G Pods - NY Diesel - Sativa",
+      "brand": "STIIIZY",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1a43d811b5ac2b432453120d96fc444f",
+      "price_min": 61.52,
+      "price_was": 79,
+      "store_name": "Grow Together - Brooklyn",
+      "store_slug": "grow-together-brooklyn",
+      "strain_type": "Sativa",
+      "neighborhood": "Coney Island"
+     },
+     {
+      "id": "150b3152-4eea-45b9-a05e-f286978454ef",
+      "pct": 22,
+      "url": "https://dutchie.com/dispensary/flowery/product/jeeter-autumn-essentials-pomegranate-paloma-1g-infused-preroll",
+      "name": "Jeeter Autumn Essentials Pomegranate Paloma 1g Infused Preroll",
+      "brand": "Jeeter",
+      "borough": "Brooklyn",
+      "thc_pct": 33.58,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/preroll-stock-3-v1.jpg",
+      "price_min": 18.01,
+      "price_was": 23.01,
+      "store_name": "The Flowery - Brooklyn",
+      "store_slug": "flowery",
+      "strain_type": "Hybrid",
+      "neighborhood": "Williamsburg"
+     },
+     {
+      "id": "3ac68b0d-29e2-44d3-8966-758533f190a4",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/cannabis-kingdom/product/house-of-sacci-rs-11-premium-flower-hybrid",
+      "name": "HOUSE OF SACCI - RS 11 - PREMIUM FLOWER - - HYBRID",
+      "brand": "House of Sacci",
+      "borough": "Brooklyn",
+      "thc_pct": 29,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d31b26957ab465662ccbe62c4b4b985a",
+      "price_min": 200,
+      "price_was": 250,
+      "store_name": "Grass Station Cannabis Dispensary",
+      "store_slug": "cannabis-kingdom",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "4952bee8-9191-4ac4-885d-46e7005c1728",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/kayabliss-bayridge/product/the-plug-pack-blue-tropic-kush-28g",
+      "name": "The Plug Pack - Blue Tropic Kush - 28g",
+      "brand": "The Plug Pack",
+      "borough": "Brooklyn",
+      "thc_pct": 23.77,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3a4f3c215ee8ebfe365f8ef09e57a9e9",
+      "price_min": 92,
+      "price_was": 115,
+      "store_name": "Kaya Bliss Dispensary - Bay Ridge",
+      "store_slug": "kayabliss-bayridge",
+      "strain_type": "Sativa",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "d32be340-a369-45b8-809f-3eb452c28d9c",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/hybrid-nyc/product/live-rosin-blueberry-muffin-aio",
+      "name": "Live Rosin BLUEBERRY MUFFIN | AIO",
+      "brand": "ElectraLeaf",
+      "borough": "Brooklyn",
+      "thc_pct": 67,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7f14a2ac18084e54d4abf1c6caf8d5d5",
+      "price_min": 56,
+      "price_was": 70,
+      "store_name": "Gotham - Domino",
+      "store_slug": "hybrid-nyc",
+      "strain_type": "Indica",
+      "neighborhood": "Williamsburg"
+     }
+    ],
+    "label": "Brooklyn",
+    "shops": 25,
+    "by_cat": {
+     "flower": 433,
+     "edibles": 253,
+     "topicals": 7,
+     "pre-rolls": 678,
+     "tinctures": 11,
+     "vaporizers": 505,
+     "concentrates": 48
+    },
+    "avg_pct": 22,
+    "max_pct": 54,
+    "min_price": 5,
+    "top_shops": [
+     {
+      "n": 751,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 481,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 190,
+      "name": "Be. - Brooklyn",
+      "slug": "be-brooklyn-ny"
+     },
+     {
+      "n": 65,
+      "name": "Grow Together - Brooklyn",
+      "slug": "grow-together-brooklyn"
+     },
+     {
+      "n": 64,
+      "name": "OC Dispensary",
+      "slug": "oc-dispensary"
+     }
+    ],
+    "by_borough": {
+     "Brooklyn": 1935
+    }
+   },
+   {
+    "n": 254,
+    "key": "queens",
+    "kind": "borough",
+    "items": [
+     {
+      "id": "d0a997ff-4204-4434-b383-64355c423b6f",
+      "pct": 44,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/hashables-tropical-typhoon-hash-infused-edible-20pk",
+      "name": "Hashables - Tropical Typhoon - Hash Infused Edible - 20PK",
+      "brand": "Hashtag Honey",
+      "borough": "Queens",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/Edibles.jpg",
+      "price_min": 15.12,
+      "price_was": 27.12,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": null,
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "b3bd18d1-9ad1-4470-88e8-1c6d9e24a4f7",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/cereal-milk-lqd-aio-1g",
+      "name": "Cereal Milk LQD AIO - 1G",
+      "brand": "STIIIZY",
+      "borough": "Queens",
+      "thc_pct": 88.04,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/b3d3efdc086474adb9b97709d2466262",
+      "price_min": 29.2,
+      "price_was": 48.67,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Hybrid",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "4fd8e78a-b0e0-42dd-903f-98e23ea74ab9",
+      "pct": 40,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/toke-409926/pre-rolls/cherry-pie-5g-prerolls-3-pack-toke-9541284",
+      "name": "Cherry Pie .5g Prerolls 3 Pack | Toke",
+      "brand": "Toke",
+      "borough": "Queens",
+      "thc_pct": 17.3,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2024-12-23-at-12-19-28-PM-08215288-c484-43b9-898e-88a419f1bb8e.png",
+      "price_min": 12,
+      "price_was": 20,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": "Indica Dominant",
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "c073ec1d-5150-4097-9046-63d530069209",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/dominica62/product/bodega-boyz-animal-mintz-indica-premium-flower",
+      "name": "Bodega Boyz | Animal Mintz | Indica Premium Flower",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 34.66,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d195e1b0d84db35084ee38d920c01713",
+      "price_min": 35,
+      "price_was": 55,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "a51a139d-fa07-40a5-b496-da5447135d45",
+      "pct": 31,
+      "url": "https://dutchie.com/dispensary/green-jungle/product/bodega-boyz-deuces-pink-guava-runtz-x-blueberry-certz-indica-x-indica-aio",
+      "name": "Bodega Boyz | Deuces | Pink Guava Runtz x Blueberry Certz | Indica x Indica | AIO",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 80,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/4c56f6f5f36f0bdd5b3b44436df3403a",
+      "price_min": 55,
+      "price_was": 80,
+      "store_name": "Cannavita",
+      "store_slug": "green-jungle",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "c610645c-ff24-4b6b-88a4-28a72085ca92",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/purple-buds-inc-recreational/product/claybourne-wedding-cake-vape-aio-1g",
+      "name": "Claybourne - Wedding Cake - Vape AIO - 1g",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 90.9,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/568271468e451ae1b500b93822f9ed40",
+      "price_min": 45.13,
+      "price_was": 60.17,
+      "store_name": "Purple Buds, Inc - Recreational",
+      "store_slug": "purple-buds-inc-recreational",
+      "strain_type": "Hybrid",
+      "neighborhood": "Jackson Heights"
+     },
+     {
+      "id": "110b6d1c-e097-4a23-bb3e-894faad96500",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/green-crack-lqd-aio-1g",
+      "name": "Green Crack LQD AIO - 1G",
+      "brand": "STIIIZY",
+      "borough": "Queens",
+      "thc_pct": 87.2,
+      "category": "vaporizers",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/b466fcfa5b628c733be344db44aab8c2",
+      "price_min": 29.2,
+      "price_was": 48.67,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Sativa",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "ae01f308-eb39-442c-ba2e-68b2ea8e294f",
+      "pct": 40,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/toke-409926/pre-rolls/quatro-killa-5g-prerolls-3-pack-toke-4180177",
+      "name": "Quatro Killa .5g Prerolls 3 Pack | Toke",
+      "brand": "Toke",
+      "borough": "Queens",
+      "thc_pct": 18,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2024-12-23-at-12-19-16-PM-646a5207-b2bc-4f53-bbad-45ede0001666.png",
+      "price_min": 12,
+      "price_was": 20,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": "Hybrid",
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "dcc7cafa-54b0-4892-aa7c-9110d53ff035",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/dominica62/product/bodega-boyz-paypaya-bloom-hybrid-premium-flower",
+      "name": "Bodega Boyz | Paypaya Bloom | Hybrid Premium Flower",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 27.41,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/10d74a1ef2dafc95a0b0262e7761744a",
+      "price_min": 35,
+      "price_was": 55,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Hybrid",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "65a37d59-aec8-478e-af41-f3758f651df6",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/claybourne-black-triangle-og-indica-diamond-aio",
+      "name": "CLAYBOURNE / BLACK TRIANGLE OG / INDICA / DIAMOND AIO",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 89.85,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/26e03743c0f534db50b010d28d0ca643",
+      "price_min": 43.8,
+      "price_was": 67.8,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": "Indica",
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "065b4c54-f790-4381-a7e6-5fc4a8d3fa81",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-jungle/product/skywalker-og-melted-diamond-live-resin-vaporizer-1-0g-ready-to-use-53944",
+      "name": "Skywalker OG | Melted Diamond Live Resin Vaporizer | 1.0g (Ready-To-Use)",
+      "brand": "Rove",
+      "borough": "Queens",
+      "thc_pct": 89.45,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/62f2fa6ed380ac14b89ffc150a13f125",
+      "price_min": 63.75,
+      "price_was": 85,
+      "store_name": "Cannavita",
+      "store_slug": "green-jungle",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "d06372f7-fd3d-4ba2-ad7b-32c798cbfb4e",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/purple-buds-inc-recreational/product/claybourne-black-triangle-og-vape-aio-1g",
+      "name": "Claybourne Black Triangle OG Vape AIO 1g",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 89.9,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3dd3bdf06fdd01ff480612b48766d119",
+      "price_min": 45.13,
+      "price_was": 60.17,
+      "store_name": "Purple Buds, Inc - Recreational",
+      "store_slug": "purple-buds-inc-recreational",
+      "strain_type": "Indica",
+      "neighborhood": "Jackson Heights"
+     },
+     {
+      "id": "bbb7c921-1526-4b4f-a53f-c1acda126032",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/hawaiian-snow-lqd-aio-1g",
+      "name": "Hawaiian Snow LQD AIO - 1G",
+      "brand": "STIIIZY",
+      "borough": "Queens",
+      "thc_pct": 78.63,
+      "category": "vaporizers",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/b466fcfa5b628c733be344db44aab8c2",
+      "price_min": 29.2,
+      "price_was": 48.67,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Sativa",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "3f192336-f919-49a5-8ae9-6e1d15e99a8e",
+      "pct": 40,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/toke-409926/pre-rolls/slurricane-5g-prerolls-3-pack-toke-9541290",
+      "name": "Slurricane .5g Prerolls 3 Pack | Toke",
+      "brand": "Toke",
+      "borough": "Queens",
+      "thc_pct": 18.2,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2024-12-23-at-12-19-28-PM-08215288-c484-43b9-898e-88a419f1bb8e.png",
+      "price_min": 12,
+      "price_was": 20,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": "Indica Dominant",
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "b57e0f62-efa3-4ab5-b0a5-8256f7f73329",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/dominica62/product/bodega-boyz-loosies-diamond-infused-banna-honey-indica-1-ceramic-pre-roll",
+      "name": "Bodega Boyz | Loosies | Diamond Infused | Banna Honey | Indica | 1 Ceramic Pre-Roll",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 37.17,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/484d733e7cfe02e805590c2719c4d7d0",
+      "price_min": 18,
+      "price_was": 28,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "016cfe7a-a8fd-44dd-a3a2-4a756108fe0f",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/claybourne-grape-gasolina-indica-diamonds-aio",
+      "name": "CLAYBOURNE / GRAPE GASOLINA / INDICA / DIAMONDS AIO",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 89.22,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d7bc50c3ac8afd6b37786172c6d43b2f",
+      "price_min": 43.8,
+      "price_was": 67.8,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": "Indica",
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "4d4d92d1-2917-4f94-ade1-718ff8b3b3e8",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-jungle/product/slush-pop-melted-diamond-live-resin-vaporizer-1-0g-ready-to-use",
+      "name": "Slush Pop | Melted Diamond Live Resin Vaporizer | 1.0g (Ready-To-Use)",
+      "brand": "Rove",
+      "borough": "Queens",
+      "thc_pct": 89.79,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/5bbb56dfe79f3b38d5505e81e8b1a06a",
+      "price_min": 63.75,
+      "price_was": 85,
+      "store_name": "Cannavita",
+      "store_slug": "green-jungle",
+      "strain_type": "Sativa",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "ae16e5d8-0100-4db5-a977-e0e0b178608a",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/purple-buds-inc-recreational/product/claybourne-lemon-cherry-gelato-vape-aio-1g",
+      "name": "Claybourne Lemon Cherry Gelato Vape AIO 1g",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 89.1,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/923ef71952913dd8d782f838e8c326fa",
+      "price_min": 45.13,
+      "price_was": 60.17,
+      "store_name": "Purple Buds, Inc - Recreational",
+      "store_slug": "purple-buds-inc-recreational",
+      "strain_type": "Hybrid",
+      "neighborhood": "Jackson Heights"
+     }
+    ],
+    "label": "Queens",
+    "shops": 6,
+    "by_cat": {
+     "flower": 51,
+     "edibles": 22,
+     "pre-rolls": 87,
+     "tinctures": 1,
+     "vaporizers": 92,
+     "concentrates": 1
+    },
+    "avg_pct": 30,
+    "max_pct": 44,
+    "min_price": 6.19,
+    "top_shops": [
+     {
+      "n": 157,
+      "name": "Terp Bros - Astoria",
+      "slug": "terp-bros-astoria"
+     },
+     {
+      "n": 29,
+      "name": "Weedside",
+      "slug": "kiki-buddz"
+     },
+     {
+      "n": 24,
+      "name": "NYC Bud | Queens",
+      "slug": "nycbud"
+     },
+     {
+      "n": 23,
+      "name": "Cannavita",
+      "slug": "green-jungle"
+     },
+     {
+      "n": 13,
+      "name": "Astoria Bud Boutique",
+      "slug": "dominica62"
+     }
+    ],
+    "by_borough": {
+     "Queens": 254
+    }
+   },
+   {
+    "n": 713,
+    "key": "flower",
+    "kind": "category",
+    "items": [
+     {
+      "id": "305f017d-9480-4a56-9cd5-471dbf9be16c",
+      "pct": 63,
+      "url": "https://dutchie.com/dispensary/indoor-treez-8th-avenue/product/plug-pack-flower-infused-pre-ground-melon-burn-14g",
+      "name": "Plug Pack | Flower | Infused | Pre-ground | Melon Burn | 14g",
+      "brand": "The Plug Pack",
+      "borough": "Manhattan",
+      "thc_pct": 39.19,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6a2d49e989e0f2d67a74e72985d134f3",
+      "price_min": 25.53,
+      "price_was": 69,
+      "store_name": "Indoor Treez 8th Avenue",
+      "store_slug": "indoor-treez-8th-avenue",
+      "strain_type": "Indica",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "f82e0b2f-3163-4026-9c20-5c227e0fb5df",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/highest-standards-fidi/product/jerome-baker-cherry-gushers-box-set-flower-7g",
+      "name": "Jerome Baker | Cherry Gushers | Box Set | Flower | 7g",
+      "brand": "Jerome Baker",
+      "borough": "Manhattan",
+      "thc_pct": 25.4,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d29f517b1cedf14a84351454197c4aaf",
+      "price_min": 100,
+      "price_was": 200,
+      "store_name": "Highest Standards - FiDi",
+      "store_slug": "highest-standards-fidi",
+      "strain_type": "Indica",
+      "neighborhood": "FiDi"
+     },
+     {
+      "id": "90e2f0be-0aed-4bfd-b252-dc084f20ad79",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/cap-junkie-cap-junky-premium-3-5g-26174",
+      "name": "Cap Junkie / Cap Junky - Premium - 3.5g",
+      "brand": "Rolling Green Cannabis",
+      "borough": "Brooklyn",
+      "thc_pct": 33.53,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/dd592a48f6e3bd575b46a24aa0f62ab5",
+      "price_min": 26.5,
+      "price_was": 53,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "b47577d0-3ece-43c7-ba0e-68c5b7c2f1d2",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/case-management/product/joke-n-toke-infused-flower-moonrock-infused-breadrise-1-5g-sativa-thc-38-57",
+      "name": "Joke n Toke | Infused Flower | Moonrock Infused | Breadrise | 1.5g | Sativa | THC 38.57%",
+      "brand": "Joke n Toke",
+      "borough": "Brooklyn",
+      "thc_pct": 38.57,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7ff0973cfca33d85a8cad4a1a5873486",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "Quality Control NY",
+      "store_slug": "case-management",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "e3f4076c-a1a0-41df-986d-50d709a9f901",
+      "pct": 44,
+      "url": "https://dutchie.com/dispensary/stash-master/product/5boro-hood-candyz-7g",
+      "name": "5Boro - Hood Candyz - .7g",
+      "brand": "5boro",
+      "borough": "Brooklyn",
+      "thc_pct": 24.05,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c507ec8ff9451b38482d41041cf3bb59",
+      "price_min": 5,
+      "price_was": 9,
+      "store_name": "Stash Master",
+      "store_slug": "stash-master",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "2dcc2dd1-1802-4500-87af-02f7a2ce078e",
+      "pct": 43,
+      "url": "https://dutchie.com/dispensary/oc-dispensary/product/flower-nick-s-micro-garden-sour-strawberry-smalls",
+      "name": "Flower | Nick's Micro Garden | Sour Strawberry - Smalls",
+      "brand": "Nick's Micro Garden",
+      "borough": "Brooklyn",
+      "thc_pct": 22.16,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/135c47c3c16dae7703be41c5955a51a1",
+      "price_min": 80,
+      "price_was": 140,
+      "store_name": "OC Dispensary",
+      "store_slug": "oc-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "042bf813-1f45-46a2-b77c-412a90bd7914",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/healthy-choice/product/fortune-cookie-3-5g-flower-86611",
+      "name": "Fortune Cookie │3.5g Flower",
+      "brand": "LEAL",
+      "borough": "Manhattan",
+      "thc_pct": 26.71,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1f749064b12e6f7f32a5a8d1cd472051",
+      "price_min": 15,
+      "price_was": 25,
+      "store_name": "Broadway Strains",
+      "store_slug": "healthy-choice",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "fc9a3dd5-daf0-4e74-8198-343f233f36f9",
+      "pct": 38,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/night-owl-haze-flower-3-5g",
+      "name": "Night Owl Haze | Flower | 3.5g",
+      "brand": "WAAVY",
+      "borough": "Manhattan",
+      "thc_pct": 26.2,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/2f8a4b891c058be04f30ab39bd6e9b3c",
+      "price_min": 20,
+      "price_was": 32.4,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Sativa",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "c073ec1d-5150-4097-9046-63d530069209",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/dominica62/product/bodega-boyz-animal-mintz-indica-premium-flower",
+      "name": "Bodega Boyz | Animal Mintz | Indica Premium Flower",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 34.66,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d195e1b0d84db35084ee38d920c01713",
+      "price_min": 35,
+      "price_was": 55,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "98662fab-8965-4b64-99f4-d066d6fb9c63",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/zizzle-flower-jar-twisted-cookies-sh",
+      "name": "Zizzle | Flower Jar Twisted Cookies (SH)",
+      "brand": "Zizzle",
+      "borough": "Brooklyn",
+      "thc_pct": 28.52,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/b40e48bf790221d8dd8c0df66b071f58",
+      "price_min": 32.2,
+      "price_was": 50,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "5a2395bf-7950-4865-87ac-5efc6f2e2c57",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/greenline-apothecary-black-cherry-gelato-5g-flower-hybrid",
+      "name": "Greenline Apothecary | Black Cherry Gelato | 5g Flower | Hybrid",
+      "brand": "Greenline Apothecary",
+      "borough": "Manhattan",
+      "thc_pct": 17.9,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/5842896434c5df73b1dd58aa5e7b1ded",
+      "price_min": 51.1,
+      "price_was": 79.1,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "5172a883-5143-4193-8677-c07ee4fdc84b",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/grassroots-x-dark-heart-moonbeam-gelato-hybrid-flower",
+      "name": "GRASSROOTS x DARK HEART / MOONBEAM GELATO / HYBRID / FLOWER",
+      "brand": "GRASS ROOTS / DARK HEART",
+      "borough": "Queens",
+      "thc_pct": 25.93,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/4414b8f9da814d88764845fe407c110c",
+      "price_min": 32.85,
+      "price_was": 50.85,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": "Hybrid",
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "4e01bffe-bf09-480e-9040-039c23e1af2a",
+      "pct": 33,
+      "url": "https://dutchie.com/dispensary/green-street-brooklyn/product/sensei-the-kolektor-big-apple",
+      "name": "Sensei | The Kolektor Big Apple",
+      "brand": "Sensei",
+      "borough": "Brooklyn",
+      "thc_pct": 20.92,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/ba633d3edb23b271ea7feca3447ae67a",
+      "price_min": 40,
+      "price_was": 60,
+      "store_name": "Greene Street - Brooklyn",
+      "store_slug": "green-street-brooklyn",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "89cba736-3254-4b31-af12-23f3baa5c6d6",
+      "pct": 32,
+      "url": "https://dutchie.com/dispensary/bellanova-retail/product/forbidden-fruit-standard-3-5g-63577",
+      "name": "Forbidden Fruit - Standard - 3.5g",
+      "brand": "Rolling Green Cannabis",
+      "borough": "Manhattan",
+      "thc_pct": 30.15,
+      "category": "flower",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/60e8254203a36c47d47b5f0e5395f10f",
+      "price_min": 29.99,
+      "price_was": 44,
+      "store_name": "Bellanova",
+      "store_slug": "bellanova-retail",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "East & West Village"
+     },
+     {
+      "id": "9575827e-307c-4954-9a1e-aa2d8493fe9c",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/be-brooklyn-ny/product/knack-secret-meetings-whole-flower-14g",
+      "name": "Knack Secret Meetings Whole Flower 14g",
+      "brand": "Knack",
+      "borough": "Brooklyn",
+      "thc_pct": 23.58,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/f30933f4c0c63f975decba980b78c4fd",
+      "price_min": 76.99,
+      "price_was": 110,
+      "store_name": "Be. - Brooklyn",
+      "store_slug": "be-brooklyn-ny",
+      "strain_type": "Hybrid",
+      "neighborhood": "Park Slope"
+     },
+     {
+      "id": "4ffa6ba9-c46e-4798-bde6-c75e3328d4bc",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/crypto-cherry-pre-ground-28g",
+      "name": "Crypto Cherry Pre-Ground - 28G",
+      "brand": "Hashtag Honey",
+      "borough": "Queens",
+      "thc_pct": 19.1,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/0df0cf244e4abb5a019e99e4116266fd",
+      "price_min": 70,
+      "price_was": 100,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Sativa",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "63e6ee3e-3625-4a44-a742-6bba50881cec",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/green-rise-retail/product/greenline-apothecary-black-cherry-gelato-hybrid-flower-5g",
+      "name": "Greenline Apothecary | Black Cherry Gelato | Hybrid | Flower | 5g",
+      "brand": "Greenline Apothecary",
+      "borough": "Manhattan",
+      "thc_pct": 17.9,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/flower-stock-12-v1.jpg",
+      "price_min": 49,
+      "price_was": 70,
+      "store_name": "Green Rise - Retail",
+      "store_slug": "green-rise-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "31bdc564-01af-4683-ad4a-693d33b829d3",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/rnr-dispensary/product/j-cannabis-peach-be-with-you-3-5",
+      "name": "J Cannabis | Peach Be With You | 3.5",
+      "brand": "J Cannabis",
+      "borough": "Brooklyn",
+      "thc_pct": 28.39,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/e2e918e446dcab9f719911c3db661293",
+      "price_min": 47.6,
+      "price_was": 68,
+      "store_name": "RNR Dispensary",
+      "store_slug": "rnr-dispensary",
+      "strain_type": "THC",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "654463b1-a31c-4553-b147-ffb7b81fd61a",
+      "pct": 30,
+      "url": "https://altocanna.nyc/menu/products/mechanic-farm-698462/flowers/mechanic-farms-stank-41-35g-hybrid-9239637",
+      "name": "Mechanic Farms | Stank 41 | 3.5G Hybrid",
+      "brand": "Mechanic Farm",
+      "borough": "Manhattan",
+      "thc_pct": 25.79,
+      "category": "flower",
+      "image_url": "https://tymber-blaze-products.imgix.net/Stank41---3-5g-jar--1--ed63f2ed-7126-4821-9f6d-c3e5053cf304.png",
+      "price_min": 42,
+      "price_was": 60,
+      "store_name": "Alto Canna",
+      "store_slug": "alto",
+      "strain_type": "Hybrid",
+      "neighborhood": "Tribeca"
+     },
+     {
+      "id": "9aa7c612-fe0e-4f52-92f2-63434a12b1a5",
+      "pct": 30,
+      "url": "https://happymunkey.com/shop/dyckman/products/redo-805905/flower/redo-flower-cashmere-thoughts-35g-9059045",
+      "name": "Redo | Flower | Cashmere Thoughts | 3.5g",
+      "brand": "REDO",
+      "borough": "Manhattan",
+      "thc_pct": 24.61,
+      "category": "flower",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-09-03-203825-50c43152-4cc9-4a80-9645-e0cc0aacd59f.png",
+      "price_min": 35,
+      "price_was": 50,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "9e3a2586-c859-40e1-83f3-3496a4f0eb3a",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/good-company/product/animal-house-vanilla-cream-indica-mixed-light-flower",
+      "name": "Animal House | Vanilla Cream | Indica | Mixed Light Flower",
+      "brand": "Animal House",
+      "borough": "Manhattan",
+      "thc_pct": 24.4,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/fd25a884d5500aa0f2854c21d5382e8c",
+      "price_min": 32.2,
+      "price_was": 46,
+      "store_name": "Good Company",
+      "store_slug": "good-company",
+      "strain_type": "Indica",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "07062828-e184-45fb-b009-994216d55c3e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-emerald-dispensary-manhattan/product/lit-moodz-pack-mule-indica",
+      "name": "Lit Moodz | Pack Mule | Indica",
+      "brand": "Lit Moodz",
+      "borough": "Manhattan",
+      "thc_pct": 28.06,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/39d28e492eaf5417ef0500280a6ff134",
+      "price_min": 28,
+      "price_was": 40,
+      "store_name": "The Emerald Dispensary (Manhattan)",
+      "store_slug": "the-emerald-dispensary-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "Upper East Side"
+     },
+     {
+      "id": "5be6e1a6-b0f5-4fb3-b4c7-9280c4a1d3db",
+      "pct": 29,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/ripped-724420/flower/nyc-diesel-14g-pre-ground-flower-ripped-8898859",
+      "name": "NYC Diesel 14g Pre-Ground Flower | Ripped",
+      "brand": "RIPPED",
+      "borough": "Queens",
+      "thc_pct": 27.35,
+      "category": "flower",
+      "image_url": "https://tymber-blaze-products.imgix.net/Ripped-14g-NYC-Diesel-FRONT-6f623a5d-59c6-4932-93ac-f6d84d386b69.png",
+      "price_min": 70,
+      "price_was": 98,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": null,
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "a5e58291-8330-451c-9a7f-b1269bef72ae",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/7-seaz-guava-jelly-x-watermelon-rain-28g",
+      "name": "7 Seaz | Guava Jelly x Watermelon Rain | 28g",
+      "brand": "7 SEAZ",
+      "borough": "Brooklyn",
+      "thc_pct": 26.92,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/9cd323f288d1e7feba9c6c7763aadaea",
+      "price_min": 166,
+      "price_was": 226,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     }
+    ],
+    "label": "Flower",
+    "shops": 52,
+    "by_cat": {
+     "flower": 713
+    },
+    "avg_pct": 23,
+    "max_pct": 63,
+    "min_price": 5,
+    "top_shops": [
+     {
+      "n": 162,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 97,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 64,
+      "name": "Be. - Brooklyn",
+      "slug": "be-brooklyn-ny"
+     },
+     {
+      "n": 26,
+      "name": "Midnight Moon - A Cannabis Store",
+      "slug": "midnight-moon"
+     },
+     {
+      "n": 25,
+      "name": "Terp Bros - Astoria",
+      "slug": "terp-bros-astoria"
+     }
+    ],
+    "by_borough": {
+     "Queens": 51,
+     "Brooklyn": 433,
+     "Manhattan": 229
+    }
+   },
+   {
+    "n": 944,
+    "key": "pre-rolls",
+    "kind": "category",
+    "items": [
+     {
+      "id": "aa6bdd0d-9322-4f86-b7aa-a4c6cfe3c805",
+      "pct": 60,
+      "url": "https://happymunkey.com/shop/dyckman/products/b-noble-788022/pre-roll/b-noble-pre-roll-boogie-wuggie-2pk-2g-8736517",
+      "name": "B-Noble | Pre-roll | Boogie Wuggie | 2pk 2g",
+      "brand": "B Noble",
+      "borough": "Manhattan",
+      "thc_pct": 31.36,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-08-02-201257-8b8d31d1-f534-4392-8926-e46a1916b585.jpg",
+      "price_min": 11.2,
+      "price_was": 28,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Indica",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "62a8ac5a-2c07-4dab-aa98-a681277b265b",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/ruby-farms-purple-voodoo-hash-infused-doobies-10-count-5g",
+      "name": "Ruby Farms - Purple Voodoo - Hash Infused Doobies - 10 Count - 5g",
+      "brand": "Ruby Farms",
+      "borough": "Brooklyn",
+      "thc_pct": 40,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/513eee1b29e0b1cab7ac6e23f36cddec",
+      "price_min": 29,
+      "price_was": 58,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "de018ce5-90bf-4d6e-ae67-ecd2d9f09c28",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/case-management/product/jeeter-baby-jeeter-infused-preroll-rosin-infused-acapulco-gold-5g-5-pack-2-5g-sativa-thc-37-02-2306",
+      "name": "Jeeter | Baby Jeeter | Infused Preroll | Rosin Infused | Acapulco Gold | .5g | 5 Pack | 2.5g | Sativa | THC 37.02%",
+      "brand": "Jeeter",
+      "borough": "Brooklyn",
+      "thc_pct": 36.34,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/ab4e5ba17595f6096dffcc2cc2388af1",
+      "price_min": 26,
+      "price_was": 52,
+      "store_name": "Quality Control NY",
+      "store_slug": "case-management",
+      "strain_type": "Sativa",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "61fdaf83-f2c8-4cd4-9667-4d9f383e6233",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/oc-dispensary/product/infused-pre-rolls-presidential-moon-rocks-xxx",
+      "name": "Infused Pre-Rolls | Presidential - Moon Rocks | XXX",
+      "brand": "Presidential",
+      "borough": "Brooklyn",
+      "thc_pct": 35.48,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/63c57fa6fe5a18835eac373872522ebe",
+      "price_min": 11,
+      "price_was": 22,
+      "store_name": "OC Dispensary",
+      "store_slug": "oc-dispensary",
+      "strain_type": "Indica",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "94ccc72c-b55d-438f-9b38-8261b75d9a82",
+      "pct": 45,
+      "url": "https://dutchie.com/dispensary/indoor-treez-8th-avenue/product/plug-pack-preroll-berry-noir-28g-28-pack",
+      "name": "Plug Pack | Preroll | Berry Noir | 28g | 28 Pack",
+      "brand": "The Plug Pack",
+      "borough": "Manhattan",
+      "thc_pct": 31.85,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/preroll-stock-1-v1.jpg",
+      "price_min": 71.5,
+      "price_was": 130,
+      "store_name": "Indoor Treez 8th Avenue",
+      "store_slug": "indoor-treez-8th-avenue",
+      "strain_type": "Indica",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "158d8f6d-5bcb-49bd-a0b0-3bea389eecee",
+      "pct": 42,
+      "url": "https://dutchie.com/dispensary/stash-master/product/gentlemen-smugglers-cheesecake-preroll-1g",
+      "name": "Gentlemen Smugglers - Cheesecake Preroll - 1g",
+      "brand": "Gentlemen Smugglers",
+      "borough": "Brooklyn",
+      "thc_pct": 22.33,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/78631bb2a5786c2b10915ddd242e3f56",
+      "price_min": 7,
+      "price_was": 12,
+      "store_name": "Stash Master",
+      "store_slug": "stash-master",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "181d50a9-b60e-40cd-9766-ea96d19a0d16",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/green-rise-retail/product/fire-og-mini-blunts-5-pack-3-5g-39467",
+      "name": "Fire OG Mini Blunts 5-pack | 3.5g",
+      "brand": "Sluggers",
+      "borough": "Manhattan",
+      "thc_pct": 42.68,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/52ff7879ecbbbba34afffa20dd76e880",
+      "price_min": 36,
+      "price_was": 60,
+      "store_name": "Green Rise - Retail",
+      "store_slug": "green-rise-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "fb9404f7-d16c-4216-bcf1-484d7f6ad928",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/blue-burst-40-s-infused-pre-roll-0-5g-5-pack-2-5g-55227",
+      "name": "Blue Burst 40's Infused Pre-Roll 0.5g 5-pack | 2.5g",
+      "brand": "STIIIZY",
+      "borough": "Queens",
+      "thc_pct": 35.45,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/ca3d331d3e1ed93f746cd34cd2a0e1ec",
+      "price_min": 27.08,
+      "price_was": 45.13,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Hybrid",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "4fd8e78a-b0e0-42dd-903f-98e23ea74ab9",
+      "pct": 40,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/toke-409926/pre-rolls/cherry-pie-5g-prerolls-3-pack-toke-9541284",
+      "name": "Cherry Pie .5g Prerolls 3 Pack | Toke",
+      "brand": "Toke",
+      "borough": "Queens",
+      "thc_pct": 17.3,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2024-12-23-at-12-19-28-PM-08215288-c484-43b9-898e-88a419f1bb8e.png",
+      "price_min": 12,
+      "price_was": 20,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": "Indica Dominant",
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "b57e0f62-efa3-4ab5-b0a5-8256f7f73329",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/dominica62/product/bodega-boyz-loosies-diamond-infused-banna-honey-indica-1-ceramic-pre-roll",
+      "name": "Bodega Boyz | Loosies | Diamond Infused | Banna Honey | Indica | 1 Ceramic Pre-Roll",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 37.17,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/484d733e7cfe02e805590c2719c4d7d0",
+      "price_min": 18,
+      "price_was": 28,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "d67f1075-15bd-4b91-8bf9-5235f85e248e",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/ny-canna-co-5th-ave/product/apples-and-bananas-quad-infused-xl-jeeter-joint-2g-62343",
+      "name": "Apples and Bananas Quad-Infused XL Jeeter Joint | 2g",
+      "brand": "Jeeter",
+      "borough": "Manhattan",
+      "thc_pct": 37.71,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/eb718d30a271d94f3fc463cbb4d40c6c",
+      "price_min": 37,
+      "price_was": 57,
+      "store_name": "NY Canna Co - 5th Ave",
+      "store_slug": "ny-canna-co-5th-ave",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "0da1d5a3-9491-4b0e-b0f2-3b7c9c1f8d11",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/fire-og-pre-roll-5-pack-9679",
+      "name": "Fire OG Pre-Roll 5-pack",
+      "brand": "Sluggers",
+      "borough": "Queens",
+      "thc_pct": 38.76,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/cec4b3dd7a67a89a4fc3aea5a774ebbc",
+      "price_min": 32.85,
+      "price_was": 50.85,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": "Indica",
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "a5265d8d-9ed4-497d-bc84-8f071206c6d1",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/magic-garden-botanicals-cherry-garcia-loosie-1-3g-infused-glass-tip-preroll",
+      "name": "Magic Garden Botanicals | Cherry Garcia | Loosie 1.3g | Infused Glass Tip Preroll",
+      "brand": "Magic Garden Botanicals",
+      "borough": "Manhattan",
+      "thc_pct": 38.64,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/722016e4e69dadbcd5e827f42ceb4602",
+      "price_min": 21.9,
+      "price_was": 33.9,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "2026731d-b0a4-4437-9ed1-214f5816d40d",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/be-brooklyn-ny/product/cookiestash-pre-roll-0-5g-x-5pk",
+      "name": "Cookiestash Pre-Roll | 0.5g x 5pk",
+      "brand": "ISH",
+      "borough": "Brooklyn",
+      "thc_pct": 15.34,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6df7927ed2c70852f0986449ba0ffcbb",
+      "price_min": 19.5,
+      "price_was": 30,
+      "store_name": "Be. - Brooklyn",
+      "store_slug": "be-brooklyn-ny",
+      "strain_type": "Sativa",
+      "neighborhood": "Park Slope"
+     },
+     {
+      "id": "78f47ae1-57e0-4c0d-9a4f-2c445747e954",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/rnr-dispensary/product/j-cannabis-billy-clubs-peach-be-with-you-pre-rolls-14pk-7g",
+      "name": "J Cannabis Billy Clubs | Peach Be With You - Pre Rolls 14pk 7g",
+      "brand": "J Cannabis",
+      "borough": "Brooklyn",
+      "thc_pct": 31.02,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/49a6a08f05e72385465d7a1b5bb1da0b",
+      "price_min": 69.3,
+      "price_was": 99,
+      "store_name": "RNR Dispensary",
+      "store_slug": "rnr-dispensary",
+      "strain_type": "THC",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "6992af03-74ef-4e86-ba36-ec077b6bc75e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/sparkboro/product/taste-makerz-preroll-5pk-hybrid-apple-fritter-diamonds-kief-terp-infused",
+      "name": "Taste Makerz | Preroll | 5pk | Hybrid | Apple Fritter | Diamonds, Kief, Terp Infused",
+      "brand": "Taste Makerz",
+      "borough": "Manhattan",
+      "thc_pct": 14.64,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/45c8b95e142593ef211da60468022995",
+      "price_min": 31.5,
+      "price_was": 45,
+      "store_name": "Sparkboro",
+      "store_slug": "sparkboro",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "6bd2c3a9-ea01-4422-b2d0-ee9b26ec6613",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/zesty-garlic-cookies-dark-heart-pre-rolls-5pk-2g",
+      "name": "Zesty Garlic Cookies | Dark Heart Pre-Rolls | 5pk | 2g",
+      "brand": "Grassroots",
+      "borough": "Manhattan",
+      "thc_pct": 26.05,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a237514a8b3669ed55b645d346d9175d",
+      "price_min": 24.5,
+      "price_was": 35,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "cc17ce7b-9f8e-41e5-a252-6d6b23ac18c4",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/zizzle-2pk-live-rosin-infused-mini-preroll-purple-daddy-x-grape-cheesecake-i",
+      "name": "Zizzle | 2pk Live Rosin Infused Mini Preroll Purple Daddy x Grape Cheesecake (I)",
+      "brand": "Zizzle",
+      "borough": "Brooklyn",
+      "thc_pct": 38.18,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/738f51d2ba93cfeb3e011233f9e88101",
+      "price_min": 21,
+      "price_was": 30,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Indica",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "2439ac69-4e34-43d7-a226-93261daf64eb",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/cbj-retail/product/picc-o-yeah-blueberry-muffin-infused-pre-roll-2-5g",
+      "name": "Picc-O-Yeah - Blueberry Muffin Infused Pre-roll - 2.5g",
+      "brand": "PICC",
+      "borough": "Brooklyn",
+      "thc_pct": 31.2,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/496f76dec3d2ace0c8ea1ab85f243eec",
+      "price_min": 19.6,
+      "price_was": 28,
+      "store_name": "High Tidez",
+      "store_slug": "cbj-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Coney Island"
+     },
+     {
+      "id": "cba71dc1-a379-430a-b266-8f90068cf68e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/cannaisseur/product/b-noble-boogie-wuggie-indica-2-pack-pre-rolls",
+      "name": "B Noble | Boogie Wuggie | Indica | 2 Pack Pre-Rolls",
+      "brand": "B Noble",
+      "borough": "Manhattan",
+      "thc_pct": 35.17,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/46ea3404b3509c2e249c75c2d58413c7",
+      "price_min": 17.5,
+      "price_was": 25,
+      "store_name": "Poppin",
+      "store_slug": "cannaisseur",
+      "strain_type": "Indica",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "89c47ddd-33f3-43a9-863e-6c6659d5b35a",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-emerald-dispensary-manhattan/product/binkse-garlic-cocktail-indica-live-resin-infused-pre-roll",
+      "name": "Binkse | Garlic Cocktail | Indica | Live Resin Infused Pre-Roll",
+      "brand": "Binske",
+      "borough": "Manhattan",
+      "thc_pct": 34.27,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/bc562d4f37fe0e4d1277f276ad02ac8b",
+      "price_min": 17.5,
+      "price_was": 25,
+      "store_name": "The Emerald Dispensary (Manhattan)",
+      "store_slug": "the-emerald-dispensary-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "Upper East Side"
+     },
+     {
+      "id": "17221064-3170-467d-b1ca-2288ee42c3b3",
+      "pct": 29,
+      "url": "https://altocanna.nyc/menu/products/rolling-greens-536334/preroll/rolling-greens-tangerine-dream-sativa-8377167",
+      "name": "Rolling Greens | Tangerine Dream | Sativa",
+      "brand": "Rolling Greens",
+      "borough": "Manhattan",
+      "thc_pct": 28.26,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/ChatGPT-Image-Apr-28--2026--03_16_30-PM-74a23a7b-e0ce-4bf0-96bb-55013bebaf8f.png",
+      "price_min": 10,
+      "price_was": 14,
+      "store_name": "Alto Canna",
+      "store_slug": "alto",
+      "strain_type": "Sativa",
+      "neighborhood": "Tribeca"
+     },
+     {
+      "id": "b3b57c43-401c-4a1a-9831-5d07ab29c0c3",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/budget-pocket-rockets-rosin-infused-hand-rolls-2pk-midnight-cream",
+      "name": "BUDget | Pocket Rockets | Rosin Infused Hand Rolls 2pk | Midnight Cream",
+      "brand": "BUDget",
+      "borough": "Brooklyn",
+      "thc_pct": 42.25,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/10476e34402f301be333674516b86fb2",
+      "price_min": 58.76,
+      "price_was": 80,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "fa0c430c-5b9d-485e-bad9-5b9e8d6a8153",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/green-room-dispensary/product/mfny-hash-burger-x-hash-burger-live-resin-pre-roll-75g-26050",
+      "name": "MFNY | Hash Burger x Hash Burger | Live Resin | Pre-Roll | .75g",
+      "brand": "MFNY",
+      "borough": "Brooklyn",
+      "thc_pct": 32.16,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/ccb8c0981de7defd7d272efc3e131fbf",
+      "price_min": 13.22,
+      "price_was": 18,
+      "store_name": "Green Room - NY",
+      "store_slug": "green-room-dispensary",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     }
+    ],
+    "label": "Pre-Rolls",
+    "shops": 45,
+    "by_cat": {
+     "pre-rolls": 944
+    },
+    "avg_pct": 23,
+    "max_pct": 60,
+    "min_price": 5,
+    "top_shops": [
+     {
+      "n": 335,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 173,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 56,
+      "name": "Terp Bros - Astoria",
+      "slug": "terp-bros-astoria"
+     },
+     {
+      "n": 44,
+      "name": "Be. - Brooklyn",
+      "slug": "be-brooklyn-ny"
+     },
+     {
+      "n": 36,
+      "name": "OC Dispensary",
+      "slug": "oc-dispensary"
+     }
+    ],
+    "by_borough": {
+     "Queens": 87,
+     "Brooklyn": 678,
+     "Manhattan": 179
+    }
+   },
+   {
+    "n": 711,
+    "key": "vaporizers",
+    "kind": "category",
+    "items": [
+     {
+      "id": "cc2b0fc0-7ca6-419f-aa54-288b2cc84322",
+      "pct": 54,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/up-cactus-cool-botanical-blends-aio-1g",
+      "name": "Up - Cactus Cool | Botanical Blends AIO | 1g",
+      "brand": "Turn",
+      "borough": "Manhattan",
+      "thc_pct": 90.24,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/959230d38421bc597759b09e7778913f",
+      "price_min": 25,
+      "price_was": 54.12,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "b9d1e5be-4537-4d4d-bf8f-f07da3fe2ff1",
+      "pct": 54,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/muha-meds-510-vape-cart-grandaddy-purp-i",
+      "name": "Muha Meds | 510 Vape Cart Grandaddy Purp (I)",
+      "brand": "Muha Meds",
+      "borough": "Brooklyn",
+      "thc_pct": 70.52,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7242f66fb7244be8fd205c5f4f727606",
+      "price_min": 17,
+      "price_was": 37,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Indica",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "99fc1c5c-062c-4df5-b480-421be9d80ae5",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/blue-dream-legacy-briq2-aio-vape-hybrid-2g",
+      "name": "Blue Dream | Legacy BRIQ2 AIO Vape | Hybrid | 2g",
+      "brand": "Select",
+      "borough": "Brooklyn",
+      "thc_pct": 82.46,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c826834773f62a7474377b5e72f001d7",
+      "price_min": 41.5,
+      "price_was": 83,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "956f02fc-6782-46d0-b1b8-612b3b2f7e0e",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/case-management/product/hashtag-honey-vape-aio-king-louie-2g-indica-thc-88-1",
+      "name": "Hashtag Honey | Vape | AIO | King Louie | 2g | Indica | THC 88.1%",
+      "brand": "Hashtag Honey",
+      "borough": "Brooklyn",
+      "thc_pct": 88.19,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/e722ad3d35e90a9142c471e60086a9c6",
+      "price_min": 34,
+      "price_was": 68,
+      "store_name": "Quality Control NY",
+      "store_slug": "case-management",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "b3bd18d1-9ad1-4470-88e8-1c6d9e24a4f7",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/cereal-milk-lqd-aio-1g",
+      "name": "Cereal Milk LQD AIO - 1G",
+      "brand": "STIIIZY",
+      "borough": "Queens",
+      "thc_pct": 88.04,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/b3d3efdc086474adb9b97709d2466262",
+      "price_min": 29.2,
+      "price_was": 48.67,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Hybrid",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "d5a51e1c-2a8b-4a87-8877-e58cc7874633",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/be-brooklyn-ny/product/bumper-og-live-resin-disposable-2g",
+      "name": "Bumper OG Live Resin Disposable | 2g",
+      "brand": "Cheetah",
+      "borough": "Brooklyn",
+      "thc_pct": 74.6,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d9cfcb5534765ed1353cdd68ad267692",
+      "price_min": 58.49,
+      "price_was": 90,
+      "store_name": "Be. - Brooklyn",
+      "store_slug": "be-brooklyn-ny",
+      "strain_type": "Hybrid",
+      "neighborhood": "Park Slope"
+     },
+     {
+      "id": "65a37d59-aec8-478e-af41-f3758f651df6",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/claybourne-black-triangle-og-indica-diamond-aio",
+      "name": "CLAYBOURNE / BLACK TRIANGLE OG / INDICA / DIAMOND AIO",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 89.85,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/26e03743c0f534db50b010d28d0ca643",
+      "price_min": 43.8,
+      "price_was": 67.8,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": "Indica",
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "b1bb4a16-6cba-46ee-8d87-ed5073eae53a",
+      "pct": 33,
+      "url": "https://happymunkey.com/shop/dyckman/products/mfny-336432/vape-pens/mfny-vape-pens-aio-live-resin-infused-super-lemon-haze-05g-8769878",
+      "name": "MFNY | Vape Pens | AIO | Live Resin Infused - Super Lemon Haze | 0.5g",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 67.32,
+      "category": "vaporizers",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-08-03-215502-022b591b-57e9-4867-927e-86fb02e7ffa7.jpg",
+      "price_min": 30,
+      "price_was": 45,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Sativa",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "deccf41f-6725-438f-9d11-646fce71daaa",
+      "pct": 33,
+      "url": "https://dutchie.com/dispensary/indoor-treez-8th-avenue/product/plug-pack-cartridge-caked-out-510-thread-1g",
+      "name": "Plug Pack | Cartridge | Caked Out | 510 Thread | 1g",
+      "brand": "The Plug Pack",
+      "borough": "Manhattan",
+      "thc_pct": 78.86,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c607c9eaded7274ba331a42ce52cd500",
+      "price_min": 17.01,
+      "price_was": 25.5,
+      "store_name": "Indoor Treez 8th Avenue",
+      "store_slug": "indoor-treez-8th-avenue",
+      "strain_type": "Sativa",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "a51a139d-fa07-40a5-b496-da5447135d45",
+      "pct": 31,
+      "url": "https://dutchie.com/dispensary/green-jungle/product/bodega-boyz-deuces-pink-guava-runtz-x-blueberry-certz-indica-x-indica-aio",
+      "name": "Bodega Boyz | Deuces | Pink Guava Runtz x Blueberry Certz | Indica x Indica | AIO",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 80,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/4c56f6f5f36f0bdd5b3b44436df3403a",
+      "price_min": 55,
+      "price_was": 80,
+      "store_name": "Cannavita",
+      "store_slug": "green-jungle",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "a6e33016-37f2-44d5-9697-1a4339a65cbd",
+      "pct": 31,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/airo-brands-308194/vapes/frozen-paradise-5g-pod-airo-9514989",
+      "name": "Frozen Paradise .5g Pod | Airo",
+      "brand": "Airo",
+      "borough": "Queens",
+      "thc_pct": 86.03,
+      "category": "vaporizers",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-10-21-at-1-53-28-PM-1499cab0-d8b2-4cd9-8af9-c28769dcdcb9.png",
+      "price_min": 25,
+      "price_was": 36,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": "Hybrid",
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "e9eff893-9b0e-41eb-8c30-5b636616a629",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/ny-canna-co-5th-ave/product/doja-gastopia-1g-disposable",
+      "name": "Doja - Gastopia - 1G Disposable",
+      "brand": "DOJA",
+      "borough": "Manhattan",
+      "thc_pct": 92,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/67627a885a0fc165d5bbd057596b80c4",
+      "price_min": 70,
+      "price_was": 100,
+      "store_name": "NY Canna Co - 5th Ave",
+      "store_slug": "ny-canna-co-5th-ave",
+      "strain_type": null,
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "bec0e581-0e26-47f0-aa13-0ee6d7bce7a2",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-thc-shop-ny-86th-st/product/dabbar-hi-z-liquid-diamonds-aio-2g",
+      "name": "Dabbar | Hi-Z | Liquid Diamonds | AIO | 2g",
+      "brand": "Dabbar",
+      "borough": "Brooklyn",
+      "thc_pct": 89.67,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d7f422fdbac108e9dfc07863c3442128",
+      "price_min": 49,
+      "price_was": 70,
+      "store_name": "The THC Shop NY - Brooklyn",
+      "store_slug": "the-thc-shop-ny-86th-st",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "5865602f-93e0-47d1-a629-32ae29d3b1d0",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/mad-ny-1/product/cheetah-live-resin-disposable-sour-d-x-donny-burger-pink-h",
+      "name": "Cheetah Live Resin Disposable Sour D x Donny Burger - Pink (H)",
+      "brand": "Cheetah",
+      "borough": "Manhattan",
+      "thc_pct": 67.69,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a503af8ff3243b349af45feb32f5e2b8",
+      "price_min": 45.5,
+      "price_was": 65,
+      "store_name": "TRU Cannabis West Harlem",
+      "store_slug": "mad-ny-1",
+      "strain_type": "Hybrid",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "d4dcc0da-e264-4564-af86-a214f476ea62",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/green-room-dispensary/product/geek-thcx-blue-razz-ice-aio-1g",
+      "name": "Geek THCX | Blue Razz Ice | AIO | 1g",
+      "brand": "GEEK THCX",
+      "borough": "Brooklyn",
+      "thc_pct": 86.05,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a5c5d732213211a2b7c4566c9363385f",
+      "price_min": 42.27,
+      "price_was": 60,
+      "store_name": "Green Room - NY",
+      "store_slug": "green-room-dispensary",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "18f1945a-9dd7-4997-a280-4d4461415453",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/blackberry-og-signature-line-all-in-one-2g-11303",
+      "name": "Blackberry OG Signature Line All In One | 2g",
+      "brand": "Dime Industries",
+      "borough": "Brooklyn",
+      "thc_pct": 82.19,
+      "category": "vaporizers",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/748bc9a2141285520bc7852f4cd6c145",
+      "price_min": 62.43,
+      "price_was": 85,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "f4d723c2-ff10-40af-a0a9-cd5d0ca55361",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/take-n-toke-dispensary/product/skywalker-og-melted-diamond-live-resin-vaporizer-1-0g-reload",
+      "name": "Skywalker OG | Melted Diamond Live Resin Vaporizer | 1.0g (Reload)",
+      "brand": "Rove",
+      "borough": "Brooklyn",
+      "thc_pct": 90.92,
+      "category": "vaporizers",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/3b70e7c611effe7490f1a6b5a6938c40",
+      "price_min": 60.4,
+      "price_was": 80.53,
+      "store_name": "Take N Toke - Dispensary",
+      "store_slug": "take-n-toke-dispensary",
+      "strain_type": "Indica",
+      "neighborhood": "Prospect Heights"
+     },
+     {
+      "id": "478393ce-251e-48ed-b639-34cb98c97898",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/oc-dispensary/product/vape-aio-umamii-the-last-dimension-cured-resin",
+      "name": "Vape AIO | Umamii | The Last Dimension - Cured Resin",
+      "brand": "Umamii",
+      "borough": "Brooklyn",
+      "thc_pct": 87.2,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a13b135aa7d6348ab9164f2c5b310f09",
+      "price_min": 57.75,
+      "price_was": 77,
+      "store_name": "OC Dispensary",
+      "store_slug": "oc-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "1eb669e2-f46e-48a4-8f4d-e482b2cc2bef",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/altitude-ny/product/bloom-papaya-indica-hybrid-rosin-aio",
+      "name": "Bloom | Papaya | Indica/Hybrid | Rosin AIO",
+      "brand": "BLOOM",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/38bef78b324acd27e8f5021b4e259f3b",
+      "price_min": 52.2,
+      "price_was": 69.6,
+      "store_name": "Culture House - Greenpoint",
+      "store_slug": "altitude-ny",
+      "strain_type": "Indica",
+      "neighborhood": "Greenpoint"
+     },
+     {
+      "id": "f6f59238-d725-42e8-bd14-3d7fb3f0944d",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-genius-nyc/product/blasted-diesel-001-live-resin-jefe-plus-disposable-vape",
+      "name": "Blasted Diesel 001 Live Resin Jefe Plus Disposable Vape",
+      "brand": "Mfused",
+      "borough": "Manhattan",
+      "thc_pct": 88.34,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/066eb0e7a7116d9197c39e3b007455fa",
+      "price_min": 45.14,
+      "price_was": 60.18,
+      "store_name": "Green Genius NYC",
+      "store_slug": "green-genius-nyc",
+      "strain_type": "Hybrid",
+      "neighborhood": "Gramercy & Union Square"
+     },
+     {
+      "id": "c610645c-ff24-4b6b-88a4-28a72085ca92",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/purple-buds-inc-recreational/product/claybourne-wedding-cake-vape-aio-1g",
+      "name": "Claybourne - Wedding Cake - Vape AIO - 1g",
+      "brand": "Claybourne Co",
+      "borough": "Queens",
+      "thc_pct": 90.9,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/568271468e451ae1b500b93822f9ed40",
+      "price_min": 45.13,
+      "price_was": 60.17,
+      "store_name": "Purple Buds, Inc - Recreational",
+      "store_slug": "purple-buds-inc-recreational",
+      "strain_type": "Hybrid",
+      "neighborhood": "Jackson Heights"
+     },
+     {
+      "id": "97f8accd-e68d-41a6-b9b0-89516c510597",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/the-plug-brooklyn-ny/product/amnesia-haze-510-cartridge-cdt-1g-24452",
+      "name": "Amnesia Haze | 510 Cartridge | CDT | 1g",
+      "brand": "Jaunty",
+      "borough": "Brooklyn",
+      "thc_pct": 81.61,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1bc779737b0dd61a06bbf637df1fa6ad",
+      "price_min": 33.9,
+      "price_was": 45.2,
+      "store_name": "The Plug - Brooklyn",
+      "store_slug": "the-plug-brooklyn-ny",
+      "strain_type": "Sativa",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "4214990a-23b0-4020-9b5b-e89e35a3dc52",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/healthy-choice/product/waferz-510-cart-og-kush-1g-i",
+      "name": "Waferz | 510 Cart | OG Kush | 1g (I)",
+      "brand": "Waferz",
+      "borough": "Manhattan",
+      "thc_pct": 82.66,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/20049ddf79100693ad1d4dbd1e140984",
+      "price_min": 30,
+      "price_was": 40,
+      "store_name": "Broadway Strains",
+      "store_slug": "healthy-choice",
+      "strain_type": "Indica",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "1b039474-3cb4-4ed2-a611-b10191e89376",
+      "pct": 22,
+      "url": "https://dutchie.com/dispensary/grow-together-brooklyn/product/stiiizy-2pk-1g-pods-ny-diesel-sativa",
+      "name": "STIIIZY - 2PK 1G Pods - NY Diesel - Sativa",
+      "brand": "STIIIZY",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1a43d811b5ac2b432453120d96fc444f",
+      "price_min": 61.52,
+      "price_was": 79,
+      "store_name": "Grow Together - Brooklyn",
+      "store_slug": "grow-together-brooklyn",
+      "strain_type": "Sativa",
+      "neighborhood": "Coney Island"
+     }
+    ],
+    "label": "Vapes",
+    "shops": 39,
+    "by_cat": {
+     "vaporizers": 711
+    },
+    "avg_pct": 24,
+    "max_pct": 54,
+    "min_price": 15.2,
+    "top_shops": [
+     {
+      "n": 144,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 142,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 57,
+      "name": "Be. - Brooklyn",
+      "slug": "be-brooklyn-ny"
+     },
+     {
+      "n": 56,
+      "name": "Terp Bros - Astoria",
+      "slug": "terp-bros-astoria"
+     },
+     {
+      "n": 54,
+      "name": "Grow Together - Brooklyn",
+      "slug": "grow-together-brooklyn"
+     }
+    ],
+    "by_borough": {
+     "Queens": 92,
+     "Brooklyn": 505,
+     "Manhattan": 114
+    }
+   },
+   {
+    "n": 367,
+    "key": "edibles",
+    "kind": "category",
+    "items": [
+     {
+      "id": "920e364b-a0d5-428e-8f6c-3ad29eca919e",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/oc-dispensary/product/edible-gummies-camino-chews-forest-berry-thcv-cbc-10-5-5-100mg-10pk",
+      "name": "Edible Gummies | Camino | Chews Forest Berry - THCv CBC 10:5:5 | 100mg - 10pk",
+      "brand": "Kiva",
+      "borough": "Brooklyn",
+      "thc_pct": 0.23,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3de5ac1943a9f759212d08155f8ecd99",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "OC Dispensary",
+      "store_slug": "oc-dispensary",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "f70ec710-b643-4a51-9cec-fb4f39c16b00",
+      "pct": 50,
+      "url": "https://cannadreams.nyc/menu/sundrift/sundrift-hard-candybutterscotch20pk-100mg",
+      "name": "SunDrift | Hard Candy | Butterscotch | 20pk 100MG",
+      "brand": "SunDrift",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://imgix.dispenseapp.com/55e6bc0c93d44d8a_4bcc5e94-a2c3-4d46-990b-76fb0e5a-ab285a2c-53c2-4e9a-a9ed-e1a1535842d5.jpg",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "Cannadreams",
+      "store_slug": "cannadreams",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "d0a997ff-4204-4434-b383-64355c423b6f",
+      "pct": 44,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/hashables-tropical-typhoon-hash-infused-edible-20pk",
+      "name": "Hashables - Tropical Typhoon - Hash Infused Edible - 20PK",
+      "brand": "Hashtag Honey",
+      "borough": "Queens",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/Edibles.jpg",
+      "price_min": 15.12,
+      "price_was": 27.12,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": null,
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "3e04eb60-6949-4376-875d-a4cad0582da9",
+      "pct": 38,
+      "url": "https://happymunkey.com/shop/dyckman/products/nama-512502/edibles/nama-edibles-gummies-relax-plus-20pk-100mg-6081239",
+      "name": "nama | Edibles | Gummies | Relax Plus | 20pk 100mg",
+      "brand": "Nama",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2025-08-19-134607-ec28c39d-7d15-4883-b55e-0bd943bc045e.png",
+      "price_min": 20,
+      "price_was": 32,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Relax Plus",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "589b4eda-53d2-473b-8b07-f967cb6ac863",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/eaton-botanicals-golden-ticket-cinnamon-cacao-100mg-live-rosin-gummies-hybrid",
+      "name": "Eaton Botanicals | Golden Ticket - Cinnamon Cacao | 100mg Live Rosin Gummies | Hybrid",
+      "brand": "Eaton Botanicals",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/da2072409c5e0f9d98552ce96368f840",
+      "price_min": 24.82,
+      "price_was": 38.42,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "bea9d457-86a6-42ce-a525-bf877cb7b873",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/cannabals-cones-pumpkin-spice-100mg",
+      "name": "Cannabals | Cones | Pumpkin Spice | 100mg",
+      "brand": "Cannabals",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/41cf286bf2dd373d00e19e464d3f641e",
+      "price_min": 19.38,
+      "price_was": 30,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "840fed29-5a1f-4614-98e5-b81c97d1f3c3",
+      "pct": 32,
+      "url": "https://dutchie.com/dispensary/sunset-cannabis-club/product/gr-n-1-1-blackberry-mega-pearl-sleepy-indica-cbn-thc-100mg",
+      "name": "Grön 1:1 Blackberry Mega Pearl - Sleepy Indica - CBN/THC - 100MG",
+      "brand": "MEGA GRON",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3e5a0e36429f385880f203283c8862ad",
+      "price_min": 12.58,
+      "price_was": 18.58,
+      "store_name": "Sunset Cannabis Co",
+      "store_slug": "sunset-cannabis-club",
+      "strain_type": "Indica",
+      "neighborhood": "Sunset Park"
+     },
+     {
+      "id": "2ce35cf3-83b2-4901-9ece-fb53bccab0e1",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/be-brooklyn-ny/product/hicolor-max-chews-black-currant-50mg-x-10ct",
+      "name": "HiColor Max Chews Black Currant 50mg x 10ct",
+      "brand": "HiCOLOR",
+      "borough": "Brooklyn",
+      "thc_pct": 85.88,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/9caae01dc897d445641058603c758ef9",
+      "price_min": 52.49,
+      "price_was": 75,
+      "store_name": "Be. - Brooklyn",
+      "store_slug": "be-brooklyn-ny",
+      "strain_type": "Hybrid",
+      "neighborhood": "Park Slope"
+     },
+     {
+      "id": "62c4589e-6165-402a-aa92-0549f1255944",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/banana-split-rosin-gummies-10pk",
+      "name": "Banana Split Rosin Gummies - 10pk",
+      "brand": "Off Hours",
+      "borough": "Queens",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a2f4d7fa330217954f8e932c94981156",
+      "price_min": 26.63,
+      "price_was": 38.05,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "b5c7d1fa-6487-41fa-bca6-2a14c229fc71",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/green-street-brooklyn/product/fixer-upper-mango-ginger-5mg-89593",
+      "name": "Fixer Upper | Mango Ginger 5mg",
+      "brand": "Eaton Botanicals",
+      "borough": "Brooklyn",
+      "thc_pct": 0.08,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/5c4216179b28393cc454e152ebe84e95",
+      "price_min": 25.2,
+      "price_was": 36,
+      "store_name": "Greene Street - Brooklyn",
+      "store_slug": "green-street-brooklyn",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "6484e6a2-9f2e-4ec0-bb61-12e8ecff5b91",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/jasmine-peach-gummies-10pk-100mg",
+      "name": "Jasmine Peach | Gummies | 10pk | 100mg",
+      "brand": "Chew & Chill",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/ec946bd8a2aa3458f1f37a1fe6a45808",
+      "price_min": 18.9,
+      "price_was": 27,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "7e5575b5-93f6-4880-aed7-5ddaf3a821fc",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/lighthouse-cannabis-dispensary/product/cannabals-live-resin-gummies-pineapple-passionfruit-hybrid-10x10mg",
+      "name": "Cannabals Live Resin Gummies Pineapple Passionfruit (Hybrid)(10x10mg)",
+      "brand": "Cannabals",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6cc2497639ecd52c07cfb3242edff5e3",
+      "price_min": 17.35,
+      "price_was": 24.78,
+      "store_name": "Lighthouse Cannabis - Dispensary",
+      "store_slug": "lighthouse-cannabis-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "SoHo"
+     },
+     {
+      "id": "1dadb3cc-e3f6-4d46-b2bb-e3031ba0af6f",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/good-company/product/nanticoke-sleep-blueberry-10-pack-gummies-100mg",
+      "name": "Nanticoke | Sleep | Blueberry | 10 Pack Gummies | 100mg",
+      "brand": "Nanticoke",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/8c2b80c586af5e4fe87ebd9b22dd2538",
+      "price_min": 16.1,
+      "price_was": 23,
+      "store_name": "Good Company",
+      "store_slug": "good-company",
+      "strain_type": null,
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "cb77a58a-3856-4ff8-82fb-6689da511230",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/dizzpensary/product/blueberry-haze-1-1-1-thc-cbd-cbn-20pk-gummies-100mg",
+      "name": "'Blueberry Haze' | 1:1:1 THC:CBD:CBN 20pk Gummies | 100MG",
+      "brand": "REMZzz",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c7cf0cc831f4a138ec9a2d2b0b2ab314",
+      "price_min": 15.4,
+      "price_was": 22,
+      "store_name": "The Garden Club",
+      "store_slug": "dizzpensary",
+      "strain_type": "Indica",
+      "neighborhood": "Brooklyn Heights & Downtown"
+     },
+     {
+      "id": "cae8192a-1be0-44ba-8d59-8ceef3e63421",
+      "pct": 29,
+      "url": "https://dutchie.com/dispensary/ny-canna-co-5th-ave/product/huckleberry-hybrid-enhanced-gummies-78891",
+      "name": "Huckleberry Hybrid Enhanced Gummies",
+      "brand": "Wyld",
+      "borough": "Manhattan",
+      "thc_pct": 0.23,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/758c6baac35db6f49f4e4d2f3a25a2eb",
+      "price_min": 24,
+      "price_was": 34,
+      "store_name": "NY Canna Co - 5th Ave",
+      "store_slug": "ny-canna-co-5th-ave",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "6e37954c-ce3d-4b5d-a1ee-36e361273f27",
+      "pct": 29,
+      "url": "https://dutchie.com/dispensary/mad-ny-1/product/finca-arriba-pina-uplift-gummy-100mg-s",
+      "name": "Finca Arriba Pina Uplift Gummy 100mg (S)",
+      "brand": "FINCA",
+      "borough": "Manhattan",
+      "thc_pct": 0.17,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1fe5e53b564dea648934d31c9a99e018",
+      "price_min": 20,
+      "price_was": 28,
+      "store_name": "TRU Cannabis West Harlem",
+      "store_slug": "mad-ny-1",
+      "strain_type": "Sativa",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "6c57409a-6a83-461e-9d35-3797fab63edc",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/green-room-dispensary/product/beezy-beez-cosmic-brownies-50mg",
+      "name": "Beezy Beez | Cosmic Brownies | 50mg",
+      "brand": "Beezy Beez",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a60c11992ee205102b2d03cfffd655e9",
+      "price_min": 11.75,
+      "price_was": 16,
+      "store_name": "Green Room - NY",
+      "store_slug": "green-room-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "3b607028-3c68-4ece-b82a-f9d2c2442785",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/mighty-lucky/product/daytime-chews-1-1-1-adaptogens-100mg",
+      "name": "Daytime Chews 1:1:1 + Adaptogens | 100mg",
+      "brand": "Foy",
+      "borough": "Manhattan",
+      "thc_pct": 0.11,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c52af11daf8e4eb7b3ac73d4355e1fa2",
+      "price_min": 23.73,
+      "price_was": 31.64,
+      "store_name": "Mighty Lucky",
+      "store_slug": "mighty-lucky",
+      "strain_type": "Sativa",
+      "neighborhood": "Chinatown & LES"
+     },
+     {
+      "id": "9925d936-9014-4919-a26d-b894fff6a637",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/cannaisseur/product/cannabals-caramel-espresso-milk-chocolate-hybrid-cones-100mg",
+      "name": "Cannabals | Caramel Espresso Milk Chocolate | Hybrid | Cones | 100mg",
+      "brand": "Cannabals",
+      "borough": "Manhattan",
+      "thc_pct": 0.08,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/583a19ea3f9168fcb2aa45829a29a01c",
+      "price_min": 22.5,
+      "price_was": 30,
+      "store_name": "Poppin",
+      "store_slug": "cannaisseur",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "62417c41-f2a5-4e80-8076-121c81028b92",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-jungle/product/sleep-nighttime-chews-with-organic-adaptogens-1-1-1-thc-cbd-cbn-100mg-20-pck-96512",
+      "name": "Sleep/Nighttime Chews with Organic Adaptogens 1:1:1 THC/CBD/CBN - 100mg, 20 pck",
+      "brand": "Foy",
+      "borough": "Queens",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/0726afe38f6d8f0e27131733b76dfe1f",
+      "price_min": 21,
+      "price_was": 28,
+      "store_name": "Cannavita",
+      "store_slug": "green-jungle",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "496be76a-77ef-4e81-8817-072fc0311b66",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-genius-nyc/product/multi-serving-birthday-cake-cookie-100mg",
+      "name": "Multi-Serving | Birthday Cake Cookie | 100mg",
+      "brand": "Peculiar Pastries",
+      "borough": "Manhattan",
+      "thc_pct": 0.23,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/4a708689cd88700282772ddd6ae0a7e3",
+      "price_min": 17.92,
+      "price_was": 23.89,
+      "store_name": "Green Genius NYC",
+      "store_slug": "green-genius-nyc",
+      "strain_type": "Hybrid",
+      "neighborhood": "Gramercy & Union Square"
+     },
+     {
+      "id": "46c7318e-70b8-42b2-bcb2-e0af57248518",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/brooklyn-greenpoint-ny/product/cheech-and-chong-chonged-mixed-berry-gummies-100mg",
+      "name": "Cheech and Chong | Chonged Mixed Berry Gummies | 100mg",
+      "brand": "Cheech and Chong",
+      "borough": "Brooklyn",
+      "thc_pct": 0.25,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/81c349be41fcde3055a2c592a240ba3d",
+      "price_min": 12,
+      "price_was": 16,
+      "store_name": "Milligrams Brooklyn NY",
+      "store_slug": "brooklyn-greenpoint-ny",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Greenpoint"
+     },
+     {
+      "id": "cfd43435-0ec7-4a1c-9860-a50eb753678d",
+      "pct": 22,
+      "url": "https://dutchie.com/dispensary/grow-together-brooklyn/product/stiiizy-10pk-gummies-fruit-punch-splash-hybrid",
+      "name": "Stiiizy - 10pk Gummies - Fruit Punch Splash - Hybrid",
+      "brand": "STIIIZY",
+      "borough": "Brooklyn",
+      "thc_pct": 0.38,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7fd2c9ce0f76911a63f3e8282811c23a",
+      "price_min": 22,
+      "price_was": 28.25,
+      "store_name": "Grow Together - Brooklyn",
+      "store_slug": "grow-together-brooklyn",
+      "strain_type": "Hybrid",
+      "neighborhood": "Coney Island"
+     },
+     {
+      "id": "fd010861-974e-444d-8f1d-2e1c5722ebc2",
+      "pct": 21,
+      "url": "https://dutchie.com/dispensary/stash-master/product/jaunty-sour-watermelon-gummies-2-1-cbd-thc-100mg-10pk",
+      "name": "Jaunty | Sour Watermelon Gummies | 2:1 | CBD:THC | 100mg | 10pk",
+      "brand": "Jaunty",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/54082c50ad60bcdd944d3b3a1dd70d82",
+      "price_min": 11,
+      "price_was": 14,
+      "store_name": "Stash Master",
+      "store_slug": "stash-master",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bushwick"
+     }
+    ],
+    "label": "Edibles",
+    "shops": 38,
+    "by_cat": {
+     "edibles": 367
+    },
+    "avg_pct": 24,
+    "max_pct": 50,
+    "min_price": 5.84,
+    "top_shops": [
+     {
+      "n": 89,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 49,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 25,
+      "name": "Be. - Brooklyn",
+      "slug": "be-brooklyn-ny"
+     },
+     {
+      "n": 25,
+      "name": "Sunset Cannabis Co",
+      "slug": "sunset-cannabis-club"
+     },
+     {
+      "n": 20,
+      "name": "Terp Bros - Astoria",
+      "slug": "terp-bros-astoria"
+     }
+    ],
+    "by_borough": {
+     "Queens": 22,
+     "Brooklyn": 253,
+     "Manhattan": 92
+    }
+   },
+   {
+    "n": 95,
+    "key": "concentrates",
+    "kind": "category",
+    "items": [
+     {
+      "id": "689c7589-13ae-44f4-a430-16854c1d251b",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/case-management/product/mfny-intimacy-oil-massage-oil-all-night-affair-60ml",
+      "name": "MFNY | Intimacy Oil | Massage Oil | All NIght Affair | 60Ml",
+      "brand": "MFNY",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/2afbc6d8b46dae5a8c0eeda2a8147e79",
+      "price_min": 25.5,
+      "price_was": 51,
+      "store_name": "Quality Control NY",
+      "store_slug": "case-management",
+      "strain_type": "Sativa",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "4dcf8738-601e-4350-a68a-67d7c4c4e748",
+      "pct": 35,
+      "url": "https://happymunkey.com/shop/dyckman/products/ny-honey-346239/concentrates/ny-honey-concentrates-badder-live-resin-sugar-banana-og-1g-8539447",
+      "name": "NY Honey | Concentrates | Badder | Live Resin Sugar | Banana OG | 1g",
+      "brand": "NY Honey",
+      "borough": "Manhattan",
+      "thc_pct": 70.24,
+      "category": "concentrates",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-07-06-191559-28a248af-df27-48be-8386-606a69eed231.jpg",
+      "price_min": 35.75,
+      "price_was": 55,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "f9f514e6-659e-4170-b31e-a7f14e155b24",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/ny-canna-co-5th-ave/product/olio-jelly-roller-1g-cold-cure-live-rosin",
+      "name": "Olio - Jelly Roller - 1G Cold Cure Live Rosin",
+      "brand": "Olio",
+      "borough": "Manhattan",
+      "thc_pct": 60.71,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/dd7de371ca118e74f552bfdce9d7f611",
+      "price_min": 81.9,
+      "price_was": 117,
+      "store_name": "NY Canna Co - 5th Ave",
+      "store_slug": "ny-canna-co-5th-ave",
+      "strain_type": null,
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "bc7ad320-0aa1-447b-b9ba-5ec4c0ad3d15",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-thc-shop-ny-86th-st/product/trout-co-super-funk-private-reserve-live-rosin-jar-1g",
+      "name": "Trout & Co. | Super Funk Private Reserve | Live Rosin Jar | 1g",
+      "brand": "Trout & Co",
+      "borough": "Brooklyn",
+      "thc_pct": 77.53,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/2b0fad4c725250c57a105a2178cf01ee",
+      "price_min": 61.6,
+      "price_was": 88,
+      "store_name": "The THC Shop NY - Brooklyn",
+      "store_slug": "the-thc-shop-ny-86th-st",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "75ee6a9b-2443-44c0-a2df-6da3586a55a7",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/platinum-kush-breath-cold-cure-live-rosin-1g",
+      "name": "Platinum Kush Breath | Cold Cure Live Rosin | 1g",
+      "brand": "urbanXtracts",
+      "borough": "Manhattan",
+      "thc_pct": 60.55,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/00b7a76fe49bb06200d1744a69e0bd03",
+      "price_min": 49,
+      "price_was": 70,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "1b14eedd-e7da-4b29-ba39-11e8362742e7",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/hash-burger-live-resin-badder-1g-54562",
+      "name": "Hash Burger Live Resin Badder | 1g",
+      "brand": "MFNY",
+      "borough": "Brooklyn",
+      "thc_pct": 69.06,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a599d52657131777a3ff322d61ec246c",
+      "price_min": 38.5,
+      "price_was": 55,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Indica",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "13c699ce-c536-416d-980a-4cff21d8730b",
+      "pct": 29,
+      "url": "https://dutchie.com/dispensary/organic-relief-leaf/product/rythm-afternoon-delight-4-tier-2-solventless-live-rosin-concentrate",
+      "name": "Rythm | Afternoon Delight #4 Tier 2- [Solventless Live Rosin] | Concentrate",
+      "brand": "RYTHM",
+      "borough": "Manhattan",
+      "thc_pct": 72.35,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c32c95b39f8fb63851a4928ffb797bb2",
+      "price_min": 59.75,
+      "price_was": 84.75,
+      "store_name": "Urban Leaf",
+      "store_slug": "organic-relief-leaf",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "53738894-4937-4e0d-a46e-e83eda6654d5",
+      "pct": 29,
+      "url": "https://dutchie.com/dispensary/mad-ny-1/product/hepworth-sugar-durban-poison-x-cherry-tart-s-36350",
+      "name": "Hepworth Sugar Durban Poison x Cherry Tart (S)",
+      "brand": "Hepworth",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/99ec727bf0fa226e42959529bd18b694",
+      "price_min": 50,
+      "price_was": 70,
+      "store_name": "TRU Cannabis West Harlem",
+      "store_slug": "mad-ny-1",
+      "strain_type": "Sativa",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "56007d30-b9bd-4fa0-8a58-2fd0d5ad74fc",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/alchemy-pure-limited-edition-1g-live-rosin-jar-bombay",
+      "name": "Alchemy Pure | Limited Edition | 1g Live Rosin Jar | Bombay",
+      "brand": "Alchemy Pure",
+      "borough": "Brooklyn",
+      "thc_pct": 75.41,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d129b996fd3aae997f95c6287dd129a8",
+      "price_min": 61.7,
+      "price_was": 84,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Indica",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "44a84ead-cc3c-4780-8c3b-13b45e59f947",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/cannabis-kingdom/product/umamii-chile-azul-2g-live-rosin-hybrid",
+      "name": "UMAMII - CHILE AZUL - 2G LIVE ROSIN - HYBRID",
+      "brand": "Umamii",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/e7e8da3e8d89c77ea165dc706e3c562b",
+      "price_min": 88,
+      "price_was": 110,
+      "store_name": "Grass Station Cannabis Dispensary",
+      "store_slug": "cannabis-kingdom",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "5fba11bb-96a9-4ac3-85c6-62d513007a70",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/indoor-treez-fashion-avenue/product/rosin-papaya-cake-1-g",
+      "name": "Rosin | Papaya Cake | 1 g",
+      "brand": "American Hash Makers",
+      "borough": "Manhattan",
+      "thc_pct": 66.99,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/2612d45e507392698bf83699564dc27c",
+      "price_min": 65.6,
+      "price_was": 82,
+      "store_name": "Indoor Treez Fashion Avenue",
+      "store_slug": "indoor-treez-fashion-avenue",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "0aadcaac-43dc-44ef-a8a5-5e6123d2510f",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/alchemy-pure-bombay-limited-edition-live-rosin-indica-1g",
+      "name": "Alchemy Pure | Bombay | Limited Edition Live Rosin | Indica | 1g",
+      "brand": "Alchemy Pure",
+      "borough": "Brooklyn",
+      "thc_pct": 75.41,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a73a29c719df61bdebb9e93ca62f3535",
+      "price_min": 60,
+      "price_was": 75,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "12c4ab96-2eb9-4f04-895a-c6519d1a58b3",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/sunset-cannabis-club/product/donut-trip-solventless-concentrates-tier-2-hybrid-1g-64990",
+      "name": "Donut Trip | Solventless Concentrates Tier 2 | Hybrid | 1g",
+      "brand": "RYTHM",
+      "borough": "Brooklyn",
+      "thc_pct": 0,
+      "category": "concentrates",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/c32c95b39f8fb63851a4928ffb797bb2",
+      "price_min": 60.22,
+      "price_was": 75.22,
+      "store_name": "Sunset Cannabis Co",
+      "store_slug": "sunset-cannabis-club",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sunset Park"
+     },
+     {
+      "id": "6a991083-1c20-4e1a-93d4-6116e22b3bee",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/green-room-dispensary/product/new-york-honey-gg4-live-resin-badder-1g",
+      "name": "New York Honey | GG4 | Live Resin Badder | 1g",
+      "brand": "New York Honey",
+      "borough": "Brooklyn",
+      "thc_pct": 62.1,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/80fae980ceef2009951838ae6ba390d9",
+      "price_min": 48,
+      "price_was": 60,
+      "store_name": "Green Room - NY",
+      "store_slug": "green-room-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "199e8d41-5d49-4d58-8901-8fd4a7b654df",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/good-company/product/chemdog-live-resin-badder-1g-61233",
+      "name": "ChemDog Live Resin Badder | 1g",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 76.04,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/5edb393213af64ca2b2607c699d6fc3e",
+      "price_min": 46.2,
+      "price_was": 57.75,
+      "store_name": "Good Company",
+      "store_slug": "good-company",
+      "strain_type": "Indica",
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "7496968c-d3e1-401f-bac0-bc95ce945126",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/dominica62/product/greens-roadhouse-stash-hash",
+      "name": "Greens Roadhouse - Stash Hash",
+      "brand": "Greens Roadhouse",
+      "borough": "Queens",
+      "thc_pct": 63.91,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/cd27551b7b79fd7d8f419fca9cd0c471",
+      "price_min": 45.2,
+      "price_was": 56.5,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Hybrid",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "36523614-2891-463b-9148-813f3cae8159",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/dankley-manhattan/product/blueberry-2-0-live-resin-badder-1g-88789",
+      "name": "Blueberry 2.0 Live Resin Badder | 1g",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 79.7,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/df5cb48695621cd0f01d1bbfbf3a39b6",
+      "price_min": 44,
+      "price_was": 55,
+      "store_name": "Dankley",
+      "store_slug": "dankley-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "FiDi"
+     },
+     {
+      "id": "ddeea44c-f9e7-42af-ae2b-5a414072f22c",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/healthy-choice/product/jetpacks-guava-punch-badder-1g-i",
+      "name": "Jetpacks | Guava Punch | Badder | 1g (I)",
+      "brand": "Jetpacks",
+      "borough": "Manhattan",
+      "thc_pct": 70.92,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/fea36f7f9ce3d2d1183eaa445ae8cd79",
+      "price_min": 40,
+      "price_was": 50,
+      "store_name": "Broadway Strains",
+      "store_slug": "healthy-choice",
+      "strain_type": "Indica",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "2257f7b2-ef68-4379-b3fa-4558190af031",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/smelly-nelly-queens/product/ithaca-organics-white-truffle-bubble-hash-1g",
+      "name": "Ithaca Organics White Truffle Bubble Hash 1g",
+      "brand": "Ithaca Organics Cannabis Co",
+      "borough": "Manhattan",
+      "thc_pct": 79,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/19d65d6eb329fd42564a5b82af075071",
+      "price_min": 32.71,
+      "price_was": 40.71,
+      "store_name": "The Flowery - Chinatown",
+      "store_slug": "smelly-nelly-queens",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Chinatown & LES"
+     },
+     {
+      "id": "b0afa02e-1af7-4e89-81b2-06d5afe45d5f",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/hybrid-nyc/product/dry-sift-hash-garlic-spuds",
+      "name": "Dry Sift Hash GARLIC SPUDS",
+      "brand": "Mokotoke",
+      "borough": "Brooklyn",
+      "thc_pct": 70.24,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3063a4da27fe86c6b35840da8bdd3eaa",
+      "price_min": 24,
+      "price_was": 30,
+      "store_name": "Gotham - Domino",
+      "store_slug": "hybrid-nyc",
+      "strain_type": "Hybrid",
+      "neighborhood": "Williamsburg"
+     },
+     {
+      "id": "f88e196e-7117-499c-ae02-617815e1ec41",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/ny-canna-co-5th-ave/product/olio-pump-up-the-jam-1g-cold-cure-live-rosin",
+      "name": "Olio - Pump up the Jam - 1G Cold Cure Live Rosin",
+      "brand": "Olio",
+      "borough": "Manhattan",
+      "thc_pct": 66.34,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/dd7de371ca118e74f552bfdce9d7f611",
+      "price_min": 81.9,
+      "price_was": 117,
+      "store_name": "NY Canna Co - 5th Ave",
+      "store_slug": "ny-canna-co-5th-ave",
+      "strain_type": null,
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "2d18824e-e288-4268-8c48-a0d892a50784",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-thc-shop-ny-86th-st/product/umamii-gmo-private-reserve-live-rosin-jar-1g",
+      "name": "Umamii | GMO Private Reserve | Live Rosin Jar | 1g",
+      "brand": "Umamii",
+      "borough": "Brooklyn",
+      "thc_pct": 73.2,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/31969be1d6003e76bc20f51b2af61275",
+      "price_min": 52.5,
+      "price_was": 75,
+      "store_name": "The THC Shop NY - Brooklyn",
+      "store_slug": "the-thc-shop-ny-86th-st",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "43b832af-df3f-408b-9a3f-6bbf2cd303fa",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/oishii-4-live-resin-badder-1g-59984",
+      "name": "Oishii #4 Live Resin Badder | 1g",
+      "brand": "MFNY",
+      "borough": "Brooklyn",
+      "thc_pct": 54.16,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/5fb4ada7d39884c0126c95eb30fce5fb",
+      "price_min": 38.5,
+      "price_was": 55,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Indica",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "8909d112-be68-4ad9-b338-96d94e743610",
+      "pct": 29,
+      "url": "https://dutchie.com/dispensary/organic-relief-leaf/product/rythm-garlic-drip-tier-2-solventless-live-rosin-concentrate",
+      "name": "Rythm | Garlic Drip Tier 2- [Solventless Live Rosin] | Concentrate",
+      "brand": "RYTHM",
+      "borough": "Manhattan",
+      "thc_pct": 75.64,
+      "category": "concentrates",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c32c95b39f8fb63851a4928ffb797bb2",
+      "price_min": 59.75,
+      "price_was": 84.75,
+      "store_name": "Urban Leaf",
+      "store_slug": "organic-relief-leaf",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Midtown"
+     }
+    ],
+    "label": "Concentrates",
+    "shops": 22,
+    "by_cat": {
+     "concentrates": 95
+    },
+    "avg_pct": 25,
+    "max_pct": 50,
+    "min_price": 24,
+    "top_shops": [
+     {
+      "n": 26,
+      "name": "NY Canna Co - 5th Ave",
+      "slug": "ny-canna-co-5th-ave"
+     },
+     {
+      "n": 16,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 10,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 8,
+      "name": "Twenty8gramz",
+      "slug": "twenty8gramz"
+     },
+     {
+      "n": 4,
+      "name": "Green Room - NY",
+      "slug": "green-room-dispensary"
+     }
+    ],
+    "by_borough": {
+     "Queens": 1,
+     "Brooklyn": 48,
+     "Manhattan": 46
+    }
+   },
+   {
+    "n": 18,
+    "key": "tinctures",
+    "kind": "category",
+    "items": [
+     {
+      "id": "6b713a01-2609-4986-92ec-607477c650f5",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/head-heal-max-strength-tincture-1000mg-thc",
+      "name": "Head & Heal | Max Strength Tincture | 1000mg THC",
+      "brand": "Head & Heal",
+      "borough": "Manhattan",
+      "thc_pct": 69.84,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/70a297b6a35f4e55c295158b1996b140",
+      "price_min": 84.68,
+      "price_was": 131.08,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "4ad52b20-a674-45e1-858d-f8ce3c2bef24",
+      "pct": 27,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/green-revolution-tincture-deep-sleep-5-1-thc-200mg-cbn",
+      "name": "Green Revolution | Tincture | Deep Sleep (5:1) THC 200mg CBN",
+      "brand": "Green Revolution",
+      "borough": "Queens",
+      "thc_pct": 0,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/tincture-stock-2-v1.jpg",
+      "price_min": 41.5,
+      "price_was": 56.5,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": "THC",
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "09492967-85f9-48c0-a6eb-b91095847e8c",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/sleep-releaf-1-1-1-cbd-thc-cbn-tincture-30ml",
+      "name": "Sleep Releaf - 1:1:1 CBD:THC:CBN Tincture - 30ml",
+      "brand": "Papa & Barkley",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/9a7f2cfda0b013eb0cc7a8446c1e4839",
+      "price_min": 72,
+      "price_was": 90,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "ea0ef568-ed97-48d2-bc49-9ff75febdd61",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/cannabis-kingdom/product/veterans-choice-creations-high-octane-tincture",
+      "name": "VETERANS CHOICE CREATIONS - HIGH OCTANE - TINCTURE",
+      "brand": "VETERAN CHOICE CREATIONS",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a5df31f568bd815f93d9ceb48f4ce26f",
+      "price_min": 48,
+      "price_was": 60,
+      "store_name": "Grass Station Cannabis Dispensary",
+      "store_slug": "cannabis-kingdom",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "1b87fcf9-c233-4e06-9b65-f196bb4bf439",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/dankley-manhattan/product/chemdog-live-rosin-tincture-15ml-59715",
+      "name": "Chemdog Live Rosin Tincture | 15mL",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 0,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/d9d4860e150d570d9f3c06ce25bb7f2b",
+      "price_min": 40,
+      "price_was": 50,
+      "store_name": "Dankley",
+      "store_slug": "dankley-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "FiDi"
+     },
+     {
+      "id": "860736ed-c2b1-40f2-a3bb-cc1a5457b35e",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/head-heal-sleep-tincture",
+      "name": "Head & Heal | Sleep Tincture",
+      "brand": "Head & Heal",
+      "borough": "Manhattan",
+      "thc_pct": 1.06,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/9ee4552e48eae9bd7a05f18751d55283",
+      "price_min": 51.1,
+      "price_was": 79.1,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Indica",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "66ee63c3-78e5-4d42-abad-c4b3fe6935a3",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/harney-brothers-just-thc-tincture-1000mg-thc-30ml",
+      "name": "Harney Brothers | Just THC Tincture | 1000mg THC | 30ml",
+      "brand": "Harney Brothers Cannabis",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/4360077034d18ffdea823927c695d0b4",
+      "price_min": 48,
+      "price_was": 60,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "THC",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "6bd1c566-b3d1-4d96-a526-3941d32a1a38",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/cannabis-kingdom/product/belafonte-banana-live-resin-tincture-15ml",
+      "name": "\"Belafonte\" Banana Live Resin Tincture | 15mL",
+      "brand": "MFNY",
+      "borough": "Brooklyn",
+      "thc_pct": 0,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/326de9ab510b69174800af40a6c30b70",
+      "price_min": 40,
+      "price_was": 50,
+      "store_name": "Grass Station Cannabis Dispensary",
+      "store_slug": "cannabis-kingdom",
+      "strain_type": "Sativa",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "1b50f789-a62d-47d5-b22e-4c1d29c775ba",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/dankley-manhattan/product/mfny-live-resin-tincture-the-belafonte-15ml",
+      "name": "MFNY | Live Resin Tincture | The Belafonte | 15ml",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 2.83,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/326de9ab510b69174800af40a6c30b70",
+      "price_min": 38.4,
+      "price_was": 48,
+      "store_name": "Dankley",
+      "store_slug": "dankley-manhattan",
+      "strain_type": "Sativa",
+      "neighborhood": "FiDi"
+     },
+     {
+      "id": "3969e08c-655e-4528-a14f-7d8c6afbae64",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/high-dose-drops-10mg-thc-100-servings",
+      "name": "High Dose Drops | 10mg THC | 100 Servings",
+      "brand": "Ayrloom",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/572cbd7850a2522b6a86af049d667161",
+      "price_min": 48,
+      "price_was": 60,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "66e5e1ba-e2ba-4f8d-a3af-21c190ebd12f",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/cannabis-kingdom/product/ayrloom-beverage-enhancer-300mg-thc-30033",
+      "name": "ayrloom | Beverage Enhancer | 300mg THC",
+      "brand": "Ayrloom",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7e1b8a51778a1db8ac186c4c5442f3e2",
+      "price_min": 40,
+      "price_was": 50,
+      "store_name": "Grass Station Cannabis Dispensary",
+      "store_slug": "cannabis-kingdom",
+      "strain_type": "Hybrid",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "000d3965-4b1e-49df-a155-c9877f3c74e9",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/dankley-manhattan/product/turbo-blueberry-live-resin-tincture-15ml-15635",
+      "name": "Turbo Blueberry Live Resin Tincture | 15mL",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 0,
+      "category": "tinctures",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/28099f299ff59a8b716bf992f6de187c",
+      "price_min": 38.4,
+      "price_was": 48,
+      "store_name": "Dankley",
+      "store_slug": "dankley-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "FiDi"
+     }
+    ],
+    "label": "Tinctures",
+    "shops": 5,
+    "by_cat": {
+     "tinctures": 18
+    },
+    "avg_pct": 22,
+    "max_pct": 35,
+    "min_price": 32,
+    "top_shops": [
+     {
+      "n": 6,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 5,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 4,
+      "name": "Dankley",
+      "slug": "dankley-manhattan"
+     },
+     {
+      "n": 2,
+      "name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "slug": "stoop"
+     },
+     {
+      "n": 1,
+      "name": "Weedside",
+      "slug": "kiki-buddz"
+     }
+    ],
+    "by_borough": {
+     "Queens": 1,
+     "Brooklyn": 11,
+     "Manhattan": 6
+    }
+   },
+   {
+    "n": 10,
+    "key": "topicals",
+    "kind": "category",
+    "items": [
+     {
+      "id": "14cc7a53-fa4a-4efb-876c-d16618f6b968",
+      "pct": 35,
+      "url": "https://happymunkey.com/shop/dyckman/products/ayrloom-346223/topicals/ayrloom-topicals-balm-revive-1000mg-6225370",
+      "name": "Ayrloom | Topicals | Balm - Revive | 1000mg",
+      "brand": "Ayrloom",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2025-09-05-191855-fbe12e76-cce0-451d-8e87-76992bc2f3e8.png",
+      "price_min": 35.75,
+      "price_was": 55,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "7457447d-e17e-41b6-8b09-0b245b0089a5",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/head-heal-lavender-lotion-1000mg",
+      "name": "Head & Heal | Lavender Lotion | 1000mg",
+      "brand": "Head & Heal",
+      "borough": "Manhattan",
+      "thc_pct": 2.19,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/b35fea0c65c470ccd77904150d3dd57d",
+      "price_min": 29.2,
+      "price_was": 45.2,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "76f9ec00-7eb1-4dbf-ac3c-06a011f16edb",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/brooklyn-greenpoint-ny/product/pure-bud-recovery-topical-1-1",
+      "name": "Pure Bud | Recovery Topical 1:1",
+      "brand": "Pure Bud",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/cb20a902e72593f8d13866d561ca7da6",
+      "price_min": 37.5,
+      "price_was": 50,
+      "store_name": "Milligrams Brooklyn NY",
+      "store_slug": "brooklyn-greenpoint-ny",
+      "strain_type": "1 to 1",
+      "neighborhood": "Greenpoint"
+     },
+     {
+      "id": "1dc188b1-f557-424e-bbab-c3c00dca3504",
+      "pct": 25,
+      "url": "https://dutchie.com/dispensary/green-genius-nyc/product/candy-rain-live-resin-intimacy-oil-60ml",
+      "name": "Candy Rain Live Resin Intimacy Oil | 60ml",
+      "brand": "MFNY",
+      "borough": "Manhattan",
+      "thc_pct": 0.83,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/8a9e8d226520cc38f324cefd77f24790",
+      "price_min": 19.91,
+      "price_was": 26.55,
+      "store_name": "Green Genius NYC",
+      "store_slug": "green-genius-nyc",
+      "strain_type": "Indica",
+      "neighborhood": "Gramercy & Union Square"
+     },
+     {
+      "id": "0f3f5603-f6a8-4cf5-a378-2bdb289b1a17",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/releaf-balm-3-1-cbd-thc-50ml",
+      "name": "Releaf Balm 3:1 CBD:THC 50ml",
+      "brand": "Papa & Barkley",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/dbf3623bc2b63a0678ac0a13db9fe0d1",
+      "price_min": 72,
+      "price_was": 90,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "547327dc-17bd-493d-87a8-7d9b2c9c834a",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/flowery/product/ayrloom-rescue-1-1-topical-1000mg-thc-1000mg-cbd",
+      "name": "ayrloom | Rescue 1:1 Topical | 1000MG THC : 1000MG CBD",
+      "brand": "Ayrloom",
+      "borough": "Brooklyn",
+      "thc_pct": 1.54,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/f78d13e23f9d8e733f215eb2c54bbd19",
+      "price_min": 44.75,
+      "price_was": 55.75,
+      "store_name": "The Flowery - Brooklyn",
+      "store_slug": "flowery",
+      "strain_type": "THC",
+      "neighborhood": "Williamsburg"
+     },
+     {
+      "id": "f5b81cb3-02a3-4a68-9ce6-dbef10f7087c",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/cannabis-kingdom/product/mfny-candy-live-resin-intimacy-oil",
+      "name": "MFNY - CANDY LIVE RESIN - INTIMACY OIL",
+      "brand": "MFNY",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/2afbc6d8b46dae5a8c0eeda2a8147e79",
+      "price_min": 20,
+      "price_was": 25,
+      "store_name": "Grass Station Cannabis Dispensary",
+      "store_slug": "cannabis-kingdom",
+      "strain_type": "Sativa",
+      "neighborhood": "Bensonhurst"
+     },
+     {
+      "id": "2409ca28-447e-484a-980e-a75f3dfa02fc",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/flowery/product/ayrloom-restore-1-1-topical-1000mg-thc-1000mg-cbd-55390",
+      "name": "ayrloom | Restore 1:1 Topical | 1000MG THC : 1000MG CBD",
+      "brand": "Ayrloom",
+      "borough": "Brooklyn",
+      "thc_pct": 21.72,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/a0837b9ada0ce8bd56624a1a2092280f",
+      "price_min": 44.75,
+      "price_was": 55.75,
+      "store_name": "The Flowery - Brooklyn",
+      "store_slug": "flowery",
+      "strain_type": "1 to 1",
+      "neighborhood": "Williamsburg"
+     },
+     {
+      "id": "11c4c4c3-4dca-4bc7-b570-f3a83acb62e5",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/thc-balm-rescue-2-3oz-tin",
+      "name": "THC Balm - Rescue 2.3oz Tin",
+      "brand": "Ayrloom",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/f78d13e23f9d8e733f215eb2c54bbd19",
+      "price_min": 44,
+      "price_was": 55,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "THC",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "94324d9b-33b8-43ff-9ab8-9f9c79636582",
+      "pct": 20,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/releaf-balm-1-3-cbd-thc-15ml",
+      "name": "Releaf Balm 1:3 CBD:THC 15ml",
+      "brand": "Papa & Barkley",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "topicals",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/006c0f9d47b6b5d6bfb28167b4c690c8",
+      "price_min": 24,
+      "price_was": 30,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Hybrid",
+      "neighborhood": "Clinton Hill"
+     }
+    ],
+    "label": "Topicals",
+    "shops": 7,
+    "by_cat": {
+     "topicals": 10
+    },
+    "avg_pct": 24,
+    "max_pct": 35,
+    "min_price": 19.91,
+    "top_shops": [
+     {
+      "n": 3,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 2,
+      "name": "The Flowery - Brooklyn",
+      "slug": "flowery"
+     },
+     {
+      "n": 1,
+      "name": "Milligrams Brooklyn NY",
+      "slug": "brooklyn-greenpoint-ny"
+     },
+     {
+      "n": 1,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 1,
+      "name": "Green Genius NYC",
+      "slug": "green-genius-nyc"
+     }
+    ],
+    "by_borough": {
+     "Brooklyn": 7,
+     "Manhattan": 3
+    }
+   },
+   {
+    "n": 684,
+    "key": "under-20",
+    "kind": "price",
+    "items": [
+     {
+      "id": "aa6bdd0d-9322-4f86-b7aa-a4c6cfe3c805",
+      "pct": 60,
+      "url": "https://happymunkey.com/shop/dyckman/products/b-noble-788022/pre-roll/b-noble-pre-roll-boogie-wuggie-2pk-2g-8736517",
+      "name": "B-Noble | Pre-roll | Boogie Wuggie | 2pk 2g",
+      "brand": "B Noble",
+      "borough": "Manhattan",
+      "thc_pct": 31.36,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2026-08-02-201257-8b8d31d1-f534-4392-8926-e46a1916b585.jpg",
+      "price_min": 11.2,
+      "price_was": 28,
+      "store_name": "Dyckman St",
+      "store_slug": "happy-munkey",
+      "strain_type": "Indica",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "b9d1e5be-4537-4d4d-bf8f-f07da3fe2ff1",
+      "pct": 54,
+      "url": "https://dutchie.com/dispensary/hii-3rd-ave/product/muha-meds-510-vape-cart-grandaddy-purp-i",
+      "name": "Muha Meds | 510 Vape Cart Grandaddy Purp (I)",
+      "brand": "Muha Meds",
+      "borough": "Brooklyn",
+      "thc_pct": 70.52,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7242f66fb7244be8fd205c5f4f727606",
+      "price_min": 17,
+      "price_was": 37,
+      "store_name": "Hii Bay Ridge",
+      "store_slug": "hii-3rd-ave",
+      "strain_type": "Indica",
+      "neighborhood": "Bay Ridge"
+     },
+     {
+      "id": "05194759-fb5c-414e-b391-b051fcb65bdb",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/puro-vita-retail/product/ruby-farms-rozay-doobies-pre-roll-7-count-3-5g",
+      "name": "Ruby Farms - Rozay - Doobies Pre-roll - 7 Count -3.5g",
+      "brand": "Ruby Farms",
+      "borough": "Brooklyn",
+      "thc_pct": 26.2,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/5c239445f19f5b4deadf606f0713b126",
+      "price_min": 19,
+      "price_was": 38,
+      "store_name": "Puro Vita - Retail",
+      "store_slug": "puro-vita-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Clinton Hill"
+     },
+     {
+      "id": "920e364b-a0d5-428e-8f6c-3ad29eca919e",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/oc-dispensary/product/edible-gummies-camino-chews-forest-berry-thcv-cbc-10-5-5-100mg-10pk",
+      "name": "Edible Gummies | Camino | Chews Forest Berry - THCv CBC 10:5:5 | 100mg - 10pk",
+      "brand": "Kiva",
+      "borough": "Brooklyn",
+      "thc_pct": 0.23,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3de5ac1943a9f759212d08155f8ecd99",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "OC Dispensary",
+      "store_slug": "oc-dispensary",
+      "strain_type": "Sativa-Hybrid",
+      "neighborhood": "Crown Heights"
+     },
+     {
+      "id": "b47577d0-3ece-43c7-ba0e-68c5b7c2f1d2",
+      "pct": 50,
+      "url": "https://dutchie.com/dispensary/case-management/product/joke-n-toke-infused-flower-moonrock-infused-breadrise-1-5g-sativa-thc-38-57",
+      "name": "Joke n Toke | Infused Flower | Moonrock Infused | Breadrise | 1.5g | Sativa | THC 38.57%",
+      "brand": "Joke n Toke",
+      "borough": "Brooklyn",
+      "thc_pct": 38.57,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/7ff0973cfca33d85a8cad4a1a5873486",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "Quality Control NY",
+      "store_slug": "case-management",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "f70ec710-b643-4a51-9cec-fb4f39c16b00",
+      "pct": 50,
+      "url": "https://cannadreams.nyc/menu/sundrift/sundrift-hard-candybutterscotch20pk-100mg",
+      "name": "SunDrift | Hard Candy | Butterscotch | 20pk 100MG",
+      "brand": "SunDrift",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://imgix.dispenseapp.com/55e6bc0c93d44d8a_4bcc5e94-a2c3-4d46-990b-76fb0e5a-ab285a2c-53c2-4e9a-a9ed-e1a1535842d5.jpg",
+      "price_min": 15,
+      "price_was": 30,
+      "store_name": "Cannadreams",
+      "store_slug": "cannadreams",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "d0a997ff-4204-4434-b383-64355c423b6f",
+      "pct": 44,
+      "url": "https://dutchie.com/dispensary/kiki-buddz/product/hashables-tropical-typhoon-hash-infused-edible-20pk",
+      "name": "Hashables - Tropical Typhoon - Hash Infused Edible - 20PK",
+      "brand": "Hashtag Honey",
+      "borough": "Queens",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/Edibles.jpg",
+      "price_min": 15.12,
+      "price_was": 27.12,
+      "store_name": "Weedside",
+      "store_slug": "kiki-buddz",
+      "strain_type": null,
+      "neighborhood": "Woodside"
+     },
+     {
+      "id": "e3f4076c-a1a0-41df-986d-50d709a9f901",
+      "pct": 44,
+      "url": "https://dutchie.com/dispensary/stash-master/product/5boro-hood-candyz-7g",
+      "name": "5Boro - Hood Candyz - .7g",
+      "brand": "5boro",
+      "borough": "Brooklyn",
+      "thc_pct": 24.05,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c507ec8ff9451b38482d41041cf3bb59",
+      "price_min": 5,
+      "price_was": 9,
+      "store_name": "Stash Master",
+      "store_slug": "stash-master",
+      "strain_type": "Indica-Hybrid",
+      "neighborhood": "Bushwick"
+     },
+     {
+      "id": "042bf813-1f45-46a2-b77c-412a90bd7914",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/healthy-choice/product/fortune-cookie-3-5g-flower-86611",
+      "name": "Fortune Cookie │3.5g Flower",
+      "brand": "LEAL",
+      "borough": "Manhattan",
+      "thc_pct": 26.71,
+      "category": "flower",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/1f749064b12e6f7f32a5a8d1cd472051",
+      "price_min": 15,
+      "price_was": 25,
+      "store_name": "Broadway Strains",
+      "store_slug": "healthy-choice",
+      "strain_type": "Hybrid",
+      "neighborhood": "Harlem & Washington Heights"
+     },
+     {
+      "id": "3f682ee6-898d-4d5f-9324-fd965afdb455",
+      "pct": 40,
+      "url": "https://dutchie.com/dispensary/terp-bros-astoria/product/blue-dream-40-s-infused-pre-roll-1g-41453",
+      "name": "Blue Dream 40's Infused Pre-Roll | 1g",
+      "brand": "STIIIZY",
+      "borough": "Queens",
+      "thc_pct": 36.97,
+      "category": "pre-rolls",
+      "image_url": "https://dutchie-images.s3.us-west-2.amazonaws.com/ba9164486d6f3c5442251187c439da4d",
+      "price_min": 12.21,
+      "price_was": 20.35,
+      "store_name": "Terp Bros - Astoria",
+      "store_slug": "terp-bros-astoria",
+      "strain_type": "Sativa",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "4fd8e78a-b0e0-42dd-903f-98e23ea74ab9",
+      "pct": 40,
+      "url": "https://nyc-bud.grass.menu/shop/queens/products/toke-409926/pre-rolls/cherry-pie-5g-prerolls-3-pack-toke-9541284",
+      "name": "Cherry Pie .5g Prerolls 3 Pack | Toke",
+      "brand": "Toke",
+      "borough": "Queens",
+      "thc_pct": 17.3,
+      "category": "pre-rolls",
+      "image_url": "https://tymber-blaze-products.imgix.net/Screenshot-2024-12-23-at-12-19-28-PM-08215288-c484-43b9-898e-88a419f1bb8e.png",
+      "price_min": 12,
+      "price_was": 20,
+      "store_name": "NYC Bud | Queens",
+      "store_slug": "nycbud",
+      "strain_type": "Indica Dominant",
+      "neighborhood": "Long Island City"
+     },
+     {
+      "id": "b57e0f62-efa3-4ab5-b0a5-8256f7f73329",
+      "pct": 36,
+      "url": "https://dutchie.com/dispensary/dominica62/product/bodega-boyz-loosies-diamond-infused-banna-honey-indica-1-ceramic-pre-roll",
+      "name": "Bodega Boyz | Loosies | Diamond Infused | Banna Honey | Indica | 1 Ceramic Pre-Roll",
+      "brand": "BODEGA BOYZ",
+      "borough": "Queens",
+      "thc_pct": 37.17,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/484d733e7cfe02e805590c2719c4d7d0",
+      "price_min": 18,
+      "price_was": 28,
+      "store_name": "Astoria Bud Boutique",
+      "store_slug": "dominica62",
+      "strain_type": "Indica",
+      "neighborhood": "Astoria"
+     },
+     {
+      "id": "bea9d457-86a6-42ce-a525-bf877cb7b873",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/twenty8gramz/product/cannabals-cones-pumpkin-spice-100mg",
+      "name": "Cannabals | Cones | Pumpkin Spice | 100mg",
+      "brand": "Cannabals",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/41cf286bf2dd373d00e19e464d3f641e",
+      "price_min": 19.38,
+      "price_was": 30,
+      "store_name": "Twenty8gramz",
+      "store_slug": "twenty8gramz",
+      "strain_type": "Hybrid",
+      "neighborhood": "Sheepshead Bay"
+     },
+     {
+      "id": "2026731d-b0a4-4437-9ed1-214f5816d40d",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/be-brooklyn-ny/product/cookiestash-pre-roll-0-5g-x-5pk",
+      "name": "Cookiestash Pre-Roll | 0.5g x 5pk",
+      "brand": "ISH",
+      "borough": "Brooklyn",
+      "thc_pct": 15.34,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6df7927ed2c70852f0986449ba0ffcbb",
+      "price_min": 19.5,
+      "price_was": 30,
+      "store_name": "Be. - Brooklyn",
+      "store_slug": "be-brooklyn-ny",
+      "strain_type": "Sativa",
+      "neighborhood": "Park Slope"
+     },
+     {
+      "id": "7ed02463-24fb-4314-8693-50c96be0c1f2",
+      "pct": 35,
+      "url": "https://dutchie.com/dispensary/stoop/product/crispy-s-hangry-bar-100mg-crispy-caramel-treat-hybrid",
+      "name": "Crispy's | Hangry Bar | 100mg Crispy Caramel Treat | Hybrid",
+      "brand": "Crispy's",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/bc51e16e6c137871ecacdd83c9089159",
+      "price_min": 18.98,
+      "price_was": 29.38,
+      "store_name": "Stoops NYC Cannabis Dispensary - Flatiron",
+      "store_slug": "stoop",
+      "strain_type": "Hybrid",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "deccf41f-6725-438f-9d11-646fce71daaa",
+      "pct": 33,
+      "url": "https://dutchie.com/dispensary/indoor-treez-8th-avenue/product/plug-pack-cartridge-caked-out-510-thread-1g",
+      "name": "Plug Pack | Cartridge | Caked Out | 510 Thread | 1g",
+      "brand": "The Plug Pack",
+      "borough": "Manhattan",
+      "thc_pct": 78.86,
+      "category": "vaporizers",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c607c9eaded7274ba331a42ce52cd500",
+      "price_min": 17.01,
+      "price_was": 25.5,
+      "store_name": "Indoor Treez 8th Avenue",
+      "store_slug": "indoor-treez-8th-avenue",
+      "strain_type": "Sativa",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "840fed29-5a1f-4614-98e5-b81c97d1f3c3",
+      "pct": 32,
+      "url": "https://dutchie.com/dispensary/sunset-cannabis-club/product/gr-n-1-1-blackberry-mega-pearl-sleepy-indica-cbn-thc-100mg",
+      "name": "Grön 1:1 Blackberry Mega Pearl - Sleepy Indica - CBN/THC - 100MG",
+      "brand": "MEGA GRON",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/3e5a0e36429f385880f203283c8862ad",
+      "price_min": 12.58,
+      "price_was": 18.58,
+      "store_name": "Sunset Cannabis Co",
+      "store_slug": "sunset-cannabis-club",
+      "strain_type": "Indica",
+      "neighborhood": "Sunset Park"
+     },
+     {
+      "id": "2439ac69-4e34-43d7-a226-93261daf64eb",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/cbj-retail/product/picc-o-yeah-blueberry-muffin-infused-pre-roll-2-5g",
+      "name": "Picc-O-Yeah - Blueberry Muffin Infused Pre-roll - 2.5g",
+      "brand": "PICC",
+      "borough": "Brooklyn",
+      "thc_pct": 31.2,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/496f76dec3d2ace0c8ea1ab85f243eec",
+      "price_min": 19.6,
+      "price_was": 28,
+      "store_name": "High Tidez",
+      "store_slug": "cbj-retail",
+      "strain_type": "Indica",
+      "neighborhood": "Coney Island"
+     },
+     {
+      "id": "6484e6a2-9f2e-4ec0-bb61-12e8ecff5b91",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/qube-manhattan/product/jasmine-peach-gummies-10pk-100mg",
+      "name": "Jasmine Peach | Gummies | 10pk | 100mg",
+      "brand": "Chew & Chill",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/ec946bd8a2aa3458f1f37a1fe6a45808",
+      "price_min": 18.9,
+      "price_was": 27,
+      "store_name": "Qube - Manhattan",
+      "store_slug": "qube-manhattan",
+      "strain_type": "Hybrid",
+      "neighborhood": "Midtown"
+     },
+     {
+      "id": "cba71dc1-a379-430a-b266-8f90068cf68e",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/cannaisseur/product/b-noble-boogie-wuggie-indica-2-pack-pre-rolls",
+      "name": "B Noble | Boogie Wuggie | Indica | 2 Pack Pre-Rolls",
+      "brand": "B Noble",
+      "borough": "Manhattan",
+      "thc_pct": 35.17,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/46ea3404b3509c2e249c75c2d58413c7",
+      "price_min": 17.5,
+      "price_was": 25,
+      "store_name": "Poppin",
+      "store_slug": "cannaisseur",
+      "strain_type": "Indica",
+      "neighborhood": "Chelsea & Flatiron"
+     },
+     {
+      "id": "89c47ddd-33f3-43a9-863e-6c6659d5b35a",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/the-emerald-dispensary-manhattan/product/binkse-garlic-cocktail-indica-live-resin-infused-pre-roll",
+      "name": "Binkse | Garlic Cocktail | Indica | Live Resin Infused Pre-Roll",
+      "brand": "Binske",
+      "borough": "Manhattan",
+      "thc_pct": 34.27,
+      "category": "pre-rolls",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/bc562d4f37fe0e4d1277f276ad02ac8b",
+      "price_min": 17.5,
+      "price_was": 25,
+      "store_name": "The Emerald Dispensary (Manhattan)",
+      "store_slug": "the-emerald-dispensary-manhattan",
+      "strain_type": "Indica",
+      "neighborhood": "Upper East Side"
+     },
+     {
+      "id": "7e5575b5-93f6-4880-aed7-5ddaf3a821fc",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/lighthouse-cannabis-dispensary/product/cannabals-live-resin-gummies-pineapple-passionfruit-hybrid-10x10mg",
+      "name": "Cannabals Live Resin Gummies Pineapple Passionfruit (Hybrid)(10x10mg)",
+      "brand": "Cannabals",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/6cc2497639ecd52c07cfb3242edff5e3",
+      "price_min": 17.35,
+      "price_was": 24.78,
+      "store_name": "Lighthouse Cannabis - Dispensary",
+      "store_slug": "lighthouse-cannabis-dispensary",
+      "strain_type": "Hybrid",
+      "neighborhood": "SoHo"
+     },
+     {
+      "id": "1dadb3cc-e3f6-4d46-b2bb-e3031ba0af6f",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/good-company/product/nanticoke-sleep-blueberry-10-pack-gummies-100mg",
+      "name": "Nanticoke | Sleep | Blueberry | 10 Pack Gummies | 100mg",
+      "brand": "Nanticoke",
+      "borough": "Manhattan",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/8c2b80c586af5e4fe87ebd9b22dd2538",
+      "price_min": 16.1,
+      "price_was": 23,
+      "store_name": "Good Company",
+      "store_slug": "good-company",
+      "strain_type": null,
+      "neighborhood": "Upper West Side"
+     },
+     {
+      "id": "cb77a58a-3856-4ff8-82fb-6689da511230",
+      "pct": 30,
+      "url": "https://dutchie.com/dispensary/dizzpensary/product/blueberry-haze-1-1-1-thc-cbd-cbn-20pk-gummies-100mg",
+      "name": "'Blueberry Haze' | 1:1:1 THC:CBD:CBN 20pk Gummies | 100MG",
+      "brand": "REMZzz",
+      "borough": "Brooklyn",
+      "thc_pct": null,
+      "category": "edibles",
+      "image_url": "https://s3-us-west-2.amazonaws.com/dutchie-images/c7cf0cc831f4a138ec9a2d2b0b2ab314",
+      "price_min": 15.4,
+      "price_was": 22,
+      "store_name": "The Garden Club",
+      "store_slug": "dizzpensary",
+      "strain_type": "Indica",
+      "neighborhood": "Brooklyn Heights & Downtown"
+     }
+    ],
+    "label": "Under $20",
+    "shops": 42,
+    "by_cat": {
+     "flower": 30,
+     "edibles": 158,
+     "topicals": 1,
+     "pre-rolls": 480,
+     "vaporizers": 15
+    },
+    "avg_pct": 25,
+    "max_pct": 60,
+    "min_price": 5,
+    "top_shops": [
+     {
+      "n": 220,
+      "name": "Grass Station Cannabis Dispensary",
+      "slug": "cannabis-kingdom"
+     },
+     {
+      "n": 114,
+      "name": "Puro Vita - Retail",
+      "slug": "puro-vita-retail"
+     },
+     {
+      "n": 45,
+      "name": "Terp Bros - Astoria",
+      "slug": "terp-bros-astoria"
+     },
+     {
+      "n": 36,
+      "name": "Be. - Brooklyn",
+      "slug": "be-brooklyn-ny"
+     },
+     {
+      "n": 26,
+      "name": "High Tidez",
+      "slug": "cbj-retail"
+     }
+    ],
+    "by_borough": {
+     "Queens": 71,
+     "Brooklyn": 489,
+     "Manhattan": 124
+    }
+   }
+  ],
+  "total": {
+   "n": 2858,
+   "shops": 65,
+   "avg_pct": 24
+  }
+ }
 }

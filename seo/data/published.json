@@ -53,6 +53,39 @@
  "/brands/wyld/": {
   "type": "brand"
  },
+ "/deals/brooklyn/": {
+  "type": "deals"
+ },
+ "/deals/concentrates/": {
+  "type": "deals"
+ },
+ "/deals/edibles/": {
+  "type": "deals"
+ },
+ "/deals/flower/": {
+  "type": "deals"
+ },
+ "/deals/manhattan/": {
+  "type": "deals"
+ },
+ "/deals/pre-rolls/": {
+  "type": "deals"
+ },
+ "/deals/queens/": {
+  "type": "deals"
+ },
+ "/deals/tinctures/": {
+  "type": "deals"
+ },
+ "/deals/topicals/": {
+  "type": "deals"
+ },
+ "/deals/under-20/": {
+  "type": "deals"
+ },
+ "/deals/vaporizers/": {
+  "type": "deals"
+ },
  "/dispensaries/afny/": {
   "hood": "upper-west-side",
   "store": "afny",
