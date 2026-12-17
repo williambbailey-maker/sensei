@@ -97,14 +97,13 @@ export function HomeDeals({
       </div>
       <button
         type="button"
-        className="board-all"
+        className="cta deals-all"
         onClick={() => {
           track('deals_all', { where: 'home' })
           onAll()
         }}
       >
-        <span>See all deals</span>
-        <span aria-hidden="true">→</span>
+        See all deals
       </button>
       {open && openIndex != null && (
         <ProductDetail

@@ -885,8 +885,15 @@ select:focus {
   letter-spacing: -0.04em;
   line-height: 1;
 }
-.home-deals .board-all {
-  border-bottom: 0;
+/* The home's one cream CTA: the way into the full deals board. */
+.home-deals .deals-all {
+  margin-top: 24px;
+  padding: 22px 20px;
+  font-size: 24px;
+  letter-spacing: -0.035em;
+}
+.home-deals .deals-all::after {
+  font-size: 30px;
 }
 .deal-hero {
   margin-top: 22px;
@@ -1326,8 +1333,10 @@ select:focus {
     grid-template-columns: minmax(0, 1fr);
     max-width: 360px;
   }
-  .home-deals .board-all {
-    border-top: 1px solid rgba(248, 244, 233, 0.16);
+  .home-deals .deals-all {
+    margin-top: 28px;
+    padding: 24px 26px;
+    font-size: 28px;
   }
 
   /* Results: product rows in two columns. */

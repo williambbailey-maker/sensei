@@ -69,7 +69,8 @@ can always be restored cleanly.
   three `.dcard`s (112px untreated square
   photo with the `.deal-pct` tag on it, name, brand, 26px sale price beside
   the struck regular price, shop; stacked on phones, three across on
-  desktop), the first tagged "Deal of the day", then "See all deals". Same
+  desktop), the first tagged "Deal of the day", then "See all deals" as the home's
+  one cream `.cta` (24px, 28px on desktop). Same
   tokens, no new colors. `seo/build.py` also writes static deal pages at
   `/deals/<borough|type|under-20>/` (`/deals` itself stays the app); when
   copying a build into `app/public`, copy `deals` with the other folders.
