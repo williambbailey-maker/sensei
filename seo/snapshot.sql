@@ -22,7 +22,8 @@
 -- and categories are the lists below (pages exist only where editorial copy
 -- exists in seo/data/copy/). Keep these lists in step with the copy files.
 
-create or replace function public.seo_snapshot()
+drop function if exists public.seo_snapshot();
+create or replace function public.seo_snapshot(product_min_shops integer default 20)
 returns jsonb
 language plpgsql
 set search_path = public, pg_temp
@@ -53,14 +54,54 @@ begin
     where marked_down and price_min >= 5 and image_url is not null
       and round((1 - price_min / price_was) * 100) between 20 and 75
       and category in ('flower','pre-rolls','vaporizers','edibles','concentrates','tinctures','topicals');
-  analyze _st; analyze _ip; analyze _item; analyze _deal;
+  -- Shop details (hours, phone, website, pickup/delivery). live_stores is a
+  -- fixed column list, so they come from stores itself.
+  create temp table _sd on commit drop as
+    select s.id, s.hours, s.phone, s.website, s.pickup, s.delivery
+    from public.stores s join _st on _st.id = s.id;
+  -- Starting price per shop and category (cheapest item above $0), and how
+  -- many items it has there; the price lines on shop pages compare it with
+  -- the median starting price of the other shops in its neighborhood, or its
+  -- borough when the neighborhood has fewer than three.
+  create temp table _cs on commit drop as
+    select store_id, neighborhood, borough, category, count(*) n, min(price_min) filter (where price_min > 0) start
+    from _ip where category is not null group by 1, 2, 3, 4;
+  create index on _cs (store_id);
+  create temp table _hc on commit drop as
+    select neighborhood, category, count(*) shops, percentile_cont(0.5) within group (order by start) med
+    from _cs where start is not null and neighborhood is not null group by 1, 2;
+  create temp table _bc on commit drop as
+    select borough, category, count(*) shops, percentile_cont(0.5) within group (order by start) med
+    from _cs where start is not null and borough is not null group by 1, 2;
+  -- Products: the same item on several menus. Same product = same cleaned
+  -- brand, cleaned name and category (case aside); sizes are in the names.
+  -- Each shop counts once, at its cheapest listing.
+  create temp table _pl on commit drop as
+    select distinct on (lower(cbrand), lower(cname), category, store_id)
+      lower(cbrand) bk, lower(cname) nk, category, store_id, store_slug, store_name, neighborhood, borough,
+      cbrand, cname, price_min, thc_pct, image_url, url
+    from _ip where cbrand is not null and cname is not null and category is not null and price_min > 0
+    order by lower(cbrand), lower(cname), category, store_id, price_min, id;
+  create temp table _pg on commit drop as
+    select bk, nk, category, count(*) shops from _pl group by 1, 2, 3;
+  create index on _pl (bk, nk, category);
+  analyze _st; analyze _ip; analyze _item; analyze _deal; analyze _cs; analyze _pl; analyze _pg;
 
   with
-  hoods(neighborhood, ord) as (select * from unnest(array[
+  hoods18(neighborhood, ord) as (select * from unnest(array[
     'Astoria','East & West Village','Harlem & Washington Heights','Upper East Side','Coney Island',
     'Gramercy & Union Square','Upper West Side','Jackson Heights','Chelsea & Flatiron','FiDi','Midtown',
     'Bushwick','Chinatown & LES','SoHo','Brooklyn Heights & Downtown','Williamsburg','Sheepshead Bay','Park Slope'
   ]) with ordinality),
+  -- Every neighborhood with a live shop: the original 18 in their order, then
+  -- the rest A to Z. build.py decides which get a page (copy + release list).
+  hoods(neighborhood, ord) as (
+    select neighborhood, ord from hoods18
+    union all
+    select neighborhood, 100 + row_number() over (order by neighborhood)
+    from (select distinct neighborhood from _st where neighborhood is not null
+          and neighborhood not in (select neighborhood from hoods18)) x
+  ),
   brands(brand, ord) as (select * from unnest(array[
     'ayrloom','Camino','Off Hours','Wyld','MFNY','Ruby Farms','Grön','Eaton Botanicals','Fernway',
     'Dank By Definition.','Jetty Extracts','Jaunty','Florist Farms','Cannabals','Good Tide'
@@ -95,7 +136,20 @@ begin
       'min_price', (select round(min(price_min)::numeric, 2) from _ip where _ip.store_id = s.id and price_min > 0),
       'categories', (select jsonb_object_agg(category, n) from (select category, count(*) n from _ip where _ip.store_id = s.id and category is not null group by 1) x),
       'top_brands', (select jsonb_agg(jsonb_build_object('brand', brand, 'n', n) order by n desc, brand) from (select brand, count(*) n from _ip where _ip.store_id = s.id and brand is not null group by 1 order by 2 desc, 1 limit 6) x),
-      'featured', (select jsonb_agg(j order by price_min, name) from (select * from _item where _item.store_id = s.id order by price_min, name limit 4) x)
+      'featured', (select jsonb_agg(j order by price_min, name) from (select * from _item where _item.store_id = s.id order by price_min, name limit 4) x),
+      'details', (select jsonb_strip_nulls(jsonb_build_object('hours', hours, 'phone', phone, 'website', website, 'pickup', pickup, 'delivery', delivery))
+                  from _sd where _sd.id = s.id),
+      -- The shop's two largest categories; a line only where it has 10+ items
+      -- there and 3+ shops in its neighborhood (else borough) stock it.
+      'price_lines', (select jsonb_agg(jsonb_build_object('category', c.category, 'start', round(c.start::numeric, 2), 'items', c.n,
+                        'scope', case when h.shops >= 3 then 'neighborhood' else 'borough' end,
+                        'area', case when h.shops >= 3 then c.neighborhood else c.borough end,
+                        'shops', case when h.shops >= 3 then h.shops else b.shops end,
+                        'median', round((case when h.shops >= 3 then h.med else b.med end)::numeric, 2)) order by c.n desc, c.category)
+                      from (select * from _cs where _cs.store_id = s.id order by n desc, category limit 2) c
+                      left join _hc h on h.neighborhood = c.neighborhood and h.category = c.category
+                      left join _bc b on b.borough = c.borough and b.category = c.category
+                      where c.n >= 10 and c.start is not null and (h.shops >= 3 or b.shops >= 3))
      ) order by s.slug) from _st s),
    'neighborhoods', (select jsonb_agg(jsonb_build_object(
       'neighborhood', h.neighborhood,
@@ -127,6 +181,46 @@ begin
       'featured', (select jsonb_agg(j - 'brand' order by price_min, name) from (select * from (select distinct on (name) * from _item where _item.brand = b.brand order by name, price_min) y order by price_min, name limit 6) x)
      ) order by b.ord) from brands b),
    'coords', (select jsonb_object_agg(slug, jsonb_build_array(round(lat::numeric, 4), round(lng::numeric, 4))) from _st where lat is not null),
+   -- Boroughs with live shops: their neighborhoods, cheapest starting price
+   -- by category, and the brands with the most items on their shelves.
+   'boroughs', (select jsonb_agg(jsonb_build_object(
+      'borough', bo.borough,
+      'shops', (select count(*) from _st where _st.borough = bo.borough),
+      'in_stock', (select count(*) from _ip where _ip.borough = bo.borough),
+      'neighborhoods', (select jsonb_agg(jsonb_build_object('neighborhood', neighborhood, 'shops', n,
+                          'in_stock', (select count(*) from _ip where _ip.neighborhood = x.neighborhood)) order by n desc, neighborhood)
+                        from (select neighborhood, count(*) n from _st where _st.borough = bo.borough and neighborhood is not null group by 1) x),
+      'cat_min', (select jsonb_object_agg(category, jsonb_build_object('min', round(m::numeric, 2), 'n', n, 'shops', sh))
+                  from (select category, min(price_min) filter (where price_min > 0) m, count(*) n, count(distinct store_id) sh
+                        from _ip where _ip.borough = bo.borough and category is not null group by 1) x),
+      'top_brands', (select jsonb_agg(jsonb_build_object('brand', cbrand, 'n', n, 'shops', sh) order by n desc, cbrand)
+                     from (select cbrand, count(*) n, count(distinct store_id) sh from _ip where _ip.borough = bo.borough and cbrand is not null
+                           group by 1 order by 2 desc, 1 limit 10) x)
+     ) order by bo.shops desc, bo.borough)
+     from (select borough, count(*) shops from _st where borough is not null group by 1) bo),
+   -- Products on product_min_shops or more menus: every shop with its price,
+   -- cheapest first, and the brand's other widely stocked products.
+   'products', (select jsonb_agg(jsonb_build_object(
+      'brand', (select cbrand from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category) group by 1 order by count(*) desc, 1 limit 1),
+      'name', (select cname from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category) group by 1 order by count(*) desc, 1 limit 1),
+      'category', g.category,
+      'shops', g.shops,
+      'low', (select round(min(price_min)::numeric, 2) from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category)),
+      'high', (select round(max(price_min)::numeric, 2) from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category)),
+      'median', (select round((percentile_cont(0.5) within group (order by price_min))::numeric, 2) from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category)),
+      'thc_pct', (select round((percentile_cont(0.5) within group (order by thc_pct))::numeric, 2) from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category) and thc_pct > 0),
+      'image_url', (select image_url from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category) and image_url is not null group by 1 order by count(*) desc, 1 limit 1),
+      'spellings', (select count(distinct cname) from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category)),
+      'at', (select jsonb_agg(jsonb_build_object('slug', store_slug, 'name', store_name, 'neighborhood', neighborhood, 'borough', borough,
+                'price', round(price_min::numeric, 2)) order by price_min, store_slug)
+             from _pl l where (l.bk, l.nk, l.category) = (g.bk, g.nk, g.category)),
+      'others', (select jsonb_agg(jsonb_build_object('name', nm, 'category', category, 'shops', shops) order by shops desc, nm)
+                 from (select o.category, o.shops,
+                         (select cname from _pl l where (l.bk, l.nk, l.category) = (o.bk, o.nk, o.category) group by 1 order by count(*) desc, 1 limit 1) nm
+                       from _pg o where o.bk = g.bk and (o.nk, o.category) <> (g.nk, g.category) and o.shops >= 3
+                       order by o.shops desc, o.nk limit 6) y)
+     ) order by g.shops desc, g.bk, g.nk)
+     from _pg g where g.shops >= product_min_shops),
    -- Per page: how many deals, at how many shops, how deep, and the 24 biggest
    -- markdowns (one per product name, at most three per shop).
    'deals', jsonb_build_object(
@@ -156,7 +250,7 @@ end;
 $fn$;
 
 -- The snapshot is for the build only (service key).
-revoke execute on function public.seo_snapshot() from public, anon, authenticated;
-grant execute on function public.seo_snapshot() to service_role;
+revoke execute on function public.seo_snapshot(integer) from public, anon, authenticated;
+grant execute on function public.seo_snapshot(integer) to service_role;
 
 notify pgrst, 'reload schema';

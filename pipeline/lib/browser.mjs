@@ -95,6 +95,36 @@ export async function clickAgeGate(page) {
 }
 
 // Store name/address/coords from a store record, matched defensively.
+// The parts of a platform's store record that describe hours, contact and
+// ordering, kept as the platform sent them (stores.info_raw). Nothing is
+// interpreted here: hours, phone, website, pickup and delivery are mapped from
+// this in the database once the real shape of each platform's record has been
+// read, so no field is ever guessed. Small on purpose: matching keys only,
+// a few levels deep, at most ~16 KB.
+const INFO_KEY = /hour|schedule|open|clos|day|time|phone|tel|web|site|url|link|email|pickup|pick_up|curbside|deliver|order|service|fulfil|type|special|holiday|status|tz|zone/i
+const INFO_SKIP = /image|logo|banner|photo|menu_?items|products|categories|description|seo|meta_?title|html|css|token|secret|key$/i
+export function pickInfoRaw(o, depth = 0) {
+  if (o == null || depth > 5) return undefined
+  if (Array.isArray(o)) {
+    const out = o.slice(0, 14).map((v) => pickInfoRaw(v, depth + 1)).filter((v) => v !== undefined)
+    return out.length ? out : undefined
+  }
+  if (typeof o !== 'object') return typeof o === 'string' ? o.slice(0, 300) : o
+  const out = {}
+  for (const [k, v] of Object.entries(o)) {
+    if (INFO_SKIP.test(k)) continue
+    if (depth === 0 && !INFO_KEY.test(k)) continue
+    const val = pickInfoRaw(v, depth + 1)
+    if (val !== undefined) out[k] = val
+  }
+  if (!Object.keys(out).length) return undefined
+  if (depth === 0 && JSON.stringify(out).length > 16000) {
+    // Too big: keep the top-level scalars only.
+    for (const k of Object.keys(out)) if (typeof out[k] === 'object') delete out[k]
+  }
+  return out
+}
+
 export function pickStoreMeta(o) {
   const meta = {}
   if (!o || typeof o !== 'object') return meta
@@ -108,5 +138,7 @@ export function pickStoreMeta(o) {
   const lat = o.lat ?? o.latitude ?? o.location?.lat ?? o.location?.latitude ?? o._geoloc?.lat
   const lng = o.lng ?? o.long ?? o.longitude ?? o.location?.lng ?? o.location?.longitude ?? o._geoloc?.lng
   if (typeof lat === 'number' && typeof lng === 'number' && lat !== 0) Object.assign(meta, { lat, lng })
+  const raw = pickInfoRaw(o)
+  if (raw) meta.info_raw = raw
   return meta
 }

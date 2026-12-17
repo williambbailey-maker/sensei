@@ -8,6 +8,7 @@
 // embedded menu instead: set {"menu": "embedded-menu"} for it in
 // stores.config.json. Nothing is tried automatically.
 import { cleanDescription, extractEffects, normCategory, num, potencyPct, PRODUCT_FIELDS, variant, priceFields } from '../lib/product.mjs'
+import { pickInfoRaw } from '../lib/browser.mjs'
 
 const CATEGORIES = ['flower', 'edibles', 'pre-rolls', 'vaporizers', 'concentrates', 'tinctures', 'topicals']
 const SLOW = /^(1|true|yes)$/i.test(process.env.SLOW || '')
@@ -134,7 +135,12 @@ function findDispensaryMeta(node, out, depth = 0) {
       out.address = [street, node.city, node.state, node.zip].filter(Boolean).join(', ')
     }
     if (typeof node.city === 'string' && !out.city) out.city = node.city.trim()
-    if (out.name && out.lat != null && out.address) out.done = true
+    // Hours, phone, ordering etc. as Dutchie sends them (see pickInfoRaw).
+    if (!out.info_raw) {
+      const raw = pickInfoRaw(node)
+      if (raw) out.info_raw = raw
+    }
+    if (out.name && out.lat != null && out.address && out.info_raw) out.done = true
   }
   for (const k of Object.keys(node)) findDispensaryMeta(node[k], out, depth + 1)
 }

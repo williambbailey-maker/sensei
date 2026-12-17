@@ -76,6 +76,10 @@ case "$TASK" in
     echo "==> Discovering new Dutchie stores in Manhattan / Brooklyn / Bronx…"
     node discover.mjs
     ;;
+  details)
+    echo "==> Reading every shop's hours, phone, website and pickup/delivery (no menus)…"
+    SENSEI_NO_PAUSE=1 bash refresh-details.command
+    ;;
   addresses)
     echo "==> Refreshing store addresses only (fast — no menus)…"
     INFO_ONLY=1 npm run scrape
@@ -87,7 +91,7 @@ case "$TASK" in
     npm run dev -- --open
     ;;
   *)
-    echo "Usage: sensei.sh [scrape|addresses|discover|app]"
+    echo "Usage: sensei.sh [scrape|details|addresses|discover|app]"
     exit 1
     ;;
 esac

@@ -142,7 +142,26 @@ function storePatch(store, meta) {
       ? `https://dutchie.com/${store.config?.menu === 'embedded-menu' ? 'embedded-menu' : 'dispensary'}/${store.slug}`
       : null)
   if (menu && menu !== store.menu_url) patch.menu_url = menu
+  // The platform's own record of hours, contact and ordering (see
+  // pickInfoRaw in lib/browser.mjs), mapped to hours/phone/website/pickup/
+  // delivery in the database.
+  if (meta.info_raw) {
+    patch.info_raw = meta.info_raw
+    patch.info_checked_at = new Date().toISOString()
+  }
   return patch
+}
+
+// Write a store patch. If the database does not have the info columns yet,
+// write the rest of the patch anyway, so an address is never lost over it.
+async function patchStore(store, patch) {
+  try {
+    await sb(`stores?id=eq.${store.id}`, { method: 'PATCH', service: true, body: patch })
+  } catch (e) {
+    if (!('info_raw' in patch)) return
+    const { info_raw, info_checked_at, ...rest } = patch
+    if (Object.keys(rest).length) await sb(`stores?id=eq.${store.id}`, { method: 'PATCH', service: true, body: rest }).catch(() => {})
+  }
 }
 
 // Shops whose menu platform publishes no address get one in stores.config.json
@@ -345,28 +364,31 @@ async function main() {
   }
 
   // INFO_ONLY=1 — refresh store addresses/coordinates without scraping any
-  // menus. A few seconds per store.
+  // menus. A few seconds per store. With DETAILS=1 it visits every store whose
+  // platform has an info page (not only those missing an address), to save
+  // hours, phone, website and ordering (refresh-details.command).
   if (/^(1|true|yes)$/i.test(process.env.INFO_ONLY || '')) {
-    console.log('Address-only refresh (no menus)…')
+    const details = /^(1|true|yes)$/i.test(process.env.DETAILS || '')
+    console.log(details ? 'Shop details refresh (hours, phone, website, pickup/delivery; no menus)…' : 'Address-only refresh (no menus)…')
     let updated = 0
+    let withInfo = 0
     for (let i = 0; i < stores.length; i++) {
       const store = stores[i]
       const provider = PROVIDERS[store.provider]
-      if ((store.address && store.lat != null) || !provider.info) continue
+      if (!provider.info || (!details && store.address && store.lat != null)) continue
       console.log(`[${i + 1}/${stores.length}] ${store.slug}`)
       const patch = storePatch(store, await provider.info(ctx, store))
+      if (patch.info_raw) withInfo++
       if (Object.keys(patch).length) {
-        if (!DRY_RUN) {
-          await sb(`stores?id=eq.${store.id}`, { method: 'PATCH', service: true, body: patch }).catch(() => {})
-        }
+        if (!DRY_RUN) await patchStore(store, patch)
         updated++
-        console.log(`  ${patch.address ?? patch.name ?? 'updated'}`)
+        console.log(`  ${patch.address ?? patch.name ?? 'updated'}${patch.info_raw ? ` · details: ${Object.keys(patch.info_raw).slice(0, 8).join(', ')}` : ''}`)
       } else {
         console.log('  nothing captured')
       }
     }
     await browser?.close()
-    console.log(`\nAddress refresh done: ${updated} stores ${DRY_RUN ? 'would be ' : ''}updated.`)
+    console.log(`\n${details ? 'Details' : 'Address'} refresh done: ${updated} stores ${DRY_RUN ? 'would be ' : ''}updated` + (details ? `, ${withInfo} with hours/contact details.` : '.'))
     return
   }
 
@@ -405,7 +427,7 @@ async function main() {
         // Backfill the store's real name/address/coordinates from the feed.
         const patch = { ...(await configLocation(store)), ...storePatch(store, meta) }
         if (Object.keys(patch).length) {
-          await sb(`stores?id=eq.${store.id}`, { method: 'PATCH', service: true, body: patch }).catch(() => {})
+          await patchStore(store, patch)
           console.log(`  store info: ${[patch.name, patch.borough, patch.lat != null ? 'coords' : null].filter(Boolean).join(' · ') || 'updated'}`)
         }
         console.log(`  -> ${list.length} products upserted`)

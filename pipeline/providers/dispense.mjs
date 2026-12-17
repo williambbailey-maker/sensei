@@ -9,6 +9,7 @@
 // the run). To skip the browser, give them directly:
 //   { "menu_url": "...", "venue": "55e6bc0c93d44d8a", "api_key": "..." }
 import { cleanDescription, extractEffects, normCategory, num, PRODUCT_FIELDS, variant, priceFields } from '../lib/product.mjs'
+import { pickInfoRaw } from '../lib/browser.mjs'
 
 const API = process.env.DISPENSE_API || 'https://api.dispenseapp.com'
 const PAGE = 50 // products per request
@@ -169,6 +170,8 @@ function venueMeta(v) {
   const lat = o.latitude ?? o.lat ?? o.location?.latitude ?? o.location?.lat ?? o.location?.coordinates?.[1]
   const lng = o.longitude ?? o.lng ?? o.location?.longitude ?? o.location?.lng ?? o.location?.coordinates?.[0]
   if (typeof lat === 'number' && typeof lng === 'number' && lat !== 0) Object.assign(meta, { lat, lng })
+  const raw = pickInfoRaw(o)
+  if (raw) meta.info_raw = raw
   return meta
 }
 
