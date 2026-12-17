@@ -18,6 +18,8 @@ from pathlib import Path
 
 import requests
 
+import mailer  # reports/mailer.py: the shared Resend sender
+
 OUT = Path(__file__).resolve().parent / "out"
 PROMPT_VERSION = "2026-10-09.1"
 
@@ -96,14 +98,8 @@ def email(summary):
     if not (RESEND_KEY and MAIL_TO and summary):
         print("Resend not configured (or no summary) — skipping email.")
         return
-    r = requests.post(
-        "https://api.resend.com/emails",
-        headers={"Authorization": f"Bearer {RESEND_KEY}", "Content-Type": "application/json"},
-        json={"from": MAIL_FROM, "to": [x.strip() for x in MAIL_TO.split(",") if x.strip()],
-              "subject": f"Sensei weekly — {date.today().isoformat()}", "text": summary},
-        timeout=30,
-    )
-    print("Emailed report." if r.ok else f"Email failed: {r.status_code} {r.text[:160]}")
+    ok, detail = mailer.send(f"Sensei weekly — {date.today().isoformat()}", summary, MAIL_FROM, MAIL_TO, key=RESEND_KEY)
+    print("Emailed report." if ok else f"Email failed: {detail[:160]}")
 
 
 def main():

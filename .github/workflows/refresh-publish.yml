@@ -1,0 +1,186 @@
+name: Refresh publish
+
+# The GitHub half of the one-go refresh. The Mac scrapes and normalizes
+# (pipeline/refresh-inventory.command) and marks its run "chain complete";
+# this workflow notices, rebuilds the SEO pages from the new data, publishes
+# them, tells IndexNow, and emails the report to hello@sensei.nyc.
+#
+# Every 15 minutes it runs a cheap check (one small read, a few seconds) and
+# stops there unless a finished refresh is waiting. Scheduled runs can start
+# late when GitHub is busy, so "about 20 minutes" after the Mac finishes is
+# typical, not guaranteed. Runs are still started by hand on the Mac; this
+# only follows them.
+#
+# Guards (seo/refresh_publish.py) stop the publish and send a "not published"
+# email instead: a crashed run, products seen down more than 30%, a failed
+# snapshot or build, more than 5 pages gone, or a change outside the
+# generated paths.
+#
+# Run it by hand:
+#   mode = dry-run   build and check everything; push nothing, send nothing;
+#                    the email is attached to the run as "refresh-email"
+#   test = bad-run   pretend the newest full run crashed, to see the
+#                    "not published" email. No data is touched, nothing can
+#                    be pushed.
+#   force            take the newest full run even if it was already handled
+#
+# Secrets: SUPABASE_SERVICE_ROLE_KEY, RESEND_API_KEY, REPORT_EMAIL_FROM (an
+# address on a domain verified in Resend; there is no fallback sender).
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live publishes and emails; dry-run builds and checks only"
+        type: choice
+        options: [live, dry-run]
+        default: live
+      test:
+        description: "bad-run simulates a crashed run (sends the 'not published' email, pushes nothing)"
+        type: choice
+        options: [none, bad-run]
+        default: none
+      force:
+        description: "Take the newest full run even if it was already handled"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  actions: read
+
+# Two runs never publish at once; a second one waits its turn.
+concurrency:
+  group: refresh-publish
+  cancel-in-progress: false
+
+env:
+  # Publishing only ever happens from main. On any other branch it is a dry run.
+  REFRESH_MODE: ${{ (github.ref != 'refs/heads/main' && 'dry-run') || inputs.mode || 'live' }}
+  REFRESH_TEST: ${{ inputs.test == 'bad-run' && 'bad-run' || '' }}
+  REFRESH_FORCE: ${{ inputs.force && '1' || '' }}
+  REFRESH_EMAIL_TO: hello@sensei.nyc
+  SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  check:
+    name: Is there a new refresh?
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - name: Check out the few files the check needs
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            seo/refresh_publish.py
+            seo/snapshot.py
+            seo/sb.py
+            seo/data/site.json
+          sparse-checkout-cone-mode: false
+
+      - name: Newest pipeline run against the pages that are live
+        id: check
+        run: python3 seo/refresh_publish.py check
+
+  publish:
+    name: Rebuild, publish, report
+    needs: check
+    if: needs.check.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - name: Install the app's packages (for the build check)
+        run: npm ci --prefix app --no-audit --no-fund
+
+      - name: Fetch the price list the previous report saved (for price changes)
+        run: |
+          mkdir -p "$RUNNER_TEMP/refresh/prev"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=refresh-products&per_page=20" \
+                 --jq '[.artifacts[] | select(.expired | not)] | sort_by(.created_at) | last | .id // empty' 2>/dev/null || true)
+          if [ -n "$id" ] && gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/refresh/prev.zip" 2>/dev/null \
+             && unzip -o -q "$RUNNER_TEMP/refresh/prev.zip" -d "$RUNNER_TEMP/refresh/prev" \
+             && [ -f "$RUNNER_TEMP/refresh/prev/products.json.gz" ]; then
+            mv "$RUNNER_TEMP/refresh/prev/products.json.gz" "$RUNNER_TEMP/refresh/products.prev.json.gz"
+            echo "Previous price list found."
+          else
+            echo "No previous price list yet; the report will say so."
+          fi
+
+      - name: Guards, snapshot, build, publish, report
+        id: run
+        env:
+          REFRESH_OUT: ${{ runner.temp }}/refresh
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_EMAIL_FROM: ${{ secrets.REPORT_EMAIL_FROM }}
+        run: python3 seo/refresh_publish.py run
+
+      - name: Attach the report email to this run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-email
+          path: ${{ runner.temp }}/refresh/email/
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Remember that this refresh was handled
+        if: always() && steps.run.outputs.run_id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-handled-${{ steps.run.outputs.run_id }}
+          path: ${{ runner.temp }}/refresh/handled/run.txt
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: Save this run's price list for the next report
+        if: always() && steps.run.outputs.run_id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: refresh-products
+          path: ${{ runner.temp }}/refresh/products/products.json.gz
+          if-no-files-found: ignore
+          retention-days: 90
+
+      - name: If the workflow failed before it could report, say so by email
+        if: failure() && steps.run.outputs.emailed != 'true' && env.REFRESH_MODE == 'live'
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          REPORT_EMAIL_FROM: ${{ secrets.REPORT_EMAIL_FROM }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import datetime, os, sys
+          sys.path.insert(0, "reports")
+          import mailer
+          sender = (os.environ.get("REPORT_EMAIL_FROM") or "").strip()
+          if not sender:
+              print("NOT SENT: the REPORT_EMAIL_FROM secret is not set."); sys.exit(1)
+          day = datetime.datetime.now(datetime.timezone.utc).strftime("%-d %b %Y")
+          ok, detail = mailer.send(
+              f"[Sensei · Refresh] {day} · not published",
+              "The publish workflow stopped with an error before it could build the full report.\n"
+              "Nothing was pushed by the failed step; the site keeps the pages from the last good build.\n\n"
+              f"The run, with the error: {os.environ['RUN_URL']}\n",
+              sender, os.environ["REFRESH_EMAIL_TO"])
+          print("Failure email sent." if ok else f"NOT SENT: {detail}")
+          PY

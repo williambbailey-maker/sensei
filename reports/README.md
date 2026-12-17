@@ -18,6 +18,14 @@ from anywhere.
 - `summarize.py` — Haiku writes a <250-word summary, upserts into Supabase
   `weekly_metrics`, and emails via Resend (Mondays / manual runs only).
 - `schema.sql` — the `weekly_metrics` table (already applied to the project).
+- `refresh_report.py` — the `[Sensei · Refresh]` email sent after every
+  inventory refresh by `.github/workflows/refresh-publish.yml` (through
+  `seo/refresh_publish.py`): run, catalog, prices, deals, brands, shops,
+  normalize, pages, and up to three things to look at. Fixed rules, no AI. It
+  needs `RESEND_API_KEY` and `REPORT_EMAIL_FROM` (an address on a domain
+  verified in Resend; there is no fallback sender) and goes to
+  hello@sensei.nyc.
+- `mailer.py` — the one Resend sender both reports use.
 - `../.github/workflows/report.yml` — runs daily 11:00 UTC (stores), emails Mondays.
 
 ## Setup — GitHub repo secrets
