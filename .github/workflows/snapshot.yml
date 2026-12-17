@@ -1,0 +1,37 @@
+name: SEO snapshot
+
+# Takes the SEO snapshot (one read-only call to public.seo_snapshot()) and
+# attaches the resulting seo/data/site.json to the run, without building or
+# publishing anything. For working on the page builder from a fresh copy of
+# the data; the refresh-publish workflow takes its own snapshot when it
+# publishes.
+
+on:
+  workflow_dispatch:
+    inputs:
+      product_min_shops:
+        description: "Include products stocked by at least this many shops"
+        default: "20"
+
+permissions:
+  contents: read
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Take the snapshot
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SNAPSHOT_PRODUCT_MIN_SHOPS: ${{ inputs.product_min_shops }}
+        run: |
+          start=$(date +%s)
+          python3 seo/snapshot.py
+          echo "took $(( $(date +%s) - start ))s; site.json is $(wc -c < seo/data/site.json) bytes"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site-json
+          path: seo/data/site.json
+          retention-days: 14

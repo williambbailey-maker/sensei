@@ -16,6 +16,7 @@ for, so the publish workflow can tell which run the live pages came from).
 
 import datetime
 import json
+import os
 import sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -45,7 +46,10 @@ def whole_numbers(o):
 
 def fetch():
     """The snapshot as the database returns it. Raises if it is not whole."""
-    snap = whole_numbers(sb.rpc("seo_snapshot", timeout=170, tries=3))
+    # Products need this many shops to be in the snapshot (seo_snapshot's
+    # product_min_shops; the release list decides which get a page).
+    min_shops = int(os.environ.get("SNAPSHOT_PRODUCT_MIN_SHOPS") or 20)
+    snap = whole_numbers(sb.rpc("seo_snapshot", {"product_min_shops": min_shops}, timeout=170, tries=3))
     if not isinstance(snap, dict):
         raise RuntimeError("seo_snapshot() did not return an object")
     missing = [k for k in NEEDED if snap.get(k) in (None, [], {})]
