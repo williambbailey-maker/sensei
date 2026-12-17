@@ -37,7 +37,11 @@ jobs:
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
         run: |
-          code=$(curl -sS -o domains.json -w '%{http_code}' -H "Authorization: Bearer $RESEND_API_KEY" https://api.resend.com/domains || true)
+          # Shape only, never the value: a Resend key starts with re_ and has no spaces.
+          KEY=$(printf '%s' "$RESEND_API_KEY" | tr -d '[:space:]"'"'"'')
+          [ "$KEY" = "$RESEND_API_KEY" ] && echo "check resend key: no stray spaces or quotes" || echo "check resend key: has stray spaces, newlines or quotes (trimmed for this check)"
+          case "$KEY" in re_*) echo "check resend key: starts with re_";; *) echo "check resend key: does NOT start with re_";; esac
+          code=$(curl -sS -o domains.json -w '%{http_code}' -H "Authorization: Bearer $KEY" https://api.resend.com/domains || true)
           echo "check resend /domains: HTTP $code"
           python3 - <<'PY'
           import json
