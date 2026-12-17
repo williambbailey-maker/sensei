@@ -806,7 +806,7 @@ select:focus {
    photo with the −% on it, name, brand, sale price beside the regular one,
    shop. Stacked rows on phones; three across on desktop. */
 .home-deals {
-  padding-top: 26px;
+  padding-top: 44px;
 }
 .home-deals-head {
   @apply flex items-baseline justify-between;
@@ -1265,10 +1265,16 @@ select:focus {
     padding-top: 62px;
   }
 
-  /* Home: the deal cards run across both columns, three abreast, photo on top. */
+  /* Home: the deal cards get their own row under the masthead and "Start
+     here", across both columns, three abreast, photo on top. */
   .home-grid > .home-deals {
     grid-column: 1 / -1;
-    padding-top: 34px;
+    grid-row: 2;
+    padding-top: 64px;
+  }
+  .home-grid > section.ways-section {
+    grid-column: 2;
+    grid-row: 1;
   }
   .dcards {
     display: grid;

@@ -62,8 +62,9 @@ can always be restored cleanly.
   `seo/`, so restoring a checkpoint's `app/` does not bring it back. Every
   page that shows prices prints `Prices checked {date}` (the snapshot's
   `last_scrape`, New York time) under its lead card.
-  Since Dec 17, 2026 the home opens with deals: a "Best deals right now"
-  block above the masthead with three `.dcard`s (112px untreated square
+  Since Dec 17, 2026 the home carries deals: a "Best deals right now"
+  block under the masthead (on desktop, a full row under the masthead and
+  "Start here") with three `.dcard`s (112px untreated square
   photo with the `.deal-pct` tag on it, name, brand, 26px sale price beside
   the struck regular price, shop; stacked on phones, three across on
   desktop), the first tagged "Deal of the day", then "See all deals". Same

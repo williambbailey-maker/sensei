@@ -50,7 +50,7 @@ function shortDate(ymd: string | null | undefined): string | null {
   return new Date(`${ymd.slice(0, 10)}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
 }
 
-// The top of the home: three large deal cards, then the way to all of them.
+// Under the home's masthead: three large deal cards, then the way to all of them.
 // By default the deal of the day and the next two picks from other shops;
 // "Near me" swaps in the biggest markdown at each of the three closest shops.
 // `top` is the head of the pick; `all` is the full list, which the home only

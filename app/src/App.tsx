@@ -454,6 +454,9 @@ export default function App() {
 
       {view === 'journey' && way === null && (
         <main className="home-grid">
+          <Masthead storeCount={storeCount} productCount={productCount} neighborhoods={hoodTotal} />
+          {/* Deals sit under the masthead: after it on phones, and in a full
+              row under the masthead and "Start here" on desktop. */}
           <HomeDeals
             top={topDeals}
             all={dealsState === 'done' ? dealProducts : null}
@@ -462,7 +465,6 @@ export default function App() {
             onAdd={addToCart}
             checked={(snapshotStats as { prices_checked?: string }).prices_checked ?? snapshotStats.as_of}
           />
-          <Masthead storeCount={storeCount} productCount={productCount} neighborhoods={hoodTotal} />
           <Ways onPick={goTo} busy={locating ? 'near' : null} error={wayError} />
         </main>
       )}
