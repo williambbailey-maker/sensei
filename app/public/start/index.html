@@ -134,6 +134,18 @@ main>h1:first-child{font-size:clamp(64px,19vw,88px);letter-spacing:-.05em;line-h
 .kicker+h1{margin-top:12px}
 .addr{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:14px 0 0;font-size:14px;font-weight:400;color:var(--mist)}
 .addr .dir{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.addr.det a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.hours{list-style:none;margin:12px 0 0;padding:0;max-width:340px;font-size:14px;color:var(--mist)}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:5px 0;border-bottom:1px solid var(--line)}
+.hours li span:first-child{color:var(--ink)}
+.pline{margin:14px 0 0;font-size:16px;line-height:1.5;color:var(--mist)}
+.pline b{color:var(--ink);font-weight:700}
+.pline+.pline{margin-top:6px}
+.kicker.dk{margin:22px 0 0}
+.kicker.dk a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.sh a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.pimg{display:block;width:160px;height:160px;object-fit:contain;margin:22px 0 0;background:var(--deep)}
+.facts{max-width:none}
 .sh-bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--field);border-bottom:1px solid var(--line);padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));transition:box-shadow .2s ease}
 .sh-bar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:env(safe-area-inset-top,0px);background:var(--field)}
 .sh-bar.scrolled{box-shadow:0 6px 16px rgba(0,0,0,.06)}
