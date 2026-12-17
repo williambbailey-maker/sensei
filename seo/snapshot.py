@@ -32,9 +32,20 @@ ORDER = ["generatedAt", "source", "run", "stats", "brands", "coords", "categorie
 NEEDED = ["stats", "brands", "coords", "categories", "last_scrape", "dispensaries", "neighborhoods", "deals"]
 
 
+def whole_numbers(o):
+    """25.00 from the database is written 25, as site.json always has (it never holds a "x.0")."""
+    if isinstance(o, float) and o.is_integer():
+        return int(o)
+    if isinstance(o, dict):
+        return {k: whole_numbers(v) for k, v in o.items()}
+    if isinstance(o, list):
+        return [whole_numbers(v) for v in o]
+    return o
+
+
 def fetch():
     """The snapshot as the database returns it. Raises if it is not whole."""
-    snap = sb.rpc("seo_snapshot", timeout=170, tries=3)
+    snap = whole_numbers(sb.rpc("seo_snapshot", timeout=170, tries=3))
     if not isinstance(snap, dict):
         raise RuntimeError("seo_snapshot() did not return an object")
     missing = [k for k in NEEDED if snap.get(k) in (None, [], {})]
@@ -71,10 +82,14 @@ def data_only(site):
 def main():
     snap = fetch()
     if "--check" in sys.argv[1:]:
-        old = data_only(json.loads(SITE.read_text()))
+        raw = SITE.read_text()
+        committed = json.loads(raw)
+        old = data_only(committed)
         new = json.loads(json.dumps(snap))
         if old == new:
-            print("snapshot check: identical to seo/data/site.json (every key, every value)")
+            same_bytes = dumps(assemble(snap, run=committed.get("run"), today=committed.get("generatedAt"))) == raw
+            print("snapshot check: identical to seo/data/site.json (every key, every value"
+                  + (", and byte for byte when written)" if same_bytes else "; the written file would differ in layout)"))
             return 0
         diff = [k for k in sorted(set(old) | set(new)) if old.get(k) != new.get(k)]
         print(f"snapshot check: DIFFERENT from seo/data/site.json in: {', '.join(diff)}")
