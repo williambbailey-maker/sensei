@@ -1,8 +1,9 @@
 name: SEO snapshot
 
 # Takes the SEO snapshot (one read-only call to public.seo_snapshot()) and
-# attaches the resulting seo/data/site.json to the run, without building or
-# publishing anything. For working on the page builder from a fresh copy of
+# attaches the resulting seo/data/site.json to the run, and puts it on the
+# side branch `snapshot-data` (one commit, replaced each time; never main),
+# without building or publishing anything. For working on the page builder from a fresh copy of
 # the data; the refresh-publish workflow takes its own snapshot when it
 # publishes.
 
@@ -14,7 +15,7 @@ on:
         default: "20"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   snapshot:
@@ -35,3 +36,9 @@ jobs:
           name: site-json
           path: seo/data/site.json
           retention-days: 14
+      - name: Put it on the snapshot-data branch
+        run: |
+          mkdir -p /tmp/snap && cp seo/data/site.json /tmp/snap/site.json
+          cd /tmp/snap && git init -q -b snapshot-data && git add site.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "SEO snapshot $(date -u +%FT%TZ) (products in ${{ inputs.product_min_shops }}+ shops)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" snapshot-data
