@@ -2,7 +2,9 @@
 # Sensei — one self-healing command for everything. No setup, no git needed.
 #
 #   bash <(curl -fsSL https://raw.githubusercontent.com/williambbailey-maker/sensei/main/sensei.sh) scrape
-#       (the full inventory refresh — the one line to save)
+#       (the full inventory refresh — the one line to save: scrape,
+#        normalize, mark the run complete; GitHub then rebuilds the pages
+#        and emails the report)
 #   bash <(curl -fsSL https://raw.githubusercontent.com/williambbailey-maker/sensei/main/sensei.sh) discover
 #   bash <(curl -fsSL https://raw.githubusercontent.com/williambbailey-maker/sensei/main/sensei.sh) app
 #
@@ -64,9 +66,11 @@ npm install --no-audit --no-fund --loglevel=error || {
 case "$TASK" in
   scrape)
     echo "==> Scraping all active stores (1–2 hours; leave the Chrome window alone)…"
-    mkdir -p logs
-    # caffeinate keeps the Mac awake; the log is kept in pipeline/logs/.
-    caffeinate -i npm run scrape 2>&1 | tee "logs/scrape-$(date +%Y%m%d-%H%M).log"
+    # The same chain as double-clicking refresh-inventory.command: scrape, make
+    # sure normalize finished, mark the run complete (GitHub then rebuilds the
+    # pages and emails the report). It keeps the Mac awake and logs to
+    # pipeline/logs/.
+    SENSEI_NO_PAUSE=1 bash refresh-inventory.command
     ;;
   discover)
     echo "==> Discovering new Dutchie stores in Manhattan / Brooklyn / Bronx…"

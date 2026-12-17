@@ -27,6 +27,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { PROVIDERS } from './providers/index.mjs'
 import { fieldCoverage, PRODUCT_FIELDS } from './lib/product.mjs'
 import { keyHeaders } from './lib/keys.mjs'
+import { normalizeAll } from './lib/normalize.mjs'
 export { mapApiProduct } from './providers/dutchie.mjs'
 
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://dywrisybvcorpfhbwgtg.supabase.co'
@@ -451,7 +452,8 @@ async function main() {
   const attempted = ok + empty + failed
   const prevSeen = await guardBaseline(attempted)
   const label = `local node scrape${TEST_RUN ? ` · test run (${TEST_RUN})` : ''}`
-  const head = [tallies, ...problems, skippedNote ? `skipped ${skippedNote}` : null].filter(Boolean)
+  // `started` lets the refresh report give the run's start, end and duration.
+  const head = [tallies, ...problems, skippedNote ? `skipped ${skippedNote}` : null, `started ${runStart}`].filter(Boolean)
   const runRow = { stores_ok: ok, stores_failed: empty + failed, products_seen: seen }
   try {
     const rows = await sb('pipeline_runs', {
@@ -497,14 +499,13 @@ async function main() {
 
   // --- normalize new products ----------------------------------------------
   // Populate clean_brand / clean_name / potency_tier / price_band /
-  // experience_level for anything new this run (deterministic, runs in the DB
-  // via the normalize_products() function). Runs before the match-rate check so
-  // the number reflects fresh data.
-  try {
-    await sb('rpc/normalize_products', { method: 'POST', service: true, body: {} })
-  } catch (e) {
-    notes.push(`normalize failed: ${e.message.slice(0, 80)}`)
-  }
+  // experience_level for anything new this run (deterministic, runs in the DB,
+  // a batch at a time so a full pull never hits the API's time limit; see
+  // lib/normalize.mjs). Runs before the match-rate check so the number
+  // reflects fresh data. The note says whether it finished.
+  console.log('\nNormalizing new products…')
+  const norm = await normalizeAll({ url: SUPABASE_URL, key: SERVICE, log: console.log })
+  notes.push(norm.finished ? 'normalize finished' : `normalize NOT finished: ${(norm.error || 'unknown error').slice(0, 80)}`)
 
   // --- deals board -----------------------------------------------------------
   // Re-pick the deals board from the fresh sale prices (supabase/deals.sql;
@@ -548,7 +549,10 @@ async function main() {
   } catch {
     /* informational only */
   }
-  if (matchRate != null) notes.push(`match ${matchRate}% (${matched}/${inStock})`)
+  if (matchRate != null) {
+    notes.push(`match ${matchRate}% (${matched}/${inStock})`)
+    notes.push(`${inStock - matched} in stock without clean_brand`)
+  }
   if (staleSlugs.length) notes.push(`stale(${staleSlugs.length}): ${staleSlugs.slice(0, 10).join(', ')}${staleSlugs.length > 10 ? '…' : ''}`)
   notes.push(swept ? 'sweep applied' : guardTripped ? 'sweep skipped' : 'no sweep')
 
@@ -558,7 +562,21 @@ async function main() {
     notes: `${label} · ${notes.join(' · ')}`,
   }
   if (runId) await sb(`pipeline_runs?id=eq.${runId}`, { method: 'PATCH', service: true, body: final })
-  else await sb('pipeline_runs', { method: 'POST', service: true, body: final })
+  else {
+    const rows = await sb('pipeline_runs', { method: 'POST', service: true, headers: { Prefer: 'return=representation' }, body: final })
+    runId = rows?.[0]?.id ?? null
+  }
+  // Which row this run wrote, for finish.mjs (the last step of the refresh
+  // chain) to mark complete. Local file, nothing secret in it.
+  try {
+    mkdirSync(new URL('./logs/', import.meta.url), { recursive: true })
+    writeFileSync(
+      new URL('./logs/last-run.json', import.meta.url),
+      JSON.stringify({ id: runId, started: runStart, written: new Date().toISOString(), test: TEST_RUN || null }) + '\n',
+    )
+  } catch (e) {
+    console.warn(`(could not write logs/last-run.json: ${e.message.slice(0, 80)})`)
+  }
   console.log(`\nDone: ${ok} ok, ${empty} empty, ${failed} failed, ${seen} products · ${notes.join(' · ')}`)
 
   // --- alerts --------------------------------------------------------------

@@ -12,14 +12,16 @@ database (Supabase), which is reachable from anywhere.
 bash ~/Downloads/sensei-main/pipeline/refresh-inventory.command
 ```
 
-`refresh-inventory.command` does everything below for you: checks Node, finds
-your Supabase key (a key saved in `~/.config/sensei/pipeline.env`, else the
-`.env` of an older copy of this folder, else a one-time paste in Terminal) and
-saves it there for the next download, runs `npm install` once, keeps the Mac
-awake, scrapes every active store, and saves the output to `logs/`. The key is
-never put in the repo, which is public. Adjust
-the path if the folder lives somewhere else (you can also double-click the file
-in Finder).
+`refresh-inventory.command` is the go button. It does everything below for
+you: checks Node, finds your Supabase key (a key saved in
+`~/.config/sensei/pipeline.env`, else the `.env` of an older copy of this
+folder, else a one-time paste in Terminal) and saves it there for the next
+download, runs `npm install` once, keeps the Mac awake, scrapes every active
+store, makes sure normalize finished, marks the run complete, and saves the
+output to `logs/`. From there GitHub rebuilds the pages, publishes them and
+emails the report with no further input (see **Runs are manual** below). The
+key is never put in the repo, which is public. Adjust the path if the folder
+lives somewhere else (you can also double-click the file in Finder).
 
 ## Setup (once)
 
@@ -135,9 +137,14 @@ casing/punctuation variants). After each scrape, the pipeline runs a
 fields (falling back to raw), and the weekly report's brand attribution depends
 on `clean_brand`.
 
-- The logic lives in a database function (`supabase/normalize_products.sql`),
-  so there's nothing to reimplement — `scrape.mjs` calls it automatically at the
-  end of every run (only touches products missing a field, so it's fast).
+- The logic lives in the database (`supabase/normalize_products.sql`), so
+  there's nothing to reimplement — `scrape.mjs` runs it automatically at the
+  end of every run (only products missing a field).
+- It runs a batch at a time (`normalize_products_batch`, 2,000 products per
+  call, walked by `lib/normalize.mjs`), because one call for a whole
+  ~65,000-product pull ran past the API's time limit (16 Dec 2026). A batch
+  that times out is retried with half as many. The run note says whether it
+  finished and how many in-stock products still have no `clean_brand`.
 - Re-run it by hand any time:
 
   ```bash
@@ -150,10 +157,47 @@ Haiku pass for true brand canonicalization (merging variants) and vibe tagging.
 
 ## Runs are manual
 
-There's no schedule: run the scrape when you want fresh menus, with
-`refresh-inventory.command` (above) or `npm run scrape`. Your Mac needs to be
-awake for the run; the refresh script keeps it awake (`caffeinate`) and saves
-the output to `logs/`.
+There's no schedule on the Mac and none is to be added (no launchd job): a
+refresh starts when you start it. One start does the rest.
+
+**The go button.** `refresh-inventory.command` (or `sensei.sh scrape`, which
+runs the same file) does, under `caffeinate -dimsu` so the Mac stays awake:
+
+1. the scrape (`npm run scrape`): every active store, the out-of-stock sweep,
+   normalize, the deals board;
+2. only if the scrape exited cleanly, `npm run finish` (`finish.mjs`): runs
+   normalize again to be sure nothing is left, counts the in-stock products
+   without `clean_brand`, and marks the run complete.
+
+If the scrape stops with an error, step 2 does not run: a crashed run is not
+normalized or marked. The window (and the log in `logs/`) ends with `Done.` or
+`The scrape stopped with an error`. Keep the lid open and the charger in:
+`caffeinate` does not stop a closed lid on battery from sleeping the Mac.
+
+At the start it prints the free disk space (and warns under 2 GB, without
+stopping), and tidies only its own leftovers: scrape logs older than 30 days,
+and temp downloads of the code that an interrupted launch left behind.
+
+**Then GitHub takes over** (`.github/workflows/refresh-publish.yml`, every 15
+minutes): it sees the completed run, takes the snapshot
+(`seo/snapshot.py`), rebuilds the SEO pages, commits and pushes them as "SEO
+rebuild: …", waits for the deploy, tells IndexNow, and emails the report to
+hello@sensei.nyc, usually within about 20 minutes. If a guard trips (a crashed
+run, products seen down more than 30%, a failed build, more than 5 pages gone,
+a change outside the generated files) nothing is pushed and the email says so.
+The Mac needs no git, no GitHub token and no push step for any of this.
+
+**The run note.** `pipeline_runs.notes` is segments joined by ` · `. The ones
+the publish workflow and the report read:
+
+| Segment | Written by | Meaning |
+|---|---|---|
+| `started <time>` | scrape | when the scrape began (UTC) |
+| `normalize finished` / `normalize NOT finished: <why>` | scrape, then finish | whether normalize ran to its end |
+| `N in stock without clean_brand` | scrape, then finish | in-stock products still lacking a clean brand |
+| `finished <time>` | finish | when the chain ended (UTC) |
+| `chain complete` | finish | **the mark**: the chain ran to its end and the row will not change again. The publish workflow acts only on a full run that carries it (or one that says `CRASHED`, which gets a "not published" email). |
+| `test run (…)` | scrape | a `STORE=`/`STORE_LIMIT=` run: marked complete like any other, never published |
 
 If you installed the old nightly schedule, remove it once:
 
@@ -184,7 +228,10 @@ Anything a platform doesn't provide is left empty, never guessed.
 - `stores.config.json` — per-store platform details for non-Dutchie menus.
 - `probe.mjs` — `node probe.mjs <menu url>`: lists the data requests a menu page
   makes (to work out a new platform's API). Reads only.
-- `refresh-inventory.command` — one-step manual refresh (key, install, run, log).
+- `refresh-inventory.command` — the go button: key, install, scrape, finish, log.
+- `finish.mjs` — last step of the chain: normalize check, then marks the run
+  `chain complete` (`npm run finish`).
+- `normalize.mjs`, `lib/normalize.mjs` — batched normalize (`npm run normalize`).
 - `package.json` — Node deps (Playwright).
 - `.env.example` — copy to `.env` and add your key (+ optional alert vars).
 

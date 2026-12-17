@@ -1,5 +1,23 @@
 # Sensei — project notes
 
+## The one-go refresh
+
+A refresh is started by hand on the Sensei Mac and then needs nothing more.
+The go button is `pipeline/refresh-inventory.command` (opened by
+`~/sensei/Sensei Refresh.command`, which lives outside the repo; the Mac has
+no git and no schedule, on purpose). Under `caffeinate` it runs the scrape,
+then `pipeline/finish.mjs`, which makes sure the batched normalize finished
+and ends the run's `pipeline_runs` note with `chain complete`. From there
+`.github/workflows/refresh-publish.yml` (every 15 minutes, a few seconds when
+there is nothing new) takes over: guards, `seo/snapshot.py` (one read-only
+call to `public.seo_snapshot()`), `seo/build.py`, the copy into `app/public`,
+a commit "SEO rebuild: …" pushed to `main`, the wait for the deploy, IndexNow,
+and the `[Sensei · Refresh]` report email to hello@sensei.nyc
+(`reports/refresh_report.py`). A tripped guard pushes nothing and sends a
+"not published" email. So after a refresh, do not rebuild the SEO pages by
+hand; check the report or the workflow run instead. Details:
+`pipeline/README.md`, "Runs are manual".
+
 ## Design checkpoints
 
 Named, revertable snapshots of the app's visual design. Each checkpoint is a

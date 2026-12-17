@@ -1,14 +1,14 @@
-// Normalize products — triggers the deterministic normalize_products() function
-// in Supabase (clean_brand, clean_name, potency_tier, price_band,
-// experience_level). Every scrape calls this automatically; run it by
-// hand to re-normalize on demand:
+// Normalize products — runs the deterministic normalization in Supabase
+// (clean_brand, clean_name, potency_tier, price_band, experience_level), a
+// batch at a time so it finishes on a pull of any size. Every scrape does
+// this automatically; run it by hand to re-normalize on demand:
 //
 //   npm run normalize          # incremental — only rows missing a field
 //   FULL=1 npm run normalize   # full refresh — re-normalize everything
 //
 // Logic lives in the database function (see supabase/normalize_products.sql),
 // so this is just the trigger. Needs the same service_role key as the scraper.
-import { keyHeaders } from './lib/keys.mjs'
+import { normalizeAll, brandCoverage } from './lib/normalize.mjs'
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://dywrisybvcorpfhbwgtg.supabase.co'
 const SERVICE = (process.env.SUPABASE_SERVICE_ROLE_KEY || '').trim()
 const FULL = /^(1|true|yes)$/i.test(process.env.FULL || '')
@@ -18,20 +18,14 @@ if (!SERVICE) {
   process.exit(1)
 }
 
-const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/normalize_products`, {
-  method: 'POST',
-  headers: { ...keyHeaders(SERVICE), 'Content-Type': 'application/json' },
-  body: JSON.stringify({ full_refresh: FULL }),
-})
-if (!res.ok) {
-  console.error(`normalize failed: ${res.status} ${(await res.text()).slice(0, 300)}`)
+const r = await normalizeAll({ url: SUPABASE_URL, key: SERVICE, full: FULL, log: console.log })
+const c = await brandCoverage({ url: SUPABASE_URL, key: SERVICE })
+const coverage = c.inStock != null && c.unbranded != null ? ` In stock: ${c.inStock}, without clean_brand: ${c.unbranded}.` : ''
+if (!r.finished) {
+  console.error(`normalize did NOT finish (${r.calls} calls, ${r.updated} products filled in): ${r.error}.${coverage}`)
   process.exit(1)
 }
-
-// Report the resulting match rate.
-const q = await fetch(
-  `${SUPABASE_URL}/rest/v1/products?in_stock=eq.true&clean_brand=not.is.null&select=id`,
-  { method: 'HEAD', headers: { ...keyHeaders(SERVICE), Prefer: 'count=exact', Range: '0-0' } },
+console.log(
+  `Normalized (${FULL ? 'full' : 'incremental'}): ${r.rows} products checked, ${r.updated} filled in, ` +
+    `${r.respelled} brand spellings merged, ${r.calls} call${r.calls === 1 ? '' : 's'}.${coverage}`,
 )
-const matched = (q.headers.get('content-range') || '').split('/')[1] || '?'
-console.log(`Normalized (${FULL ? 'full' : 'incremental'}). In-stock rows with clean_brand: ${matched}.`)
