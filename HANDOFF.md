@@ -11,11 +11,16 @@ you touch (`pipeline/`, `reports/`, `seo/`).
 - **Ship straight to production.** "Anytime you do something, I want it auto
   pushed to prod." Commit to `main` and push; Vercel deploys on push. Don't
   leave work on branches waiting for approval unless he asks.
-- **Don't make him approve things.** He finds approval prompts very
-  disruptive. Avoid unnecessary prompts, batch database work, and don't stop
-  between steps to check in.
-- **Questions go through the AskUserQuestion tool**, with a recommended
-  option first. Ask only what you genuinely can't decide.
+- **He never wants to manually approve anything.** No "allow this?"
+  prompts, no "should I proceed?" in chat, no asking him to approve a tool,
+  a command or a file. Once a decision is made, just do it.
+- **Every decision and every permission goes through the AskUserQuestion
+  tool**, and only for substance: what to build, which option, whether a
+  change to live data or the site is OK. Put the recommended option first
+  and the details (the SQL, the before/after) in the question itself, so
+  his one click is the approval. Ask only what you genuinely can't decide.
+- If the session is not in Auto mode and tool prompts keep appearing, tell
+  him once, briefly, to pick Auto in the mode dropdown, then carry on.
 - **Reports and briefs go to hello@sensei.nyc by Gmail**, with the Gmail
   label "Sensei" (`Label_23`). Style: Ink Minimal (black and gray on white,
   hairline rules, no color, never cannabis-themed), readable on a phone.
@@ -32,9 +37,10 @@ you touch (`pipeline/`, `reports/`, `seo/`).
   code; the service key lives in GitHub secrets and the Mac's `.env`.
 - Commits end with the trailers the session gives you. Never put a model
   name in a commit, PR or code.
-- Show William the SQL before changing the database (send it as a file and
-  apply; he has pre-approved this for brief-requested changes). Never delete
-  or edit rows in `events` or `pageviews`.
+- Database changes: for a change his brief asks for, just apply it and send
+  him the SQL as a file afterwards. For any other change to live data or
+  structure, ask once in AskUserQuestion (SQL in the question), then apply.
+  Never delete or edit rows in `events` or `pageviews`.
 - No design changes unless asked: the subway-sign system in `CLAUDE.md`.
   No noindex on production pages. Analytics event changes need
   `ANALYTICS-EVENTS.md` and `.github/workflows/analytics-check.yml` updated
