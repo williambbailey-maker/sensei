@@ -77,6 +77,8 @@ jobs:
           C='-sS -H Cache-Control:no-cache -H Pragma:no-cache'
           curl $C -D - -o seo.html "$B/dispensaries/qube-manhattan/" | grep -iE '^(HTTP|age|x-vercel-cache|last-modified)'
           echo "new disclaimer:   $(grep -c 'not affiliated with any dispensary' seo.html)"
+          curl $C -o hh.html "$B/dispensaries/hudson-haze/"; curl $C -o wbp.html "$B/neighborhoods/williamsburg/"
+          echo "product links: shop 'Popular here' $(grep -c 'Popular here' hh.html), distinct /products/ links $(grep -o 'href="/products/[^"]*"' hh.html | sort -u | wc -l); neighborhood 'Where to buy it in' $(grep -c 'Where to buy it in' wbp.html), distinct /products/ links $(grep -o 'href="/products/[^"]*"' wbp.html | sort -u | wc -l); menu row $(grep -c 'Popular products' wbp.html); first product link: $(curl $C -o /dev/null -w '%{http_code}' "$B$(grep -o '/products/[^"]*/' hh.html | grep -v '^/products/$' | head -1)")"
           echo "old disclaimer:   $(grep -c 'is a guide for adults 21 and over in New York State' seo.html)"
           echo "desktop sidebar:  $(grep -c 'class="lay"' seo.html)"
           echo "directions link:  $(grep -c 'Directions in Google Maps' seo.html)"
