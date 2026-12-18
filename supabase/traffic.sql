@@ -45,13 +45,16 @@ with pv as (
 ), ev as (
   -- Passive signals are kept out of `actions`, so "did something" means a
   -- tap: the 21+ check (including a dismissed one), time on site, scroll
-  -- depth, page_seen (the page was on screen), and two events that fire
-  -- without one (product cards coming into view, a brand page's own view).
+  -- depth, page_seen (the page was on screen), and three events that fire
+  -- without one (product cards coming into view, a brand page's own view,
+  -- and deep_link, which the app fires by itself when it opens from a
+  -- filtered link such as /?brand=…&neighborhood=…, so it is not a visitor
+  -- action; bots that open such links were being counted as engaged).
   select session_id,
          count(*) as events,
          count(*) filter (where event not in ('age_gate_shown', 'age_gate_yes', 'age_gate_no', 'age_gate_dismissed',
                                               'time_on_site', 'scroll_depth', 'page_seen',
-                                              'product_impression', 'brand_view')) as actions,
+                                              'product_impression', 'brand_view', 'deep_link')) as actions,
          bool_or(event = 'age_gate_shown') as saw_gate,
          bool_or(event = 'age_gate_yes') as said_yes,
          bool_or(event = 'age_gate_no') as said_no,
