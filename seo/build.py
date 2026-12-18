@@ -199,6 +199,65 @@ def product_link(brand, name, category):
     p = PRODUCT_BY_KEY.get(_pk(brand, name, category))
     return product_path(p) if p else None
 
+# Links from the guide pages to the product pages. Only pages this build
+# makes (PRODUCT_PAGES), most menus first; a price under $1 is a placeholder
+# and is left out, as on the product pages.
+PRODUCTS_BY_SHOPS = sorted(PRODUCT_PAGES, key=lambda p: (-p["shops"], p["brand"].lower(), p["title"]))
+def _real_prices(p, field=None, value=None):
+    return [a["price"] for a in (p.get("at") or [])
+            if (a.get("price") or 0) >= 1 and (field is None or a.get(field) == value)]
+# shop slug -> [(product, this shop's price)], most menus first
+SHOP_PRODUCTS = {}
+for _p in PRODUCTS_BY_SHOPS:
+    _at = {}
+    for _a in _p.get("at") or []:
+        if (_a.get("price") or 0) >= 1:
+            _at[_a["slug"]] = min(_a["price"], _at.get(_a["slug"], _a["price"]))
+    for _s, _price in _at.items():
+        SHOP_PRODUCTS.setdefault(_s, []).append((_p, _price))
+# A block lists up to k products, the ones on the most menus first. When
+# there are more than k, the last row goes to the one that the fewest pages of
+# that kind list so far, so a product that is never in the top few still gets
+# links from shop pages and from area pages.
+SHOP_POPULAR = 6
+def spread_pick(items, k, counter):
+    """items: tuples starting with the product, most menus first."""
+    picks = list(items[:k])
+    if len(items) > k:
+        for x in picks[:-1]:
+            counter[x[0]["slug"]] = counter.get(x[0]["slug"], 0) + 1
+        picks[-1] = min(items[k - 1:], key=lambda x: counter.get(x[0]["slug"], 0))  # ties: most menus
+        counter[picks[-1][0]["slug"]] = counter.get(picks[-1][0]["slug"], 0) + 1
+    else:
+        for x in picks:
+            counter[x[0]["slug"]] = counter.get(x[0]["slug"], 0) + 1
+    return picks
+_shop_links, _area_links = {}, {}
+SHOP_POPULAR_PICKS = {_s: spread_pick(SHOP_PRODUCTS[_s], SHOP_POPULAR, _shop_links) for _s in sorted(SHOP_PRODUCTS)}
+
+def area_products(field, value, k=6):
+    """Product pages stocked in a neighborhood or borough, with the lowest price there."""
+    out = []
+    for p in PRODUCTS_BY_SHOPS:
+        prices = _real_prices(p, field, value)
+        if prices:
+            out.append((p, min(prices), len(prices)))
+    return spread_pick(out, k, _area_links)
+
+def product_rows(items):
+    """Rows linking to product pages. items: (product, price, line under the name, word under the price)."""
+    rows = "".join(
+        f'<a class="row" href="{product_path(p)}" data-ev="chip" data-brand="{esc(p["brand"])}" data-cat="{esc(p["category"])}">'
+        f'<div class="l"><span class="mb s">{esc(clabel(p["category"])[:1])}</span><div><div class="snm">{esc(p["brand"])} {esc(p["title"])}</div>'
+        f'<div class="sd">{sub}</div></div></div>'
+        f'<div class="sn"><b>{money(price)}</b>{word}</div></a>'
+        for p, price, sub, word in items)
+    return f'<div class="shops">{rows}</div>'
+
+def _n_shops(n): return f'{n:,} shop{"" if n == 1 else "s"}'
+ALL_PRODUCTS_ROW = (f'<a class="salerow" href="/products/" data-ev="chip" data-cat="products"><span>All {len(PRODUCT_PAGES):,} popular products, '
+                    f'with every shop and price</span><span>→</span></a>') if PRODUCT_PAGES and may_build("/products/") else ""
+
 # known page slugs for internal linking (only pages this build makes)
 HOOD_SLUGS = {slugify(n["neighborhood"]): n["neighborhood"] for n in HOOD_PAGES}
 BRAND_SLUGS = {slugify(b["brand"]): b["brand"] for b in BRAND_PAGES}
@@ -486,6 +545,7 @@ a.card{color:var(--ink)}
 /* spec grid */
 .xgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
 .xl{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+.xl:last-child:nth-child(odd){grid-column:1/-1}
 .xl .xk{font-size:11px;color:var(--mist)}
 .xl .xv{font-size:17px;font-weight:700;letter-spacing:-.02em;margin-top:4px}
 .xl .xd{font-size:13px;color:var(--mist);margin-top:2px}
@@ -563,6 +623,7 @@ def menu_html(path, counts):
 {row("", "Neighborhoods", f"{hoods} areas · {stores} shops", "/neighborhoods/", path == "/neighborhoods/")}
 {row("", "Brands", "Ayrloom, MFNY, Ruby Farms…", "/brands/", path == "/brands/")}
 {row("", "Products", "Flower · pre-rolls · vapes · edibles", "/nyc/", path == "/nyc/")}
+{row("", "Popular products", f"{len(PRODUCT_PAGES):,} products · every shop and price", "/products/", path == "/products/") if PRODUCT_PAGES and may_build("/products/") else ""}
 {row("", "Deals", "Worth a look this week", f"{APP}/?entry=deals")}
 </div>
 <div class="grp"><div class="k">You</div>
@@ -976,6 +1037,11 @@ def build_dispensary(d):
     on_sale = d.get("on_sale") or 0
     sale_row = (f'<a class="salerow" href="{app_store(d["slug"])}&sale=1" data-ev="menu" data-dispensary="{esc(d["name"])}">'
                 f'<span><span class="pct">Sale</span>{on_sale:,} item{"" if on_sale == 1 else "s"} on sale here</span><span>→</span></a>') if on_sale else ""
+    # Products here that have their own "where to buy" page, with this shop's price.
+    picks = SHOP_POPULAR_PICKS.get(d["slug"]) or []
+    popular = (f'<h2 class="sh">Popular here</h2>'
+               + product_rows([(p, price, f'{esc(clabel(p["category"]))} · on {_n_shops(p["shops"])}\' menus', "here") for p, price in picks])
+               + ALL_PRODUCTS_ROW) if picks else ""
     body = f"""
 <div class="lay"><div class="lead">
 {trail(crumbs)}
@@ -995,6 +1061,7 @@ def build_dispensary(d):
 <div class="rest">{sale_row}<h2 class="sh">What's on the shelf</h2>{cats}
 <h2 class="sh">Top brands here</h2><div class="chips">{bchips}</div>
 <h2 class="sh">Featured right now</h2>{feat}
+{popular}
 {copy_sections(cp, d['name'])}
 <h2 class="sh">Explore Sensei</h2>{crosslinks(exclude_store=d['slug'], hood=d.get('neighborhood'))}
 </div></div>
@@ -1060,6 +1127,10 @@ def build_neighborhood(n):
     boro_link = (f'<a class="salerow" href="{borough_path(boro["borough"])}"><span>All of {esc(boro["borough"])}: '
                  f'{boro["shops"]:,} shops in {len(boro.get("neighborhoods") or [])} neighborhoods</span><span>→</span></a>') if boro else ""
     feat = "".join(pcard(p) for p in (n.get("featured") or [])[:4])
+    area = area_products("neighborhood", n["neighborhood"])
+    where = (f'<h2 class="sh">Where to buy it in {esc(n["neighborhood"])}</h2>'
+             + product_rows([(p, lo, f'{esc(clabel(p["category"]))} · {_n_shops(k)} here', "from") for p, lo, k in area])
+             + ALL_PRODUCTS_ROW) if area else ""
     body = f"""
 <div class="lay"><div class="lead">
 {trail([("Sensei", "/"), ("Neighborhoods", "/neighborhoods/"), (n["neighborhood"], path)])}
@@ -1078,6 +1149,7 @@ def build_neighborhood(n):
 <h2 class="sh">Dispensaries in {esc(n['neighborhood'])}</h2>{stores}
 {near}
 <h2 class="sh">Popular right now</h2>{feat}
+{where}
 {copy_sections(cp, n['neighborhood'])}
 {deal_link((n.get('borough') or '').lower())}{boro_link}
 <h2 class="sh">Explore Sensei</h2>{crosslinks(exclude_hood=slug)}
@@ -1161,6 +1233,10 @@ def build_category(c):
         s = slugify(h["neighborhood"]); href = f"/neighborhoods/{s}/" if s in HOOD_SLUGS else app_hood(h["neighborhood"], cat)
         hchips += f'<a class="chip" href="{href}" data-ev="chip" data-hood="{esc(h["neighborhood"])}">{esc(h["neighborhood"])} <span class="c">{h["n"]}</span></a>'
     feat = "".join(pcard({**p, "category": cat}) for p in (c.get("featured") or [])[:6])
+    inc = [x[0] for x in spread_pick([(p,) for p in PRODUCTS_BY_SHOPS if p["category"] == cat and (p.get("low") or 0) >= 1], 8, _area_links)]
+    where = (f'<h2 class="sh">Where to buy popular {esc(label.lower())}</h2>'
+             + product_rows([(p, p["low"], _n_shops(p["shops"]), "from") for p in inc])
+             + ALL_PRODUCTS_ROW) if inc else ""
     body = f"""
 <div class="lay"><div class="lead">
 {trail([("Sensei", "/"), ("Products", "/nyc/"), (label, path)])}
@@ -1178,6 +1254,7 @@ def build_category(c):
 <div class="rest"><h2 class="sh">Top {esc(label.lower())} brands</h2><div class="chips">{bchips}</div>
 <h2 class="sh">Where it's stocked</h2><div class="chips">{hchips}</div>
 <h2 class="sh">Featured {esc(label.lower())}</h2>{feat}
+{where}
 {copy_sections(cp, label)}
 {deal_link(cat)}
 <h2 class="sh">Explore Sensei</h2>{crosslinks(exclude_cat=cat)}
@@ -1315,7 +1392,7 @@ def build_deal_page(g):
 TOP_HOODS = sorted(HOOD_PAGES, key=lambda n: -n["in_stock"])
 TOP_BRANDS = BRAND_PAGES
 TOP_DISP = sorted(PAGE_DISPS, key=lambda d: -d["in_stock"])
-def crosslinks(exclude_store=None, exclude_hood=None, exclude_brand=None, exclude_cat=None, hood=None):
+def crosslinks(exclude_store=None, exclude_hood=None, exclude_brand=None, exclude_cat=None, hood=None, exclude_product=None):
     cards = []
     d = next((x for x in TOP_DISP if x["slug"] != exclude_store), TOP_DISP[0])
     cards.append(("Dispensary", d["name"], f"{d['neighborhood']}, {d['borough']}", disp_path(d["slug"])))
@@ -1325,6 +1402,9 @@ def crosslinks(exclude_store=None, exclude_hood=None, exclude_brand=None, exclud
     cards.append(("Brand", br["brand"], f"{br['stores']} stores stock it", f"/brands/{slugify(br['brand'])}/"))
     cat = next((x for x in SITE["categories"] if x["category"] != exclude_cat and x["category"] != "topicals"), SITE["categories"][0])
     cards.append(("Category", clabel(cat["category"]), f"{cat['in_stock']} across NYC", f"/nyc/{cat['category']}/"))
+    pr = next((x for x in PRODUCTS_BY_SHOPS if x["slug"] != exclude_product), None)
+    if pr:
+        cards.append(("Product", f"{pr['brand']} {pr['title']}", f"{_n_shops(pr['shops'])} · from {money(pr['low'])}", product_path(pr)))
     return '<div class="xgrid">' + "".join(
         f'<a class="xl" href="{u}"><span class="xk">{k}</span><div class="xv">{esc(v)}</div><div class="xd">{esc(dd)}</div></a>'
         for k, v, dd, u in cards) + '</div>'
@@ -1361,6 +1441,10 @@ def build_borough(b):
         sl = slugify(x["brand"])
         href = f"/brands/{sl}/" if sl in BRAND_SLUGS else app_brand(x["brand"])
         bchips += f'<a class="chip" href="{href}" data-ev="chip" data-brand="{esc(x["brand"])}">{esc(x["brand"])} <span class="c">{x["n"]:,}</span></a>'
+    area = area_products("borough", name)
+    where = (f'<h2 class="sh">Where to buy it in {esc(name)}</h2>'
+             + product_rows([(p, lo, f'{esc(clabel(p["category"]))} · {_n_shops(k)} in {esc(name)}', "from") for p, lo, k in area])
+             + ALL_PRODUCTS_ROW) if area else ""
     biggest = max(hoods, key=lambda h: (h["shops"], h["in_stock"])) if hoods else None
     lede = (f"{name} has {b['shops']:,} licensed dispensaries with live menus, in {len(hoods)} neighborhoods, "
             f"carrying {b['in_stock']:,} products between them"
@@ -1384,6 +1468,7 @@ def build_borough(b):
 <div class="rest"><h2 class="sh">Neighborhoods in {esc(name)}</h2><div class="shops">{hood_rows}</div>
 <h2 class="sh">Cheapest starting price by product type</h2><div class="shops">{cat_rows}</div>
 <h2 class="sh">Brands on the most {esc(name)} shelves</h2><div class="chips">{bchips}</div>
+{where}
 {deal_link(slugify(name))}
 <h2 class="sh">Explore Sensei</h2>{crosslinks()}
 </div></div>
@@ -1460,7 +1545,7 @@ def build_product(p):
 <h2 class="sh">The product</h2><ul class="hours facts">{fact_html}</ul>
 {f'<h2 class="sh">More from {esc(p["brand"])}</h2><div class="chips">{others}</div>' if others else ''}
 {f'<a class="salerow" href="{brand_link}"><span>Every {esc(p["brand"])} product and store</span><span>→</span></a>' if brand_link else ''}
-<h2 class="sh">Explore Sensei</h2>{crosslinks()}
+<h2 class="sh">Explore Sensei</h2>{crosslinks(exclude_product=p["slug"])}
 </div></div>
 """
     write(path, page(title, desc, path, ld, body, "product", {"brand": p["brand"]}))
